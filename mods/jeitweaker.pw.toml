@@ -1,0 +1,13 @@
+name = "JEITweaker"
+filename = "JeiTweaker-neoforge-1.21.1-21.1.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "af13d3b8965150d35d269cca955606b39f5dff08"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9942598
+project-id = 368718

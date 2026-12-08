@@ -1,0 +1,13 @@
+name = "Prefab"
+filename = "prefab-neoforge-1.0.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "47bd5c937aa3903dea8dcca8dfb590e6f1580528"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8371870
+project-id = 246550

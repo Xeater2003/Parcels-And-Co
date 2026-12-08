@@ -1,0 +1,13 @@
+name = "Better Title Screen"
+filename = "BetterTitleScreen-neoforge-1.21.x-1.14.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "972697bb7945c28aab7367410f467a79f8286e87"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9360281
+project-id = 224223

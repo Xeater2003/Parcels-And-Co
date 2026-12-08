@@ -1,0 +1,13 @@
+name = "Omni Upgrades"
+filename = "omni_upgrades-1.0.4-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "62a02fe452f92acaacf6948d894d371aca6a3bae"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9281782
+project-id = 1626222
