@@ -46,6 +46,11 @@ hash = "484295b8e2fc0cd8311a28303b9d06e75ec31e7fbb9241a25e548936eb34a1c8"
 metafile = true
 
 [[files]]
+file = "mods/ars-energistique.pw.toml"
+hash = "77c22c9c5acc1be0907e043a198e7c068823c6da58c566caac7110975dcf96cd"
+metafile = true
+
+[[files]]
 file = "mods/ars-nouveau.pw.toml"
 hash = "9e488ed9c3c342d69f985178c7a88c7f91468d2d9c67b10a2b24263f3fab05a7"
 metafile = true
@@ -473,6 +478,11 @@ metafile = true
 [[files]]
 file = "mods/refined-storage.pw.toml"
 hash = "2c257ee5f2c8a3454e423610b61d113cf736c86b7b1f5079dc8e119346a0d7a0"
+metafile = true
+
+[[files]]
+file = "mods/refined-types.pw.toml"
+hash = "ecd47c4a62178610b749901485b14f1a5804ac974bb351517ba303b64d2d9375"
 metafile = true
 
 [[files]]
