@@ -526,6 +526,11 @@ hash = "bdb45cc64e12361de3b335ebcb638c6df06a4cdcdbbee415a85011c0b1304a06"
 metafile = true
 
 [[files]]
+file = "mods/snad.pw.toml"
+hash = "00ef477d75d3fc3fe9891e15a4bf429fe98101284853111b2fe19b5bb6e1a184"
+metafile = true
+
+[[files]]
 file = "mods/solar-flux-reborn.pw.toml"
 hash = "00b5410e4e61d67f4c6b67a6eeb1f3da5092d6775c0b3d26b321d7d8ecee65db"
 metafile = true
