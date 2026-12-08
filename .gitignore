@@ -1,0 +1,15 @@
+# IntelliJ IDEA (personal editor settings, not part of the pack)
+.idea/
+*.iml
+out/
+
+# macOS
+.DS_Store
+
+# Exported packs (build output - rebuild with packwiz)
+*.mrpack
+*.zip
+
+# Local test instances / downloaded jars
+run/
+*.jar

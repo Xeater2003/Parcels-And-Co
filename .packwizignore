@@ -1,0 +1,10 @@
+# Files that are part of the repo but NOT part of the modpack
+.idea/
+*.iml
+out/
+.DS_Store
+.gitignore
+.packwizignore
+README.md
+*.mrpack
+*.zip
