@@ -456,11 +456,6 @@ hash = "eab2f56ff9135b3b7253ea5a73deae2f887e2876f5f0432936044a6e926937b4"
 metafile = true
 
 [[files]]
-file = "mods/productivebees.pw.toml"
-hash = "668fee9b5c83dcc80ed92ebb4d7b35cc7462b1f12682ddb9ef3511f71c25dd5c"
-metafile = true
-
-[[files]]
 file = "mods/quark.pw.toml"
 hash = "0660d69fb12a906793231ea44c259eb79deda2ae59c717edf9f4d219dea35d18"
 metafile = true
@@ -488,6 +483,11 @@ metafile = true
 [[files]]
 file = "mods/regions-unexplored.pw.toml"
 hash = "c0cbef163bb6f2183f6db52e30a6284679e37a517d8deeeb5b18a2fdd622750c"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-bees.pw.toml"
+hash = "d99337e3f21cc1cda107ecff891ff92728ab66e756e2408617a994624e4fa078"
 metafile = true
 
 [[files]]

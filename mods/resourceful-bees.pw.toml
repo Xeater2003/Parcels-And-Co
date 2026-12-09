@@ -1,0 +1,8 @@
+name = "Resourceful Bees"
+filename = "resourcefulbees-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Xeater2003/resourceful-bees-1.21.1/releases/download/v1.0.0-beta.1/resourcefulbees-1.0.0.jar"
+hash-format = "sha256"
+hash = "11ab72b31e3331c9d371c61bc37886c8237560c79df515c28dcc025b279585e1"
