@@ -69,6 +69,10 @@ file = "config/delivery_questing_2/skins/mark_rover.png"
 hash = "5dd477206f83c9b418333777820209df76494fdfd05959e9895fb817b1d65e6c"
 
 [[files]]
+file = "config/delivery_questing_2/skins/new/astro_girl.png"
+hash = "ad4cda4eba710e9d653bea4b2ad677d2d1afd11c50b31008f319f588f0bd7a86"
+
+[[files]]
 file = "config/delivery_questing_2/skins/new/bebus_1.png"
 hash = "558449fd627bc1ebdf895ef00b9e52aaead21174794c816e553f003d8b5459e1"
 
@@ -99,6 +103,18 @@ hash = "078be9ed28718a6c1565885299720972d1c9937a0aec1238b1dc35723a442e7d"
 [[files]]
 file = "config/delivery_questing_2/skins/new/bebus_8.png"
 hash = "c452b4e1082ed92e2225a544479df18fd1b5e285f80b30d1b56ffa6eb6e3355b"
+
+[[files]]
+file = "config/delivery_questing_2/skins/new/fool.png"
+hash = "d95bb55ab6798cf9a23cbd1f835b38da40d3f12e40f6015423dafc3672d0cfb7"
+
+[[files]]
+file = "config/delivery_questing_2/skins/new/gug.png"
+hash = "1a465a6f7808fa8288e7e2d897cee90b036451365bb7db8448e2216c85a8f1dc"
+
+[[files]]
+file = "config/delivery_questing_2/skins/new/sardine.png"
+hash = "c08f4e32582dfa485b6c20f1236caaec73b598502a8ac820afbcac50e3291750"
 
 [[files]]
 file = "config/delivery_questing_2/skins/sardine.png"
