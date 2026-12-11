@@ -3,7 +3,7 @@
     {
       "id": "5e56b693-c327-5c2b-a4c9-d94d208d1780",
       "name": "A Dirt Snack",
-      "description": "",
+      "description": "You get nutrients from plants, plants get nutrients from dirt, i skip the midleman",
       "skin": "gug",
       "contractorName": "Gug",
       "profession": "Hungry Neighbour",
@@ -29,7 +29,7 @@
     {
       "id": "02cada3d-7a3d-5193-9f9a-a14f075ba96f",
       "name": "Woodworking",
-      "description": "",
+      "description": "Im too scared to get wood can you get me some?\nIl give you some of the lunch my mom packed for me.",
       "skin": "little_timy",
       "contractorName": "Little Timy",
       "profession": "Kid",
@@ -55,7 +55,7 @@
     {
       "id": "c766c140-29bb-5696-9660-f05bce52eef2",
       "name": "Light the Mine",
-      "description": "",
+      "description": "Hey was in a cave and it colapsed cant see anything send some light my way so i can",
       "skin": "fred",
       "contractorName": "Fred",
       "profession": "Miner",
@@ -76,7 +76,7 @@
     {
       "id": "32c05606-adfb-5c1d-bc1b-86f99f73a0c9",
       "name": "A Bigger Farm",
-      "description": "",
+      "description": "Hello i need to make my area of farmland bigger can you send a tool equiped for job?",
       "skin": "timys_mom",
       "contractorName": "Timy's Mom",
       "profession": "Farmer",
@@ -97,7 +97,7 @@
     {
       "id": "de739d09-f442-5b9a-95e7-5e8c6dae048a",
       "name": "A Temporary Crown",
-      "description": "",
+      "description": "Hello Hello i require your services you see my beloved crown has unfortunatly been broken so i require a temporary replacement send my a crown befiting my stature will you.",
       "skin": "sir_coinsalot",
       "contractorName": "Sir Coinsalot the 2nd",
       "profession": "Noble",
@@ -118,7 +118,7 @@
     {
       "id": "8ff8e9ca-7d5a-5556-8660-e4314872f2ba",
       "name": "Even More Wheat",
-      "description": "",
+      "description": "hello i want to up my wheat production but i dont want to have to tend constantly to my crops, can you send me a botany pot?",
       "skin": "timys_mom",
       "contractorName": "Timy's Mom",
       "profession": "Farmer",
@@ -144,7 +144,7 @@
     {
       "id": "3173c142-edb6-5911-83ca-c2c6eb803906",
       "name": "A Proper Pickaxe",
-      "description": "",
+      "description": "Can finaly see prety big blockage here send some equipment my way so i can dig my way out.",
       "skin": "fred",
       "contractorName": "Fred",
       "profession": "Miner",
@@ -172,7 +172,7 @@
     {
       "id": "d58abccb-53e6-58a9-9ebd-258b1ad3140d",
       "name": "Farm Opening Invitations",
-      "description": "",
+      "description": "Hello",
       "skin": "timys_mom",
       "contractorName": "Timy's Mom",
       "profession": "Farmer",
@@ -1114,7 +1114,7 @@
     },
     {
       "id": "5fc4f51b-5879-531f-ac0a-525a876bf312",
-      "name": "A Glass House",
+      "name": "Dont Throw Stones From a Glass house",
       "description": "",
       "skin": "fool",
       "contractorName": "Fool",
@@ -1391,7 +1391,7 @@
     {
       "id": "44bad423-ae32-5387-b0e1-5934dd62d7a3",
       "name": "Another Me",
-      "description": "",
+      "description": "With another me arround think of all the things that can be \"acquired\"",
       "skin": "sardine",
       "contractorName": "Sardine",
       "profession": "Collector",
@@ -1611,7 +1611,7 @@
     },
     {
       "id": "f0558664-e3a2-59ed-be37-018878520d1c",
-      "name": "Eggs Instead",
+      "name": "Dont Put All Your Eggs In One Basket",
       "description": "",
       "skin": "fool",
       "contractorName": "Fool",
@@ -1718,7 +1718,7 @@
       "items": [
         {
           "item": "ars_nouveau:source_gem",
-          "amount": 1024
+          "amount": 12800
         }
       ],
       "fluids": [],
@@ -1940,7 +1940,7 @@
     },
     {
       "id": "ea9959e0-106f-5955-a0ea-8957200520bd",
-      "name": "The Only Way",
+      "name": "We Gotta Blow Up The Earth",
       "description": "",
       "skin": "little_timy",
       "contractorName": "Little Timy",
