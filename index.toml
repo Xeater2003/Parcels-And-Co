@@ -5,8 +5,116 @@ file = "config/delivery_questing_2/offers.json"
 hash = "e7a0dd64df3cda4e1c804dfbd37ab690c977a283bf1b940bb5496c5b8d50e680"
 
 [[files]]
+file = "config/delivery_questing_2/skins/bebus_1.png"
+hash = "1ae6f88dd688d82333a99667020d7362e1462465c89ab88153b0dd5d04dc3485"
+
+[[files]]
+file = "config/delivery_questing_2/skins/bebus_2.png"
+hash = "93b3e4293e646e8bc7bcf245b1a5d5caf0c5f97fc1d17604feb41e9f77dd9df6"
+
+[[files]]
+file = "config/delivery_questing_2/skins/bebus_3.png"
+hash = "4dba4c3b1f9291bfa4617c22889fcd0562f92930c121c505456b47498a84807d"
+
+[[files]]
+file = "config/delivery_questing_2/skins/bebus_4.png"
+hash = "7b1f80d28840703753ec693ad8a69b48ad337c121eae5c36dd0ed921cb363559"
+
+[[files]]
+file = "config/delivery_questing_2/skins/bebus_5.png"
+hash = "daf3aabd8983250e4acbebf70fb58b362c6af7407e020e9bfdd56008c7b5bc52"
+
+[[files]]
+file = "config/delivery_questing_2/skins/bebus_6.png"
+hash = "8574acc750b6c155b04cc8eaad4e22fa7a7dec985d3b656564acac2dd5afd4ae"
+
+[[files]]
+file = "config/delivery_questing_2/skins/bebus_7.png"
+hash = "921bed7fb322d3b1a1842da8dbf5e930ef9d1986fa18037bd837c14e222fbb9f"
+
+[[files]]
+file = "config/delivery_questing_2/skins/bebus_8.png"
+hash = "aaebac5eae8e0a2f892e170021bb0b72ddb3b332007368585e795935cfa2c868"
+
+[[files]]
+file = "config/delivery_questing_2/skins/fool.png"
+hash = "8a9e56548abc6aa7966afd1569aa2c1727498acec384e7a513e10c5985a155ad"
+
+[[files]]
+file = "config/delivery_questing_2/skins/fred.png"
+hash = "5f8de0177c5f18e3d3854846d56cc90fbfdd0d648c7b95a29a2e2174e2c8981f"
+
+[[files]]
+file = "config/delivery_questing_2/skins/goop_goblin.png"
+hash = "b3a155e927a25381865000412d2d56e4bc1849ad711f93fe4c89aee3d4c9faa4"
+
+[[files]]
+file = "config/delivery_questing_2/skins/gregorious.png"
+hash = "7d4283e3c77f4cfc4e0dab9d4cbcfa13c84b377021b07212d0e6c9cba2dc716b"
+
+[[files]]
 file = "config/delivery_questing_2/skins/gug.png"
 hash = "3711d23625cf2e796d7b0bc1d474965bfb53980f4541e5c258a35285fcbf838e"
+
+[[files]]
+file = "config/delivery_questing_2/skins/john_beekeeping.png"
+hash = "8ecd8c0237adcb04ba811f32466990e7ac737159d2a70cbe576c92304822582c"
+
+[[files]]
+file = "config/delivery_questing_2/skins/little_timy.png"
+hash = "ef43f60cb7197131e99aa35c3208ec5789f0e61d519172ec111be793dbc7f11b"
+
+[[files]]
+file = "config/delivery_questing_2/skins/mark_rover.png"
+hash = "5dd477206f83c9b418333777820209df76494fdfd05959e9895fb817b1d65e6c"
+
+[[files]]
+file = "config/delivery_questing_2/skins/new/bebus_1.png"
+hash = "73ed6066350961be9df14614d353f89f4b22d9e726b4edd42d79c885f25ecbad"
+
+[[files]]
+file = "config/delivery_questing_2/skins/new/bebus_2.png"
+hash = "409c272d0ddb59fd2f3f88561f5feefde5295c835f45db3ccf8fb43a00ec787f"
+
+[[files]]
+file = "config/delivery_questing_2/skins/new/bebus_3.png"
+hash = "5dab941b0ff0ea51fc253ae6a2df8ad62a4668c3d4d79113622900df6ec9f7c1"
+
+[[files]]
+file = "config/delivery_questing_2/skins/new/bebus_4.png"
+hash = "428d928aa3919b0ee3f270c7fb4ce41eeb461bbec5bdf1b9fc1743a96dcf7f9f"
+
+[[files]]
+file = "config/delivery_questing_2/skins/new/bebus_5.png"
+hash = "fb3f71097d9362e1fde3a93705f61cb00eb87fb275afea621513e44372f7e3bf"
+
+[[files]]
+file = "config/delivery_questing_2/skins/new/bebus_6.png"
+hash = "db4e78c50736f4af94515b288310201f39cde5cc39c2fe52e44c9245b49a88e9"
+
+[[files]]
+file = "config/delivery_questing_2/skins/new/bebus_7.png"
+hash = "078be9ed28718a6c1565885299720972d1c9937a0aec1238b1dc35723a442e7d"
+
+[[files]]
+file = "config/delivery_questing_2/skins/new/bebus_8.png"
+hash = "45a0e3e9dce961b842a160aeb69800985ea785ecb3ecf33b9bcdd22b169bb74f"
+
+[[files]]
+file = "config/delivery_questing_2/skins/sardine.png"
+hash = "6614275ae2a4d8c0d715c2d2a730efe1c7aacebce757e422e531b26d6d7ea900"
+
+[[files]]
+file = "config/delivery_questing_2/skins/sir_coinsalot.png"
+hash = "1d74bc828425f055ccdf76927eaf4363b75e37a4a4c099e0fc02333b6950ef38"
+
+[[files]]
+file = "config/delivery_questing_2/skins/timys_dad.png"
+hash = "c13c702b464923f8ba8aa51e7d097b7b7d3118af99e6a5288597ffdbafcd8e4e"
+
+[[files]]
+file = "config/delivery_questing_2/skins/timys_mom.png"
+hash = "e10a7d0b6ba9951b4615136d5fc1de9d0d7a9d164b48ac87671b3d485fd4755f"
 
 [[files]]
 file = "config/delivery_questing_2/tasks.json"
