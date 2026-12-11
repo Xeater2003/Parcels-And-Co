@@ -98,11 +98,16 @@ hash = "0f39ab18317332ae681ddac6f5ba117d42d05aacec08d6d7fc5d8dc646f07bf8"
 
 [[files]]
 file = "config/delivery_questing_2/tasks.json"
-hash = "cc39b2b99ef9d60a397e381c31719cc43a55deb4ebbbbda6cabfc8d3e3f92aea"
+hash = "b1e81ba916b192253af50831df4350a85ff98f4ae4bbbadb33694b9a484fef90"
 
 [[files]]
 file = "mods/akashic-tome.pw.toml"
 hash = "039ecee245a68300feddca1ea7c7c98de9420cde01fbf32d9e01a1ff79e6c80f"
+metafile = true
+
+[[files]]
+file = "mods/allthecompressed.pw.toml"
+hash = "712bb680e8d2777df81218586fa0725b8a90b4b1e2d1d2b1547cc91b21773638"
 metafile = true
 
 [[files]]
@@ -413,6 +418,11 @@ metafile = true
 [[files]]
 file = "mods/jeitweaker.pw.toml"
 hash = "0646c9cf520012755c0f76feeb16e703b9647fbe2bfea41f34d1be947e080703"
+metafile = true
+
+[[files]]
+file = "mods/just-dire-things.pw.toml"
+hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
 metafile = true
 
 [[files]]

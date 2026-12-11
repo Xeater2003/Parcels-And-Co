@@ -1,12 +1,38 @@
 {
   "tasks": [
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000001",
-      "name": "A New Barn",
-      "description": "I need some wood to build my barn.",
-      "skin": "farmer",
-      "contractorName": "Joe",
-      "profession": "Farmer",
+      "id": "5e56b693-c327-5c2b-a4c9-d94d208d1780",
+      "name": "A Dirt Snack",
+      "description": "",
+      "skin": "gug",
+      "contractorName": "Gug",
+      "profession": "Hungry Neighbour",
+      "forced": false,
+      "minLevel": 0,
+      "dependencies": [],
+      "experience": 5,
+      "money": 0,
+      "items": [
+        {
+          "item": "minecraft:dirt",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "minecraft:sand",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "02cada3d-7a3d-5193-9f9a-a14f075ba96f",
+      "name": "Woodworking",
+      "description": "",
+      "skin": "little_timy",
+      "contractorName": "Little Timy",
+      "profession": "Kid",
       "forced": false,
       "minLevel": 0,
       "dependencies": [],
@@ -15,24 +41,24 @@
       "items": [
         {
           "tag": "minecraft:logs",
-          "amount": 8
+          "amount": 16
         }
       ],
       "fluids": [],
       "rewards": [
         {
-          "item": "minecraft:apple",
+          "item": "minecraft:bread",
           "amount": 32
         }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000002",
-      "name": "Driveway",
-      "description": "I need some cobblestone to pave my driveway.",
-      "skin": "builder",
-      "contractorName": "Bob",
-      "profession": "Builder",
+      "id": "c766c140-29bb-5696-9660-f05bce52eef2",
+      "name": "Light the Mine",
+      "description": "",
+      "skin": "fred",
+      "contractorName": "Fred",
+      "profession": "Miner",
       "forced": false,
       "minLevel": 0,
       "dependencies": [],
@@ -40,52 +66,19 @@
       "money": 0,
       "items": [
         {
-          "tag": "c:cobblestones",
-          "amount": 16
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "minecraft:iron_pickaxe",
-          "amount": 1,
-          "nbt": "{\"minecraft:damage\":100}"
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000003",
-      "name": "An Upgrade",
-      "description": "I need an upgraded pickaxe to mine diamond ore.",
-      "skin": "miner",
-      "contractorName": "Carl",
-      "profession": "Miner",
-      "forced": false,
-      "minLevel": 0,
-      "dependencies": [],
-      "experience": 10,
-      "money": 0,
-      "items": [
-        {
-          "item": "minecraft:iron_pickaxe",
-          "amount": 1,
-          "nbt": "{\"minecraft:damage\":0}"
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "ironchest:gold_chest",
+          "item": "minecraft:torch",
           "amount": 1
         }
-      ]
+      ],
+      "fluids": [],
+      "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000004",
-      "name": "A New Plantation",
-      "description": "I need seeds to start a new wheat plantation.",
-      "skin": "farmer",
-      "contractorName": "Joe",
+      "id": "32c05606-adfb-5c1d-bc1b-86f99f73a0c9",
+      "name": "A Bigger Farm",
+      "description": "",
+      "skin": "timys_mom",
+      "contractorName": "Timy's Mom",
       "profession": "Farmer",
       "forced": false,
       "minLevel": 0,
@@ -94,26 +87,41 @@
       "money": 0,
       "items": [
         {
-          "tag": "c:seeds/wheat",
-          "amount": 16
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
           "item": "minecraft:iron_hoe",
-          "amount": 1,
-          "nbt": "{\"minecraft:damage\":100}"
+          "amount": 1
         }
-      ]
+      ],
+      "fluids": [],
+      "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000005",
-      "name": "Broken Chestplate",
-      "description": "My chestplate broke. I need a new one.",
-      "skin": "knight",
-      "contractorName": "Frank",
-      "profession": "Knight",
+      "id": "de739d09-f442-5b9a-95e7-5e8c6dae048a",
+      "name": "A Temporary Crown",
+      "description": "",
+      "skin": "sir_coinsalot",
+      "contractorName": "Sir Coinsalot the 2nd",
+      "profession": "Noble",
+      "forced": false,
+      "minLevel": 1,
+      "dependencies": [],
+      "experience": 15,
+      "money": 0,
+      "items": [
+        {
+          "item": "minecraft:golden_helmet",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "8ff8e9ca-7d5a-5556-8660-e4314872f2ba",
+      "name": "Even More Wheat",
+      "description": "",
+      "skin": "timys_mom",
+      "contractorName": "Timy's Mom",
+      "profession": "Farmer",
       "forced": false,
       "minLevel": 1,
       "dependencies": [],
@@ -121,78 +129,53 @@
       "money": 0,
       "items": [
         {
-          "item": "minecraft:iron_chestplate",
-          "amount": 1,
-          "nbt": "{\"minecraft:damage\":0}"
+          "item": "botanypots:terracotta_botany_pot",
+          "amount": 1
         }
       ],
       "fluids": [],
       "rewards": [
         {
-          "item": "minecraft:iron_sword",
+          "item": "minecraft:bread",
           "amount": 1
         }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000006",
-      "name": "Lost in the Woods",
-      "description": "I can't find my way out of the woods. I need a compass to find a way out.",
-      "skin": "adventurer",
-      "contractorName": "Alina",
-      "profession": "Adventurer",
+      "id": "3173c142-edb6-5911-83ca-c2c6eb803906",
+      "name": "A Proper Pickaxe",
+      "description": "",
+      "skin": "fred",
+      "contractorName": "Fred",
+      "profession": "Miner",
       "forced": false,
       "minLevel": 1,
-      "dependencies": [],
+      "dependencies": [
+        "c766c140-29bb-5696-9660-f05bce52eef2"
+      ],
       "experience": 10,
       "money": 0,
       "items": [
         {
-          "item": "minecraft:compass",
+          "item": "minecraft:iron_pickaxe",
           "amount": 1
         }
       ],
       "fluids": [],
       "rewards": [
         {
-          "item": "naturescompass:naturescompass",
-          "amount": 1
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000007",
-      "name": "Bakery Needs Help",
-      "description": "I need some wheat so I can bake some fresh bread.",
-      "skin": "baker",
-      "contractorName": "Keneth",
-      "profession": "Baker",
-      "forced": false,
-      "minLevel": 1,
-      "dependencies": [],
-      "experience": 10,
-      "money": 0,
-      "items": [
-        {
-          "tag": "c:crops/wheat",
-          "amount": 6
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "minecraft:baked_potato",
+          "item": "minecraft:coal",
           "amount": 16
         }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000008",
-      "name": "Fisherman's Friend",
-      "description": "I need a new fishing rod, so I can keep fishing.",
-      "skin": "fisher",
-      "contractorName": "Francine",
-      "profession": "Fisher",
+      "id": "d58abccb-53e6-58a9-9ebd-258b1ad3140d",
+      "name": "Farm Opening Invitations",
+      "description": "",
+      "skin": "timys_mom",
+      "contractorName": "Timy's Mom",
+      "profession": "Farmer",
       "forced": false,
       "minLevel": 2,
       "dependencies": [],
@@ -200,36 +183,61 @@
       "money": 0,
       "items": [
         {
-          "item": "minecraft:fishing_rod",
-          "amount": 1,
-          "nbt": "{\"minecraft:damage\":0}"
+          "item": "minecraft:paper",
+          "amount": 16
         }
       ],
       "fluids": [],
       "rewards": [
         {
-          "item": "minecraft:cooked_cod",
-          "amount": 8
+          "item": "botanypots:terracotta_hopper_botany_pot",
+          "amount": 1
         }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000009",
-      "name": "Dolphin Finder",
-      "description": "I was studying dolphins, but I struggle to find one. Could you take a picture of a dolphin with your camera? Make sure to keep the dolphin in the center.",
-      "skin": "zoologist",
-      "contractorName": "Paul",
-      "profession": "Zoologist",
-      "forced": true,
+      "id": "d6dab438-3ec3-5ef6-8109-7ebf10bb62f1",
+      "name": "Up Close",
+      "description": "",
+      "skin": "sardine",
+      "contractorName": "Sardine",
+      "profession": "Collector",
+      "forced": false,
       "minLevel": 2,
       "dependencies": [],
       "experience": 10,
+      "money": 0,
+      "items": [
+        {
+          "tag": "minecraft:fishes",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "minecraft:diamond",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "2e15e690-d126-506b-9be0-75994c865625",
+      "name": "Scary Creeper",
+      "description": "",
+      "skin": "little_timy",
+      "contractorName": "Little Timy",
+      "profession": "Kid",
+      "forced": false,
+      "minLevel": 2,
+      "dependencies": [],
+      "experience": 15,
       "money": 0,
       "items": [
         {
           "item": "camera:image",
           "amount": 1,
-          "nbt": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:dolphin\"]}}}"
+          "nbt": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:creeper\"]}}}"
         }
       ],
       "fluids": [],
@@ -241,131 +249,94 @@
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000010",
-      "name": "Book Shelves",
-      "description": "I need some space to put my precious books.",
-      "skin": "librarian",
-      "contractorName": "Luther",
-      "profession": "Librarian",
+      "id": "9ce933a2-5cf7-58ec-9dbd-b89dc60e3e55",
+      "name": "Storage for the Mine",
+      "description": "",
+      "skin": "fred",
+      "contractorName": "Fred",
+      "profession": "Miner",
       "forced": false,
       "minLevel": 2,
-      "dependencies": [],
+      "dependencies": [
+        "de739d09-f442-5b9a-95e7-5e8c6dae048a"
+      ],
       "experience": 10,
       "money": 0,
       "items": [
         {
-          "tag": "storagedrawers:drawers",
+          "tag": "functionalstorage:drawer",
           "amount": 8
         }
       ],
       "fluids": [],
       "rewards": [
         {
-          "item": "storagedrawers:drawer_key",
-          "amount": 1
-        },
-        {
-          "item": "storagedrawers:quantify_key",
-          "amount": 1
-        },
-        {
-          "item": "storagedrawers:emerald_storage_upgrade",
-          "amount": 1
+          "item": "minecraft:iron_ingot",
+          "amount": 16
         }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000011",
-      "name": "Mining Fool",
-      "description": "I'm too lazy to mine right now, can you get me one of these new robots? I will reward you generously.",
-      "skin": "miner",
-      "contractorName": "Carl",
-      "profession": "Miner",
-      "forced": false,
-      "minLevel": 2,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000003"
-      ],
-      "experience": 10,
-      "money": 0,
-      "items": [
-        {
-          "item": "computercraft:turtle_normal",
-          "amount": 1,
-          "nbt": "{\"computercraft:right_turtle_upgrade\":{id:\"minecraft:diamond_pickaxe\"}}"
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "mekanism:metallurgic_infuser",
-          "amount": 1
-        },
-        {
-          "item": "mekanismgenerators:heat_generator",
-          "amount": 1
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000012",
-      "name": "Renewable Energy",
-      "description": "I need some solar cells on my roof of my RV to save the planet.",
-      "skin": "hippie",
-      "contractorName": "Holger",
-      "profession": "Hippie",
+      "id": "6d5f7efb-9bf1-5fce-8aa0-9492ef165194",
+      "name": "Going Green",
+      "description": "",
+      "skin": "timys_dad",
+      "contractorName": "Timy's Dad",
+      "profession": "Owner of Big Green",
       "forced": false,
       "minLevel": 3,
-      "dependencies": [],
+      "dependencies": [
+        "d58abccb-53e6-58a9-9ebd-258b1ad3140d"
+      ],
       "experience": 10,
       "money": 0,
       "items": [
         {
           "item": "solarflux:sp_1",
-          "amount": 8
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "botanypots:botany_pot",
-          "amount": 4
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000013",
-      "name": "A New Furnace",
-      "description": "My old furnace broke, because it overheated. I need a new one.",
-      "skin": "butcher",
-      "contractorName": "Bernd",
-      "profession": "Butcher",
-      "forced": false,
-      "minLevel": 3,
-      "dependencies": [],
-      "experience": 10,
-      "money": 0,
-      "items": [
-        {
-          "item": "thermal:machine_furnace",
           "amount": 1
         }
       ],
       "fluids": [],
       "rewards": [
         {
-          "item": "minecraft:cooked_beef",
-          "amount": 64
+          "item": "botanypots:terracotta_botany_pot",
+          "amount": 8
         }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000014",
-      "name": "I Need A Villager",
-      "description": "Don't ask why…",
-      "skin": "weirdo",
-      "contractorName": "Evets",
-      "profession": " ",
+      "id": "f39f2c43-7418-57bf-ad0a-a02fdddb3fde",
+      "name": "Wizard Apprentice",
+      "description": "",
+      "skin": "bebus",
+      "contractorName": "Great Bebus the Not So Wise",
+      "profession": "Wizard",
+      "forced": false,
+      "minLevel": 3,
+      "dependencies": [],
+      "experience": 15,
+      "money": 0,
+      "items": [
+        {
+          "item": "ars_nouveau:starbuncle_shards",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "ars_nouveau:glyph_smelt",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "2a3c3226-a059-583f-aba3-619a5e732a74",
+      "name": "A New Collectible",
+      "description": "",
+      "skin": "sardine",
+      "contractorName": "Sardine",
+      "profession": "Collector",
       "forced": false,
       "minLevel": 3,
       "dependencies": [],
@@ -386,38 +357,25 @@
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000015",
-      "name": "Beekeeping",
-      "description": "My honey is a real seller, and I need more bees to fulfill the demand. Would you help me, so I can breed more bees?",
-      "skin": "beekeeper",
-      "contractorName": "Boris",
+      "id": "079f6e73-1d2d-585a-a9ef-96772b6c5eda",
+      "name": "Hives for the Bees",
+      "description": "",
+      "skin": "john_beekeeping",
+      "contractorName": "John Beekeeping",
       "profession": "Beekeeper",
-      "forced": true,
+      "forced": false,
       "minLevel": 3,
       "dependencies": [],
-      "experience": 10,
+      "experience": 15,
       "money": 0,
       "items": [
         {
-          "tag": "minecraft:beehives",
+          "item": "minecraft:beehive",
           "amount": 4
-        },
-        {
-          "item": "resourcefulbees:centrifuge",
-          "amount": 1
         }
       ],
       "fluids": [],
       "rewards": [
-        {
-          "item": "resourcefulbees:apiary_storage",
-          "amount": 1
-        },
-        {
-          "item": "patchouli:guide_book",
-          "amount": 1,
-          "nbt": "{\"patchouli:book\":\"resourcefulbees:fifty_shades_of_bees\"}"
-        },
         {
           "item": "resourcefulbees:t1_apiary",
           "amount": 1
@@ -425,75 +383,72 @@
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000016",
-      "name": "Zombie Horde",
-      "description": "I need a vector plate to push my friends in my direction. They are too sleepy to walk.",
-      "skin": "zombie",
-      "contractorName": "Felix",
-      "profession": "Zombie",
+      "id": "70dabb8a-e211-55c0-9eeb-be62a828d274",
+      "name": "Keep the Creepers Away",
+      "description": "",
+      "skin": "little_timy",
+      "contractorName": "Little Timy",
+      "profession": "Kid",
       "forced": false,
       "minLevel": 3,
-      "dependencies": [],
+      "dependencies": [
+        "2e15e690-d126-506b-9be0-75994c865625"
+      ],
       "experience": 10,
       "money": 0,
       "items": [
         {
-          "item": "darkutils:vector_plate",
-          "amount": 6
+          "item": "mob_grinding_utils:fan",
+          "amount": 4
         }
       ],
       "fluids": [],
       "rewards": [
         {
-          "item": "sophisticatedbackpacks:feeding_upgrade",
-          "amount": 1
+          "item": "minecraft:diamond",
+          "amount": 6
         }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000017",
-      "name": "Cherry Blossom",
-      "description": "I've never visited a Cherry Blossom Forest, would you please send me a photo of this biome? Make sure you are IN the biome when you take the picture. Hint: Use the Nature's Compass",
-      "skin": "adventurer",
-      "contractorName": "Alina",
-      "profession": "Adventurer",
+      "id": "7124d116-4f8d-5caa-819b-e457fe03c24c",
+      "name": "Best Miner Around",
+      "description": "",
+      "skin": "fred",
+      "contractorName": "Fred",
+      "profession": "Miner",
       "forced": false,
-      "minLevel": 4,
+      "minLevel": 3,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000006"
+        "9ce933a2-5cf7-58ec-9dbd-b89dc60e3e55"
       ],
-      "experience": 15,
+      "experience": 10,
       "money": 0,
       "items": [
         {
-          "item": "camera:image",
-          "amount": 1,
-          "nbt": "{\"minecraft:custom_data\":{image:{biome:\"byg:cherry_blossom_forest\"}}}"
+          "item": "minecraft:diamond_pickaxe",
+          "amount": 1
         }
       ],
       "fluids": [],
       "rewards": [
         {
-          "item": "sleeping_bags:red_sleeping_bag",
-          "amount": 1
-        },
-        {
-          "item": "sophisticatedbackpacks:diamond_backpack",
-          "amount": 1
+          "item": "minecraft:lapis_lazuli",
+          "amount": 16
         }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000018",
-      "name": "More Renewable Energy",
-      "description": "I need a serious upgrade to my solar cells to save the earth.",
-      "skin": "hippie",
-      "contractorName": "Holger",
-      "profession": "Hippie",
+      "id": "c489d11b-0cdf-5e56-b688-bb432a7ce89c",
+      "name": "Green the World",
+      "description": "",
+      "skin": "timys_dad",
+      "contractorName": "Timy's Dad",
+      "profession": "Owner of Big Green",
       "forced": false,
       "minLevel": 4,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000012"
+        "6d5f7efb-9bf1-5fce-8aa0-9492ef165194"
       ],
       "experience": 15,
       "money": 0,
@@ -506,61 +461,108 @@
       "fluids": [],
       "rewards": [
         {
-          "item": "botanypots:hopper_botany_pot",
+          "item": "botanypots:terracotta_hopper_botany_pot",
           "amount": 16
         }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000019",
-      "name": "Stone Art",
-      "description": "I need a new Chisel so I can finish my sculpture of my cat.",
-      "skin": "artist",
-      "contractorName": "Annie",
-      "profession": "Artist",
+      "id": "7fa52523-10f4-5384-a247-318b081d3b26",
+      "name": "A Cube in Space",
+      "description": "",
+      "skin": "mark_rover",
+      "contractorName": "Mark Rover",
+      "profession": "Space Enthusiast",
       "forced": false,
       "minLevel": 4,
       "dependencies": [],
+      "experience": 10,
+      "money": 0,
+      "items": [
+        {
+          "item": "minecraft:copper_ingot",
+          "amount": 16
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "mekanism:enrichment_chamber",
+          "amount": 1
+        },
+        {
+          "item": "mekanism:crusher",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "4f3adc57-f410-5a69-86a7-9d908422ba57",
+      "name": "For the Love of the Game",
+      "description": "",
+      "skin": "little_timy",
+      "contractorName": "Little Timy",
+      "profession": "Kid",
+      "forced": false,
+      "minLevel": 4,
+      "dependencies": [
+        "70dabb8a-e211-55c0-9eeb-be62a828d274"
+      ],
       "experience": 15,
       "money": 0,
       "items": [
         {
-          "item": "chiselsandbits:chisel_diamond",
+          "item": "camera:image",
+          "amount": 1,
+          "nbt": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:blaze\"]}}}"
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "6a6046a3-d241-5585-8883-54b12b29cafd",
+      "name": "Hey, I'm Mining Here",
+      "description": "",
+      "skin": "fred",
+      "contractorName": "Fred",
+      "profession": "Miner",
+      "forced": false,
+      "minLevel": 4,
+      "dependencies": [
+        "7124d116-4f8d-5caa-819b-e457fe03c24c"
+      ],
+      "experience": 15,
+      "money": 0,
+      "items": [
+        {
+          "item": "mekanismtools:osmium_paxel",
           "amount": 1
         }
       ],
       "fluids": [],
       "rewards": [
         {
-          "item": "enderstorage:ender_chest",
-          "amount": 2
+          "item": "mekanism:energized_smelter",
+          "amount": 1
         },
         {
-          "item": "minecraft:magenta_dye",
-          "amount": 2
-        },
-        {
-          "item": "minecraft:lime_dye",
-          "amount": 2
-        },
-        {
-          "item": "minecraft:red_dye",
-          "amount": 2
+          "item": "minecraft:diamond",
+          "amount": 16
         }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000020",
-      "name": "Economic Lamps",
-      "description": "I need lamps which doesn't use any energy.",
-      "skin": "hippie",
-      "contractorName": "Holger",
-      "profession": "Hippie",
+      "id": "e495bd62-5117-5378-bfd1-6d498884437f",
+      "name": "Light from Below",
+      "description": "",
+      "skin": "timys_dad",
+      "contractorName": "Timy's Dad",
+      "profession": "Owner of Big Green",
       "forced": false,
       "minLevel": 4,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000018",
-        "edb577e0-608e-11eb-ae93-000000000058"
+        "4f3adc57-f410-5a69-86a7-9d908422ba57"
       ],
       "experience": 15,
       "money": 0,
@@ -573,36 +575,50 @@
       "fluids": [],
       "rewards": [
         {
-          "item": "byg:ametrine_helmet",
-          "amount": 1
-        },
-        {
-          "item": "byg:ametrine_chestplate",
-          "amount": 1
-        },
-        {
-          "item": "byg:ametrine_leggings",
-          "amount": 1
-        },
-        {
-          "item": "byg:ametrine_boots",
+          "item": "solarflux:sp_3",
           "amount": 1
         }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000021",
-      "name": "TNT",
-      "description": "I need some TNT to blow up the nasty creepers in front of my house.",
-      "skin": "builder",
-      "contractorName": "Bob",
-      "profession": "Builder",
+      "id": "622e1162-e502-584b-8414-be2d3f7c955a",
+      "name": "Getting into Art",
+      "description": "",
+      "skin": "timys_mom",
+      "contractorName": "Timy's Mom",
+      "profession": "Farmer",
+      "forced": false,
+      "minLevel": 4,
+      "dependencies": [],
+      "experience": 10,
+      "money": 0,
+      "items": [
+        {
+          "item": "rechiseled:chisel",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "enderstorage:ender_chest",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "041c9105-e86a-562f-9416-81ad20410c89",
+      "name": "Bombing Hell",
+      "description": "",
+      "skin": "little_timy",
+      "contractorName": "Little Timy",
+      "profession": "Kid",
       "forced": false,
       "minLevel": 5,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000002"
+        "4f3adc57-f410-5a69-86a7-9d908422ba57"
       ],
-      "experience": 20,
+      "experience": 15,
       "money": 0,
       "items": [
         {
@@ -613,129 +629,147 @@
       "fluids": [],
       "rewards": [
         {
-          "item": "minecraft:white_concrete",
-          "amount": 64
-        },
-        {
-          "item": "minecraft:white_concrete",
-          "amount": 64
-        },
-        {
-          "item": "minecraft:white_concrete",
-          "amount": 64
-        },
-        {
-          "item": "minecraft:white_concrete",
-          "amount": 64
+          "item": "justdirethings:gooblock_tier2",
+          "amount": 1
         }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000022",
-      "name": "Steel Production",
-      "description": "I need a Crusher to get some steel, I guess I'm just too lazy to craft it myself. Would you help me out?",
-      "skin": "miner",
-      "contractorName": "Carl",
-      "profession": "Miner",
+      "id": "ec42b55d-8bb7-57eb-9e7a-b1f2fa893b37",
+      "name": "Carbon Fibre",
+      "description": "",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
       "forced": false,
       "minLevel": 5,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000011"
-      ],
-      "experience": 15,
+      "dependencies": [],
+      "experience": 25,
       "money": 0,
       "items": [
         {
-          "item": "mekanism:crusher",
-          "amount": 1
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "torchmaster:megatorch",
-          "amount": 1
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000023",
-      "name": "Wet Basement",
-      "description": "My basement is filled with water. I need a pump to clear it.",
-      "skin": "builder",
-      "contractorName": "Bob",
-      "profession": "Builder",
-      "forced": true,
-      "minLevel": 5,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000011"
-      ],
-      "experience": 20,
-      "money": 0,
-      "items": [
-        {
-          "item": "mekanism:electric_pump",
-          "amount": 1
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "mekanism:electrolytic_separator",
-          "amount": 1
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000024",
-      "name": "Crafting Help",
-      "description": "Hey there, I need help with crafting, can you give me a crafter so I can automate my crafting needs?",
-      "skin": "scientist",
-      "contractorName": "Larry",
-      "profession": "Laborant",
-      "forced": false,
-      "minLevel": 5,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000023"
-      ],
-      "experience": 15,
-      "money": 0,
-      "items": [
-        {
-          "item": "rftoolsutility:crafter1",
-          "amount": 1
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "mekanism:jetpack",
-          "amount": 1
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000025",
-      "name": "Honey Overflow",
-      "description": "People always want more honey and my bees just can't keep it up.",
-      "skin": "beekeeper",
-      "contractorName": "Boris",
-      "profession": "Beekeeper",
-      "forced": false,
-      "minLevel": 6,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000015"
-      ],
-      "experience": 20,
-      "money": 0,
-      "items": [
-        {
-          "item": "minecraft:honey_bottle",
+          "item": "oritech:carbon_fibre_strands",
           "amount": 16
         }
       ],
       "fluids": [],
       "rewards": [
+        {
+          "item": "justdirethings:clickert2",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "5323177a-b044-50b6-aae0-2111b11c837c",
+      "name": "Mineral Rich",
+      "description": "",
+      "skin": "gug",
+      "contractorName": "Gug",
+      "profession": "Hungry Neighbour",
+      "forced": false,
+      "minLevel": 5,
+      "dependencies": [
+        "5e56b693-c327-5c2b-a4c9-d94d208d1780"
+      ],
+      "experience": 15,
+      "money": 0,
+      "items": [
+        {
+          "item": "allthecompressed:dirt_2x",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "allthecompressed:sand_2x",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "22443974-1079-5a44-9fc9-06f04e632816",
+      "name": "Every Great Mage Has It",
+      "description": "",
+      "skin": "bebus",
+      "contractorName": "Great Bebus the Not So Wise",
+      "profession": "Wizard",
+      "forced": false,
+      "minLevel": 5,
+      "dependencies": [
+        "f39f2c43-7418-57bf-ad0a-a02fdddb3fde"
+      ],
+      "experience": 20,
+      "money": 0,
+      "items": [
+        {
+          "item": "ars_nouveau:glyph_light",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "ars_nouveau:bookwyrm_charm",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "c513c363-3670-56d1-86f0-3adc0b6f81fa",
+      "name": "Cheer Timy Up",
+      "description": "",
+      "skin": "timys_mom",
+      "contractorName": "Timy's Mom",
+      "profession": "Farmer",
+      "forced": false,
+      "minLevel": 6,
+      "dependencies": [
+        "041c9105-e86a-562f-9416-81ad20410c89"
+      ],
+      "experience": 15,
+      "money": 0,
+      "items": [
+        {
+          "item": "minecraft:tropical_fish",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "ars_nouveau:source_gem",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "6dd7bbfb-c22d-5ab4-87bc-19eaca219960",
+      "name": "Sweet Blocks",
+      "description": "",
+      "skin": "john_beekeeping",
+      "contractorName": "John Beekeeping",
+      "profession": "Beekeeper",
+      "forced": false,
+      "minLevel": 6,
+      "dependencies": [
+        "079f6e73-1d2d-585a-a9ef-96772b6c5eda"
+      ],
+      "experience": 25,
+      "money": 0,
+      "items": [
+        {
+          "item": "minecraft:honey_block",
+          "amount": 16
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "resourcefulbees:t2_apiary",
+          "amount": 1
+        },
         {
           "item": "resourcefulbees:apiary_breeder",
           "amount": 1
@@ -743,158 +777,68 @@
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000026",
-      "name": "Bamboozled",
-      "description": "I need some economic mats to sleep on. My whole family would want them actually.",
-      "skin": "hippie",
-      "contractorName": "Holger",
-      "profession": "Hippie",
+      "id": "2068846c-8ae6-5bea-a025-a653cc8d78b5",
+      "name": "512 Coke Ovens",
+      "description": "",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
       "forced": false,
       "minLevel": 6,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000020"
+      "dependencies": [],
+      "experience": 25,
+      "money": 0,
+      "items": [
+        {
+          "item": "justdirethings:coalblock_t1",
+          "amount": 16
+        }
       ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "mekanism:ingot_steel",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "90e05af2-a76a-5176-8acf-19ddb97e3429",
+      "name": "Storing the Goop",
+      "description": "",
+      "skin": "goop_goblin",
+      "contractorName": "Goop Goblin",
+      "profession": "Goblin",
+      "forced": false,
+      "minLevel": 6,
+      "dependencies": [],
       "experience": 20,
       "money": 0,
       "items": [
         {
-          "item": "quark:bamboo_mat",
+          "item": "sophisticatedstorage:basic_to_copper_tier_upgrade",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "minecraft:slime_ball",
           "amount": 16
         }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "minecraft:jukebox",
-          "amount": 1
-        },
-        {
-          "item": "minecraft:music_disc_pigstep",
-          "amount": 1
-        }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000027",
-      "name": "Tin Equipment",
-      "description": "I need some tin so i can upgrade my gear.",
-      "skin": "blacksmith",
-      "contractorName": "Will",
-      "profession": "Blacksmith",
-      "forced": false,
-      "minLevel": 3,
-      "dependencies": [],
-      "experience": 10,
-      "money": 0,
-      "items": [
-        {
-          "tag": "c:ores/tin",
-          "amount": 16
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "mekanism:energized_smelter",
-          "amount": 1
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000028",
-      "name": "Uranium",
-      "description": "I need some uranium for my \"research\".",
-      "skin": "physicist",
-      "contractorName": "Daniel",
-      "profession": "Nuclear Physicist",
-      "forced": false,
-      "minLevel": 3,
-      "dependencies": [],
-      "experience": 10,
-      "money": 0,
-      "items": [
-        {
-          "tag": "c:ores/uranium",
-          "amount": 4
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "mekanism:enrichment_chamber",
-          "amount": 1
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000029",
-      "name": "Copper Equipment",
-      "description": "I need some copper so i can upgrade my gear.",
-      "skin": "blacksmith",
-      "contractorName": "Will",
-      "profession": "Blacksmith",
-      "forced": false,
-      "minLevel": 3,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000027"
-      ],
-      "experience": 10,
-      "money": 0,
-      "items": [
-        {
-          "tag": "c:ores/copper",
-          "amount": 16
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "thermal:machine_crucible",
-          "amount": 1
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000030",
-      "name": "Magma Heat",
-      "description": "I need some Magma Bricks to keep my forge running longer.",
-      "skin": "blacksmith",
-      "contractorName": "Will",
-      "profession": "Blacksmith",
+      "id": "d6791194-0bc6-5dda-a330-0f5ecff47107",
+      "name": "Opening a Spa",
+      "description": "",
+      "skin": "timys_mom",
+      "contractorName": "Timy's Mom",
+      "profession": "Farmer",
       "forced": false,
       "minLevel": 6,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000029"
-      ],
-      "experience": 10,
-      "money": 0,
-      "items": [
-        {
-          "item": "quark:magma_bricks",
-          "amount": 16
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "camera:image_frame",
-          "amount": 4
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000031",
-      "name": "Kelp Spa",
-      "description": "I need Kelp for a face mask",
-      "skin": "hippie",
-      "contractorName": "Holger",
-      "profession": "Hippie",
-      "forced": false,
-      "minLevel": 6,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000026"
-      ],
-      "experience": 10,
+      "dependencies": [],
+      "experience": 15,
       "money": 0,
       "items": [
         {
@@ -903,86 +847,45 @@
         }
       ],
       "fluids": [],
-      "rewards": [
-        {
-          "item": "quark:white_candle",
-          "amount": 4
-        }
-      ]
+      "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000032",
-      "name": "Finding Nemo",
-      "description": "I want a tropical Fish to put in my aquarium.",
-      "skin": "fisher",
-      "contractorName": "Francine",
-      "profession": "Fisher",
+      "id": "ca7a14ce-d59e-5912-9919-cffb8cf5afa0",
+      "name": "Things to Touch",
+      "description": "",
+      "skin": "sardine",
+      "contractorName": "Sardine",
+      "profession": "Collector",
       "forced": false,
-      "minLevel": 6,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000008"
-      ],
-      "experience": 10,
-      "money": 0,
-      "items": [
-        {
-          "item": "minecraft:tropical_fish_bucket",
-          "amount": 1
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "thermal:machine_chiller",
-          "amount": 1
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000033",
-      "name": "Teleporting Target",
-      "description": "I always wanted to see one of those teleporting creatures. Would you kindly take a picture for me?",
-      "skin": "zoologist",
-      "contractorName": "Paul",
-      "profession": "Zoologist",
-      "forced": false,
-      "minLevel": 6,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000009"
-      ],
-      "experience": 10,
-      "money": 0,
-      "items": [
-        {
-          "item": "camera:image",
-          "amount": 1,
-          "nbt": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:enderman\"]}}}"
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "ironchest:diamond_chest",
-          "amount": 1
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000034",
-      "name": "Ransom Note",
-      "description": "Welcome to the age of computers. This should be your first task here, because I hacked your e-mail provider. Haha. Send me your money.",
-      "skin": "hacker",
-      "contractorName": "Harry",
-      "profession": "Hacker",
-      "forced": true,
       "minLevel": 8,
       "dependencies": [],
-      "experience": 10,
-      "money": 0,
+      "experience": 30,
+      "money": 200,
       "items": [
         {
-          "tag": "c:coins/gold",
+          "item": "industrialforegoing:plastic",
           "amount": 16
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "d0769257-8a53-5ca0-89c1-cd1e085a159a",
+      "name": "Bigger Orders",
+      "description": "",
+      "skin": "timys_dad",
+      "contractorName": "Timy's Dad",
+      "profession": "Owner of Big Green",
+      "forced": false,
+      "minLevel": 8,
+      "dependencies": [],
+      "experience": 20,
+      "money": 100,
+      "items": [
+        {
+          "item": "delivery_questing_2:cardboard_box_tier_1",
+          "amount": 1
         }
       ],
       "fluids": [],
@@ -990,31 +893,148 @@
         {
           "item": "delivery_questing_2:drone_pad",
           "amount": 1
-        },
-        {
-          "item": "minecraft:paper",
-          "amount": 1,
-          "nbt": "{\"minecraft:custom_name\":'{\"text\":\"LOL JK\"}'}"
         }
       ]
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000035",
-      "name": "A New House",
-      "description": "I need a huge amount of logs to build my new house.",
-      "skin": "farmer",
-      "contractorName": "Joe",
-      "profession": "Farmer",
+      "id": "27470c65-4d62-524a-9c79-9446c60532b1",
+      "name": "Sugar Rush",
+      "description": "",
+      "skin": "little_timy",
+      "contractorName": "Little Timy",
+      "profession": "Kid",
       "forced": false,
       "minLevel": 8,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000004"
+        "041c9105-e86a-562f-9416-81ad20410c89"
       ],
-      "experience": 10,
-      "money": 100,
+      "experience": 20,
+      "money": 200,
       "items": [
         {
-          "tag": "minecraft:logs",
+          "item": "minecraft:sugar",
+          "amount": 1024
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "66931fc2-77b3-57a3-b237-1bb2edafeeab",
+      "name": "Bricked Blast Furnaces",
+      "description": "",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
+      "forced": false,
+      "minLevel": 8,
+      "dependencies": [
+        "2068846c-8ae6-5bea-a025-a653cc8d78b5"
+      ],
+      "experience": 30,
+      "money": 300,
+      "items": [
+        {
+          "item": "minecraft:bricks",
+          "amount": 512
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "mekanism:ingot_steel",
+          "amount": 64
+        }
+      ]
+    },
+    {
+      "id": "79693c17-dca3-5e19-8b6a-3cbd4a0014d2",
+      "name": "A Picture of the Cube",
+      "description": "",
+      "skin": "mark_rover",
+      "contractorName": "Mark Rover",
+      "profession": "Space Enthusiast",
+      "forced": false,
+      "minLevel": 9,
+      "dependencies": [],
+      "experience": 60,
+      "money": 400,
+      "items": [
+        {
+          "item": "refinedstorage:4k_storage_disk",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "c88077f7-972e-5279-8240-f0109af6786a",
+      "name": "The Four Elements",
+      "description": "",
+      "skin": "bebus",
+      "contractorName": "Great Bebus the Ever So Slightly Wiser",
+      "profession": "Wizard",
+      "forced": false,
+      "minLevel": 9,
+      "dependencies": [
+        "22443974-1079-5a44-9fc9-06f04e632816"
+      ],
+      "experience": 60,
+      "money": 300,
+      "items": [
+        {
+          "item": "ars_nouveau:earth_essence",
+          "amount": 16
+        },
+        {
+          "item": "ars_nouveau:water_essence",
+          "amount": 16
+        },
+        {
+          "item": "ars_nouveau:air_essence",
+          "amount": 16
+        },
+        {
+          "item": "ars_nouveau:fire_essence",
+          "amount": 16
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "ars_nouveau:arcanist_hood",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:arcanist_robes",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:arcanist_leggings",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:arcanist_boots",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "0843a720-6bf3-57f8-a538-535b772267b3",
+      "name": "A House of Gold",
+      "description": "",
+      "skin": "sir_coinsalot",
+      "contractorName": "Sir Coinsalot the 2nd",
+      "profession": "Noble",
+      "forced": false,
+      "minLevel": 10,
+      "dependencies": [],
+      "experience": 60,
+      "money": 1500,
+      "items": [
+        {
+          "item": "minecraft:gold_block",
           "amount": 256
         }
       ],
@@ -1022,65 +1042,208 @@
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000036",
-      "name": "Energy Reserve",
-      "description": "I want to build up an energy storage, if the world ends. Please make sure it's from renewable sources.",
-      "skin": "hippie",
-      "contractorName": "Holger",
-      "profession": "Hippie",
+      "id": "a2c9e50c-1b8e-55b5-be16-cd461b53627d",
+      "name": "The Three Schools",
+      "description": "",
+      "skin": "bebus",
+      "contractorName": "Great Bebus the Increasingly Wiser",
+      "profession": "Wizard",
       "forced": false,
-      "minLevel": 8,
+      "minLevel": 10,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000031"
+        "c88077f7-972e-5279-8240-f0109af6786a"
       ],
-      "experience": 25,
-      "money": 200,
-      "items": [],
-      "fluids": [
+      "experience": 60,
+      "money": 300,
+      "items": [
         {
-          "fluid": "delivery_questing_2:liquid_energy",
-          "amount": 64000
+          "item": "ars_nouveau:abjuration_essence",
+          "amount": 16
+        },
+        {
+          "item": "ars_nouveau:conjuration_essence",
+          "amount": 16
+        },
+        {
+          "item": "ars_nouveau:manipulation_essence",
+          "amount": 16
         }
       ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "ars_nouveau:sorcerer_hood",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_robes",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_leggings",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_boots",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "e1810ce9-4659-5982-b63d-c4d935cf9e0d",
+      "name": "Green the World II",
+      "description": "",
+      "skin": "timys_dad",
+      "contractorName": "Timy's Dad",
+      "profession": "Owner of Big Green",
+      "forced": false,
+      "minLevel": 10,
+      "dependencies": [
+        "d0769257-8a53-5ca0-89c1-cd1e085a159a"
+      ],
+      "experience": 60,
+      "money": 400,
+      "items": [
+        {
+          "item": "solarflux:sp_3",
+          "amount": 8
+        }
+      ],
+      "fluids": [],
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000037",
-      "name": "Liquid Honey",
-      "description": "I need some honey reserves for the winter.",
-      "skin": "beekeeper",
-      "contractorName": "Boris",
-      "profession": "Beekeeper",
+      "id": "5fc4f51b-5879-531f-ac0a-525a876bf312",
+      "name": "A Glass House",
+      "description": "",
+      "skin": "fool",
+      "contractorName": "Fool",
+      "profession": "Fool",
       "forced": false,
-      "minLevel": 8,
+      "minLevel": 11,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000025"
+        "0843a720-6bf3-57f8-a538-535b772267b3"
       ],
-      "experience": 25,
-      "money": 200,
-      "items": [],
-      "fluids": [
+      "experience": 90,
+      "money": 300,
+      "items": [
         {
-          "fluid": "resourcefulbees:honey",
-          "amount": 4000
+          "item": "minecraft:glass",
+          "amount": 256
         }
       ],
+      "fluids": [],
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000038",
-      "name": "Even More Renewable Energy",
-      "description": "I need another upgrade to my solar cells to power the neighbors house too.",
-      "skin": "hippie",
-      "contractorName": "Holger",
-      "profession": "Hippie",
+      "id": "5e76f699-efb6-58b9-ac34-a0af5c292409",
+      "name": "Curing a Sugar Addiction",
+      "description": "",
+      "skin": "little_timy",
+      "contractorName": "Little Timy",
+      "profession": "Kid",
+      "forced": false,
+      "minLevel": 11,
+      "dependencies": [
+        "27470c65-4d62-524a-9c79-9446c60532b1"
+      ],
+      "experience": 100,
+      "money": 400,
+      "items": [
+        {
+          "item": "ars_nouveau:glyph_heal",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "4f53f55a-32a9-5d5b-8115-a08fcc34463e",
+      "name": "Plant Powered",
+      "description": "",
+      "skin": "timys_dad",
+      "contractorName": "Timy's Dad",
+      "profession": "Owner of Big Green",
+      "forced": false,
+      "minLevel": 12,
+      "dependencies": [],
+      "experience": 70,
+      "money": 400,
+      "items": [
+        {
+          "item": "mekanismgenerators:gas_burning_generator",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "c0f66c4c-2b54-5bb7-b2ee-1a2cc456e411",
+      "name": "Too Many Zombies",
+      "description": "",
+      "skin": "fred",
+      "contractorName": "Fred",
+      "profession": "Miner",
+      "forced": false,
+      "minLevel": 12,
+      "dependencies": [
+        "6a6046a3-d241-5585-8883-54b12b29cafd"
+      ],
+      "experience": 70,
+      "money": 400,
+      "items": [
+        {
+          "item": "mob_grinding_utils:saw",
+          "amount": 1
+        },
+        {
+          "item": "mob_grinding_utils:saw_upgrade_smite",
+          "amount": 10
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "7bd795a9-70c7-5653-b7b5-c4365225c905",
+      "name": "The Queen",
+      "description": "",
+      "skin": "little_timy",
+      "contractorName": "Little Timy",
+      "profession": "Kid",
       "forced": false,
       "minLevel": 13,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000089"
+        "5e76f699-efb6-58b9-ac34-a0af5c292409"
       ],
       "experience": 100,
-      "money": 200,
+      "money": 300,
+      "items": [
+        {
+          "item": "camera:image",
+          "amount": 1,
+          "nbt": "{\"minecraft:custom_data\":{image:{entities:[\"the_bumblezone:bee_queen\"]}}}"
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "65680051-1bcc-5499-9206-4d4a628ef0c5",
+      "name": "Green the World III",
+      "description": "",
+      "skin": "timys_dad",
+      "contractorName": "Timy's Dad",
+      "profession": "Owner of Big Green",
+      "forced": false,
+      "minLevel": 13,
+      "dependencies": [
+        "e1810ce9-4659-5982-b63d-c4d935cf9e0d"
+      ],
+      "experience": 110,
+      "money": 400,
       "items": [
         {
           "item": "solarflux:sp_4",
@@ -1091,341 +1254,37 @@
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000039",
-      "name": "Sugar Reserve",
-      "description": "I need a lot of sugar to survive the winter.",
-      "skin": "baker",
-      "contractorName": "Keneth",
-      "profession": "Baker",
+      "id": "8938949e-cbdd-56db-971a-062ff2fb3c5b",
+      "name": "Tired of Stairs",
+      "description": "",
+      "skin": "fred",
+      "contractorName": "Fred",
+      "profession": "Miner",
       "forced": false,
-      "minLevel": 8,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000007"
-      ],
-      "experience": 50,
-      "money": 400,
-      "items": [
-        {
-          "item": "minecraft:sugar",
-          "amount": 1024
-        }
-      ],
-      "fluids": [],
-      "rewards": [
-        {
-          "item": "minecraft:bread",
-          "amount": 64
-        },
-        {
-          "item": "minecraft:bread",
-          "amount": 64
-        },
-        {
-          "item": "minecraft:bread",
-          "amount": 64
-        },
-        {
-          "item": "minecraft:bread",
-          "amount": 64
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000040",
-      "name": "New Gloves",
-      "description": "I need some latex to create new gloves.",
-      "skin": "scientist",
-      "contractorName": "Larry",
-      "profession": "Laborant",
-      "forced": false,
-      "minLevel": 8,
+      "minLevel": 14,
       "dependencies": [],
-      "experience": 50,
-      "money": 400,
-      "items": [],
-      "fluids": [
-        {
-          "fluid": "industrialforegoing:latex",
-          "amount": 2000
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000041",
-      "name": "Biofuel",
-      "description": "I just bought a new generator and don't want to fuel it with normal gas. Can you produce some biofuel for me?",
-      "skin": "hippie",
-      "contractorName": "Holger",
-      "profession": "Hippie",
-      "forced": true,
-      "minLevel": 9,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000016"
-      ],
-      "experience": 60,
-      "money": 400,
-      "items": [],
-      "fluids": [
-        {
-          "fluid": "industrialforegoing:biofuel",
-          "amount": 8000
-        }
-      ],
-      "rewards": [
-        {
-          "item": "mekansim:quantum_entangloporter",
-          "amount": 2
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000042",
-      "name": "Storage Needs",
-      "description": "I need more storage to store all my \"scientific\" data.",
-      "skin": "scientist",
-      "contractorName": "Larry",
-      "profession": "Laborant",
-      "forced": false,
-      "minLevel": 9,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000040"
-      ],
-      "experience": 60,
-      "money": 400,
+      "experience": 110,
+      "money": 450,
       "items": [
         {
-          "item": "refinedstorage:16k_storage_disk",
-          "amount": 1
+          "tag": "elevatorid:elevators",
+          "amount": 64
         }
       ],
       "fluids": [],
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000043",
-      "name": "Village Research",
-      "description": "I'm conducting a study about the natural behavior of villagers and golems. Would you please take a picture of an iron golem next to a villager?",
-      "skin": "zoologist",
-      "contractorName": "Paul",
-      "profession": "Zoologist",
-      "forced": false,
-      "minLevel": 10,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000033"
-      ],
-      "experience": 60,
-      "money": 400,
-      "items": [
-        {
-          "item": "camera:image",
-          "amount": 1,
-          "nbt": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:villager\",\"minecraft:iron_golem\"]}}}"
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000044",
-      "name": "Castle of Glass",
-      "description": "I need some fancy glass to build my new house.",
-      "skin": "builder",
-      "contractorName": "Bob",
-      "profession": "Builder",
-      "forced": false,
-      "minLevel": 10,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000021"
-      ],
-      "experience": 60,
-      "money": 400,
-      "items": [
-        {
-          "item": "quark:framed_glass",
-          "amount": 256
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000045",
-      "name": "Better Iron",
-      "description": "I need better iron to craft better armor. Please help me out again.",
-      "skin": "blacksmith",
-      "contractorName": "Will",
-      "profession": "Blacksmith",
-      "forced": false,
-      "minLevel": 11,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000030"
-      ],
-      "experience": 100,
-      "money": 400,
-      "items": [
-        {
-          "item": "pneumaticcraft:ingot_iron_compressed",
-          "amount": 32
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000046",
-      "name": "Withering",
-      "description": "I heard of a crazy dark creature. I once saw it in my nightmares, can you take a picture of a wither?",
-      "skin": "adventurer",
-      "contractorName": "Alina",
-      "profession": "Adventurer",
-      "forced": false,
-      "minLevel": 15,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000017"
-      ],
-      "experience": 100,
-      "money": 500,
-      "items": [
-        {
-          "item": "camera:image",
-          "amount": 1,
-          "nbt": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:wither\"]}}}"
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000047",
-      "name": "Zombie Horde",
-      "description": "I need a vector plate to push more of my friends in my direction. The old ones are far too slow.",
-      "skin": "zombie",
-      "contractorName": "Felix",
-      "profession": "Zombie",
-      "forced": false,
-      "minLevel": 12,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000016"
-      ],
-      "experience": 60,
-      "money": 400,
-      "items": [
-        {
-          "item": "darkutils:vector_plate_fast",
-          "amount": 12
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000048",
-      "name": "PCB-Etching",
-      "description": "I need some etching acid to etch some PCBs.",
-      "skin": "scientist",
-      "contractorName": "Larry",
-      "profession": "Laborant",
-      "forced": false,
-      "minLevel": 12,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000040"
-      ],
-      "experience": 60,
-      "money": 400,
-      "items": [],
-      "fluids": [
-        {
-          "fluid": "pneumaticcraft:etching_acid",
-          "amount": 2000
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000049",
-      "name": "Advanced Pressure",
-      "description": "I need to install new pressure tubes in my workshop.",
-      "skin": "builder",
-      "contractorName": "Bob",
-      "profession": "Builder",
-      "forced": false,
-      "minLevel": 13,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000044"
-      ],
-      "experience": 120,
-      "money": 400,
-      "items": [
-        {
-          "item": "pneumaticcraft:advanced_pressure_tube",
-          "amount": 8
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000050",
-      "name": "Are Dragons Real?",
-      "description": "I never saw a real dragon, please take a picture when you see one.",
-      "skin": "knight",
-      "contractorName": "Frank",
-      "profession": "Knight",
-      "forced": false,
-      "minLevel": 16,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000005"
-      ],
-      "experience": 100,
-      "money": 500,
-      "items": [
-        {
-          "item": "camera:image",
-          "amount": 1,
-          "nbt": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:ender_dragon\"]}}}"
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000051",
-      "name": "Cool Shells",
-      "description": "I heard of those cool shells that are used to create portable chests. I want some of them, please.",
-      "skin": "adventurer",
-      "contractorName": "Alina",
-      "profession": "Adventurer",
-      "forced": false,
-      "minLevel": 17,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000046",
-        "edb577e0-608e-11eb-ae93-000000000050"
-      ],
-      "experience": 70,
-      "money": 400,
-      "items": [
-        {
-          "item": "minecraft:shulker_shell",
-          "amount": 8
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000052",
-      "name": "Steel Beams",
-      "description": "I need a lot of steel to make some steel beams, so I can build a house.",
-      "skin": "builder",
-      "contractorName": "Bob",
-      "profession": "Builder",
+      "id": "be13b5e3-fd85-5947-ab3a-92a8229d12d1",
+      "name": "Steel for LV",
+      "description": "",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
       "forced": false,
       "minLevel": 14,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000049",
-        "edb577e0-608e-11eb-ae93-000000000028",
-        "edb577e0-608e-11eb-ae93-000000000061"
+        "66931fc2-77b3-57a3-b237-1bb2edafeeab"
       ],
       "experience": 110,
       "money": 500,
@@ -1439,231 +1298,311 @@
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000053",
-      "name": "Do Not Eat",
-      "description": "I need some yellow cake uranium to conduct some research.",
-      "skin": "physicist",
-      "contractorName": "Daniel",
-      "profession": "Nuclear Physicist",
+      "id": "caa1cd87-3de6-5ff9-aa26-97a365655920",
+      "name": "Good for the Skin",
+      "description": "",
+      "skin": "timys_mom",
+      "contractorName": "Timy's Mom",
+      "profession": "Farmer",
+      "forced": false,
+      "minLevel": 15,
+      "dependencies": [],
+      "experience": 90,
+      "money": 500,
+      "items": [
+        {
+          "item": "minecraft:bone",
+          "amount": 6400
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "94cbbdab-86be-53b9-9064-d538e177a8ff",
+      "name": "More Nutrients",
+      "description": "",
+      "skin": "gug",
+      "contractorName": "Gug",
+      "profession": "Hungry Neighbour",
       "forced": false,
       "minLevel": 15,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000052"
+        "5323177a-b044-50b6-aae0-2111b11c837c"
       ],
-      "experience": 110,
+      "experience": 90,
       "money": 500,
       "items": [
         {
-          "tag": "c:yellow_cake_uranium",
-          "amount": 8
+          "item": "allthecompressed:clay_4x",
+          "amount": 1
         }
       ],
       "fluids": [],
-      "rewards": [
-        {
-          "item": "mekanism:hazmat_mask",
-          "amount": 1
-        },
-        {
-          "item": "mekanism:hazmat_gown",
-          "amount": 1
-        },
-        {
-          "item": "mekanism:hazmat_pants",
-          "amount": 1
-        },
-        {
-          "item": "mekanism:hazmat_boots",
-          "amount": 1
-        }
-      ]
+      "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000054",
-      "name": "Do Not Open",
-      "description": "(§$Q§(/$&§$§(%)$=%$%&§&$(!\"$§%($§%&$§$=)§\"$ Sent from my mPhone",
-      "skin": "weirdo",
-      "contractorName": "Evets",
-      "profession": " ",
+      "id": "1cc2b9a5-26c6-55f1-9346-bd2594c25215",
+      "name": "Here Be Dragons",
+      "description": "",
+      "skin": "little_timy",
+      "contractorName": "Little Timy",
+      "profession": "Kid",
       "forced": false,
       "minLevel": 15,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000014",
-        "edb577e0-608e-11eb-ae93-000000000053"
-      ],
-      "experience": 110,
-      "money": 500,
-      "items": [],
-      "fluids": [
-        {
-          "fluid": "mekanism:hydrofluoric_acid",
-          "amount": 2000
-        }
-      ],
-      "rewards": [
-        {
-          "item": "mekanism:radioactive_waste_barrel",
-          "amount": 1
-        }
-      ]
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000055",
-      "name": "Plutonium Pellets",
-      "description": "My experiments worked, but now I need some plutonium pellets to continue my work.",
-      "skin": "physicist",
-      "contractorName": "Daniel",
-      "profession": "Nuclear Physicist",
-      "forced": false,
-      "minLevel": 16,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000053",
-        "edb577e0-608e-11eb-ae93-000000000054"
-      ],
-      "experience": 110,
-      "money": 500,
-      "items": [
-        {
-          "tag": "c:pellets/plutonium",
-          "amount": 1
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000056",
-      "name": "Dog Training",
-      "description": "I need to train some dogs to help blind people. Would you kindly get me some bones.",
-      "skin": "zoologist",
-      "contractorName": "Paul",
-      "profession": "Zoologist",
-      "forced": false,
-      "minLevel": 16,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000043"
+        "7bd795a9-70c7-5653-b7b5-c4365225c905"
       ],
       "experience": 80,
-      "money": 400,
-      "items": [
-        {
-          "tag": "c:bones",
-          "amount": 13824
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000057",
-      "name": "Compressium",
-      "description": "I need new material to work. Make sure to compress it, so it's easier to transport.",
-      "skin": "builder",
-      "contractorName": "Bob",
-      "profession": "Builder",
-      "forced": false,
-      "minLevel": 16,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000052"
-      ],
-      "experience": 80,
-      "money": 400,
-      "items": [
-        {
-          "item": "compressium:cobblestone_5",
-          "amount": 1
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000058",
-      "name": "Weird Creatures",
-      "description": "I recently heard of upright walking pigs. Can you send me a picture of a piglin?",
-      "skin": "zoologist",
-      "contractorName": "Paul",
-      "profession": "Zoologist",
-      "forced": false,
-      "minLevel": 4,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000009"
-      ],
-      "experience": 10,
-      "money": 0,
+      "money": 500,
       "items": [
         {
           "item": "camera:image",
           "amount": 1,
-          "nbt": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:piglin\"]}}}"
+          "nbt": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:ender_dragon\"]}}}"
         }
       ],
       "fluids": [],
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000059",
-      "name": "More More Renewable Energy",
-      "description": "My world saving operation is going well. I need more upgrades!",
-      "skin": "hippie",
-      "contractorName": "Holger",
-      "profession": "Hippie",
+      "id": "9e7ca1f6-9288-591f-860e-9386574f3a9e",
+      "name": "Green the World IV",
+      "description": "",
+      "skin": "timys_dad",
+      "contractorName": "Timy's Dad",
+      "profession": "Owner of Big Green",
+      "forced": false,
+      "minLevel": 15,
+      "dependencies": [
+        "65680051-1bcc-5499-9206-4d4a628ef0c5"
+      ],
+      "experience": 100,
+      "money": 500,
+      "items": [
+        {
+          "item": "solarflux:sp_5",
+          "amount": 8
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "44bad423-ae32-5387-b0e1-5934dd62d7a3",
+      "name": "Another Me",
+      "description": "",
+      "skin": "sardine",
+      "contractorName": "Sardine",
+      "profession": "Collector",
+      "forced": false,
+      "minLevel": 16,
+      "dependencies": [],
+      "experience": 110,
+      "money": 500,
+      "items": [
+        {
+          "item": "ars_nouveau:glyph_summon_decoy",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "331d5774-afec-5c89-9c65-6a6578effcbc",
+      "name": "Just Borrowing It",
+      "description": "",
+      "skin": "bebus",
+      "contractorName": "Bebus the Wise",
+      "profession": "Wizard",
       "forced": false,
       "minLevel": 16,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000038"
+        "a2c9e50c-1b8e-55b5-be16-cd461b53627d"
       ],
-      "experience": 80,
+      "experience": 120,
+      "money": 500,
+      "items": [
+        {
+          "item": "ars_nouveau:archmage_spell_book",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "ars_nouveau:archmage_spell_book",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:paper",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "ddad9c49-b599-5ddb-85dd-76f5d52c409d",
+      "name": "Stones to Throw",
+      "description": "",
+      "skin": "fool",
+      "contractorName": "Fool",
+      "profession": "Fool",
+      "forced": false,
+      "minLevel": 16,
+      "dependencies": [
+        "5fc4f51b-5879-531f-ac0a-525a876bf312"
+      ],
+      "experience": 100,
       "money": 400,
       "items": [
         {
-          "item": "solarflux:sp_6",
-          "amount": 16
+          "item": "allthecompressed:stone_4x",
+          "amount": 1
         }
       ],
       "fluids": [],
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000060",
-      "name": "Smooth Compressium",
-      "description": "I need smoother material to work. Make sure to compress it again!",
-      "skin": "builder",
-      "contractorName": "Bob",
-      "profession": "Builder",
+      "id": "cb175d38-5267-5ca7-932f-e3359afa9c2c",
+      "name": "Kickstarting the Farm",
+      "description": "",
+      "skin": "timys_mom",
+      "contractorName": "Timy's Mom",
+      "profession": "Farmer",
       "forced": false,
       "minLevel": 17,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000057"
+        "caa1cd87-3de6-5ff9-aa26-97a365655920"
       ],
       "experience": 80,
       "money": 600,
       "items": [
         {
-          "item": "compressium:stone_4",
-          "amount": 1
+          "item": "mysticalagriculture:inferium_seeds",
+          "amount": 512
         }
       ],
       "fluids": [],
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000061",
-      "name": "Alloy-Way",
-      "description": "I need alloys to conduct some experiments.",
-      "skin": "scientist",
-      "contractorName": "Larry",
-      "profession": "Laborant",
+      "id": "e5fa4a55-0aed-5666-9fd7-9c3bf29cdf41",
+      "name": "Green the World V",
+      "description": "",
+      "skin": "timys_dad",
+      "contractorName": "Timy's Dad",
+      "profession": "Owner of Big Green",
       "forced": false,
-      "minLevel": 14,
+      "minLevel": 17,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000040"
+        "9e7ca1f6-9288-591f-860e-9386574f3a9e"
       ],
-      "experience": 70,
+      "experience": 80,
+      "money": 600,
+      "items": [
+        {
+          "item": "solarflux:sp_6",
+          "amount": 8
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "02ada95b-6b42-5b03-ac08-cb215a4cb7e0",
+      "name": "Exposure Therapy",
+      "description": "",
+      "skin": "little_timy",
+      "contractorName": "Little Timy",
+      "profession": "Kid",
+      "forced": false,
+      "minLevel": 17,
+      "dependencies": [
+        "1cc2b9a5-26c6-55f1-9346-bd2594c25215"
+      ],
+      "experience": 80,
       "money": 400,
       "items": [
         {
-          "tag": "mekanism:alloys/atomic",
+          "item": "camera:image",
+          "amount": 1,
+          "nbt": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:warden\"]}}}"
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "65a20ee0-890b-52d6-ad43-50010d48f898",
+      "name": "Studying the Goo",
+      "description": "",
+      "skin": "bebus",
+      "contractorName": "Great Bebus the Wise",
+      "profession": "Wizard",
+      "forced": false,
+      "minLevel": 18,
+      "dependencies": [
+        "331d5774-afec-5c89-9c65-6a6578effcbc"
+      ],
+      "experience": 100,
+      "money": 650,
+      "items": [
+        {
+          "item": "justdirethings:gooblock_tier4",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": [
+        {
+          "item": "justdirethings:gooblock_tier4",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "047ee2c3-9a58-5a3d-9aae-71744d3bce50",
+      "name": "A Bad Honey Year",
+      "description": "",
+      "skin": "john_beekeeping",
+      "contractorName": "John Beekeeping",
+      "profession": "Beekeeper",
+      "forced": false,
+      "minLevel": 18,
+      "dependencies": [
+        "6dd7bbfb-c22d-5ab4-87bc-19eaca219960"
+      ],
+      "experience": 100,
+      "money": 650,
+      "items": [],
+      "fluids": [
+        {
+          "fluid": "resourcefulbees:honey",
+          "amount": 512000
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "32a3c42f-22dc-5e75-9157-147f752c8fa5",
+      "name": "Industrial Needs",
+      "description": "",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
+      "forced": false,
+      "minLevel": 19,
+      "dependencies": [
+        "be13b5e3-fd85-5947-ab3a-92a8229d12d1",
+        "65a20ee0-890b-52d6-ad43-50010d48f898"
+      ],
+      "experience": 110,
+      "money": 1000,
+      "items": [
+        {
+          "item": "mekanism:alloy_atomic",
           "amount": 64
         }
       ],
@@ -1671,22 +1610,45 @@
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000062",
-      "name": "Floppy Storage",
-      "description": "I need storage to store my research data.",
-      "skin": "scientist",
-      "contractorName": "Larry",
-      "profession": "Laborant",
+      "id": "f0558664-e3a2-59ed-be37-018878520d1c",
+      "name": "Eggs Instead",
+      "description": "",
+      "skin": "fool",
+      "contractorName": "Fool",
+      "profession": "Fool",
       "forced": false,
-      "minLevel": 6,
+      "minLevel": 19,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000024"
+        "ddad9c49-b599-5ddb-85dd-76f5d52c409d"
       ],
-      "experience": 15,
-      "money": 0,
+      "experience": 100,
+      "money": 1000,
       "items": [
         {
-          "item": "computercraft:disk",
+          "item": "minecraft:egg",
+          "amount": 2048
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "e511f585-229a-5d70-83b0-1f876469eae1",
+      "name": "The Great Hum",
+      "description": "",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
+      "forced": false,
+      "minLevel": 20,
+      "dependencies": [
+        "32a3c42f-22dc-5e75-9157-147f752c8fa5"
+      ],
+      "experience": 110,
+      "money": 750,
+      "items": [
+        {
+          "item": "mekanism:reprocessed_fissile_fragment",
           "amount": 1
         }
       ],
@@ -1694,233 +1656,111 @@
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000063",
-      "name": "Mystical Farming",
-      "description": "I want to switch over to alternative farming methods",
-      "skin": "farmer",
-      "contractorName": "Joe",
-      "profession": "Farmer",
+      "id": "910b9b36-ec0b-5c85-8a64-0140afc8b8db",
+      "name": "Nectar of the Gods",
+      "description": "",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
       "forced": false,
-      "minLevel": 17,
+      "minLevel": 20,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000056"
+        "32a3c42f-22dc-5e75-9157-147f752c8fa5"
       ],
-      "experience": 80,
-      "money": 600,
-      "items": [
-        {
-          "item": "mysticalagriculture:tertium_farmland",
-          "amount": 32
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000064",
-      "name": "More Space",
-      "description": "I need more space around my office.",
-      "skin": "manager",
-      "contractorName": "Marc",
-      "profession": "Manager",
-      "forced": false,
-      "minLevel": 18,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000065"
-      ],
-      "experience": 80,
-      "money": 650,
-      "items": [
-        {
-          "item": "compactmachines:machine_maximum",
-          "amount": 3
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000065",
-      "name": "Workflow Upgrade",
-      "description": "Our workflow needs to get more efficient.",
-      "skin": "manager",
-      "contractorName": "Marc",
-      "profession": "Manager",
-      "forced": false,
-      "minLevel": 18,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000041"
-      ],
-      "experience": 80,
-      "money": 650,
-      "items": [
-        {
-          "item": "industrialforegoing:speed_addon_2",
-          "amount": 4
-        },
-        {
-          "item": "industrialforegoing:efficiency_addon_2",
-          "amount": 4
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000066",
-      "name": "Honeycomb",
-      "description": "I can't keep up with the demand. I have to outsource my production.",
-      "skin": "beekeeper",
-      "contractorName": "Boris",
-      "profession": "Beekeeper",
-      "forced": false,
-      "minLevel": 18,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000037"
-      ],
-      "experience": 80,
-      "money": 650,
-      "items": [
-        {
-          "tag": "resourcefulbees:resourceful_honeycomb_block",
-          "amount": 256
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000067",
-      "name": "Fast Travel",
-      "description": "My mother lives far away and I need a quick way to visit her.",
-      "skin": "adventurer",
-      "contractorName": "Alina",
-      "profession": "Adventurer",
-      "forced": false,
-      "minLevel": 18,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000051"
-      ],
-      "experience": 80,
-      "money": 650,
-      "items": [
-        {
-          "tag": "c:ender_pearls",
-          "amount": 96
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000068",
-      "name": "Polonium",
-      "description": "My experiments with plutonium worked, but now I need some polonium pellets to continue my work.",
-      "skin": "physicist",
-      "contractorName": "Daniel",
-      "profession": "Nuclear Physicist",
-      "forced": false,
-      "minLevel": 19,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000055"
-      ],
-      "experience": 100,
-      "money": 1000,
-      "items": [
-        {
-          "tag": "c:pellets/polonium",
-          "amount": 8
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000069",
-      "name": "D-T Fuel",
-      "description": "I made a reality-breaking discovery! If this works I can generate near infinite power! Help me get some fuel.",
-      "skin": "physicist",
-      "contractorName": "Daniel",
-      "profession": "Nuclear Physicist",
-      "forced": false,
-      "minLevel": 19,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000068"
-      ],
-      "experience": 100,
-      "money": 1000,
-      "items": [
-        {
-          "item": "mekanismgenerators:hohlraum",
-          "amount": 1
-        }
-      ],
+      "experience": 110,
+      "money": 750,
+      "items": [],
       "fluids": [
         {
-          "fluid": "mekanismgenerators:fusion_fuel",
-          "amount": 1000
+          "fluid": "oritech:still_oil",
+          "amount": 64000
         }
       ],
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000070",
-      "name": "Business Time",
-      "description": "Hello, this is the beginning of a great business relationship. Prepare for expansion, my friend. Let's start with some PCBs.",
-      "skin": "investor",
-      "contractorName": "Igor",
-      "profession": "Investor",
+      "id": "305a75ee-6cea-5e1b-b076-931a7a0d8974",
+      "name": "A Castle of Gold",
+      "description": "",
+      "skin": "sir_coinsalot",
+      "contractorName": "Sir Coinsalot the 2nd",
+      "profession": "Noble",
       "forced": false,
       "minLevel": 20,
-      "dependencies": [],
-      "experience": 110,
-      "money": 750,
+      "dependencies": [
+        "f0558664-e3a2-59ed-be37-018878520d1c"
+      ],
+      "experience": 130,
+      "money": 5000,
       "items": [
         {
-          "item": "pneumaticcraft:advanced_pcb",
-          "amount": 256
+          "item": "minecraft:gold_block",
+          "amount": 12000
         }
       ],
       "fluids": [],
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000071",
-      "name": "More Smooth Compressium",
-      "description": "I need even more material to work. Make sure to compress it, so it's easier to transport.",
-      "skin": "builder",
-      "contractorName": "Bob",
-      "profession": "Builder",
+      "id": "59c5b082-1004-59dd-af8e-9be07b36d31e",
+      "name": "Endless Research",
+      "description": "",
+      "skin": "bebus",
+      "contractorName": "Great Bebus the Wisest",
+      "profession": "Wizard",
       "forced": false,
-      "minLevel": 20,
+      "minLevel": 22,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000057"
+        "65a20ee0-890b-52d6-ad43-50010d48f898"
       ],
-      "experience": 110,
-      "money": 750,
+      "experience": 130,
+      "money": 1000,
       "items": [
         {
-          "item": "compressium:stone_6",
-          "amount": 1
+          "item": "ars_nouveau:source_gem",
+          "amount": 1024
         }
       ],
       "fluids": [],
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000072",
-      "name": "Ultimate Renewable Energy",
-      "description": "My world saving operation is nearly complete. These cells should power the whole city.",
-      "skin": "hippie",
-      "contractorName": "Holger",
-      "profession": "Hippie",
+      "id": "58f4bd6b-18ca-5716-961e-adcab3eaa976",
+      "name": "A Bridge of Glass",
+      "description": "",
+      "skin": "fool",
+      "contractorName": "Fool",
+      "profession": "Fool",
       "forced": false,
-      "minLevel": 21,
+      "minLevel": 22,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000059",
-        "edb577e0-608e-11eb-ae93-000000000051"
+        "f0558664-e3a2-59ed-be37-018878520d1c"
       ],
-      "experience": 120,
+      "experience": 130,
+      "money": 750,
+      "items": [
+        {
+          "item": "minecraft:glass",
+          "amount": 27648
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "c67ee3d8-c7ef-50ed-b807-2f2502f14ea4",
+      "name": "Green the World VI",
+      "description": "",
+      "skin": "timys_dad",
+      "contractorName": "Timy's Dad",
+      "profession": "Owner of Big Green",
+      "forced": false,
+      "minLevel": 22,
+      "dependencies": [
+        "e5fa4a55-0aed-5666-9fd7-9c3bf29cdf41",
+        "910b9b36-ec0b-5c85-8a64-0140afc8b8db"
+      ],
+      "experience": 130,
       "money": 1000,
       "items": [
         {
@@ -1932,137 +1772,107 @@
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000073",
-      "name": "City of Glass",
-      "description": "I need a huge amount of glass to build a futuristic city.",
-      "skin": "builder",
-      "contractorName": "Bob",
-      "profession": "Builder",
+      "id": "e189cad0-028c-5047-8c41-31f0ffabb8ad",
+      "name": "A Small Accident",
+      "description": "",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
       "forced": false,
-      "minLevel": 21,
+      "minLevel": 23,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000044"
+        "e511f585-229a-5d70-83b0-1f876469eae1"
       ],
-      "experience": 120,
-      "money": 1000,
-      "items": [
-        {
-          "tag": "c:glass_blocks",
-          "amount": 27648
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000074",
-      "name": "Ultimate Energy Reserve",
-      "description": "I want to expand my energy storage, if the world ends. Please make sure it's from renewable sources.",
-      "skin": "hippie",
-      "contractorName": "Holger",
-      "profession": "Hippie",
-      "forced": false,
-      "minLevel": 21,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000036"
-      ],
-      "experience": 120,
-      "money": 1000,
-      "items": [],
-      "fluids": [
-        {
-          "fluid": "delivery_questing_2:liquid_energy",
-          "amount": 1024000
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000075",
-      "name": "Witherproof Castle",
-      "description": "I need a new castle, becuase a wither destroyed my old one. This time I want to see-through my walls.",
-      "skin": "knight",
-      "contractorName": "Frank",
-      "profession": "Knight",
-      "forced": false,
-      "minLevel": 22,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000063"
-      ],
-      "experience": 130,
-      "money": 1000,
-      "items": [
-        {
-          "item": "mysticalagriculture:witherproof_glass",
-          "amount": 256
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000076",
-      "name": "Welcome to the Club",
-      "description": "I want to invest in a local club, and they want some RGB Lights to go with the flow.",
-      "skin": "investor",
-      "contractorName": "Igor",
-      "profession": "Investor",
-      "forced": false,
-      "minLevel": 22,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000070"
-      ],
-      "experience": 130,
+      "experience": 140,
       "money": 750,
       "items": [
         {
-          "item": "resourcefulbees:color_honeycomb_block",
-          "amount": 512
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000077",
-      "name": "Dimensional Shards",
-      "description": "I heard of dimenionsional shards. I want to experiment with them.",
-      "skin": "scientist",
-      "contractorName": "Larry",
-      "profession": "Laborant",
-      "forced": false,
-      "minLevel": 22,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000062"
-      ],
-      "experience": 130,
-      "money": 750,
-      "items": [
+          "item": "mekanism:pellet_plutonium",
+          "amount": 16
+        },
         {
-          "item": "rftoolsbase:dimensionalshard",
-          "amount": 512
+          "item": "mekanism:pellet_polonium",
+          "amount": 16
         }
       ],
       "fluids": [],
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000078",
-      "name": "A New Country",
-      "description": "I need wood to supply the whole country.",
-      "skin": "farmer",
-      "contractorName": "Joe",
+      "id": "3724eecf-1e4b-5232-b414-1f92db61f529",
+      "name": "Optimal Tilling",
+      "description": "",
+      "skin": "timys_mom",
+      "contractorName": "Timy's Mom",
       "profession": "Farmer",
       "forced": false,
       "minLevel": 23,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000035"
+        "cb175d38-5267-5ca7-932f-e3359afa9c2c"
       ],
-      "experience": 135,
+      "experience": 140,
       "money": 750,
       "items": [
         {
-          "tag": "minecraft:logs",
+          "item": "mysticalagriculture:awakened_supremium_hoe",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "0bcc22bb-a0db-51d4-9beb-925924ead797",
+      "name": "Facing My Fears",
+      "description": "",
+      "skin": "little_timy",
+      "contractorName": "Little Timy",
+      "profession": "Kid",
+      "forced": false,
+      "minLevel": 24,
+      "dependencies": [
+        "e189cad0-028c-5047-8c41-31f0ffabb8ad"
+      ],
+      "experience": 140,
+      "money": 750,
+      "items": [
+        {
+          "item": "mekanism:mekasuit_helmet",
+          "amount": 1
+        },
+        {
+          "item": "mekanism:mekasuit_bodyarmor",
+          "amount": 1
+        },
+        {
+          "item": "mekanism:mekasuit_pants",
+          "amount": 1
+        },
+        {
+          "item": "mekanism:mekasuit_boots",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "23a15bae-3b22-55d4-963f-3c0c8bba28d3",
+      "name": "Structurally Sound",
+      "description": "",
+      "skin": "fool",
+      "contractorName": "Fool",
+      "profession": "Fool",
+      "forced": false,
+      "minLevel": 24,
+      "dependencies": [
+        "58f4bd6b-18ca-5716-961e-adcab3eaa976"
+      ],
+      "experience": 140,
+      "money": 750,
+      "items": [
+        {
+          "item": "minecraft:stone_bricks",
           "amount": 27648
         }
       ],
@@ -2070,190 +1880,58 @@
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000079",
-      "name": "Better Food",
-      "description": "I need some of these insane apples. They could really safe my life on difficult adventures.",
-      "skin": "adventurer",
-      "contractorName": "Alina",
-      "profession": "Adventurer",
+      "id": "e25fee4f-6a1f-5c93-aa0b-d6b48d673c58",
+      "name": "Alternate Fuel",
+      "description": "",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
       "forced": false,
-      "minLevel": 24,
+      "minLevel": 25,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000067"
+        "910b9b36-ec0b-5c85-8a64-0140afc8b8db",
+        "e189cad0-028c-5047-8c41-31f0ffabb8ad"
       ],
-      "experience": 135,
-      "money": 750,
-      "items": [
+      "experience": 130,
+      "money": 1000,
+      "items": [],
+      "fluids": [
         {
-          "item": "mysticalagradditions:insanium_apple",
-          "amount": 4
+          "fluid": "oritech:still_diesel",
+          "amount": 512000
         }
       ],
-      "fluids": [],
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000080",
-      "name": "Zombie Invasion",
-      "description": "I need extreme vector plates to push all of my friends in my direction. The old ones are far too slow.",
-      "skin": "zombie",
-      "contractorName": "Felix",
-      "profession": "Zombie",
+      "id": "e628bae1-418a-555f-9b65-422eebd15bae",
+      "name": "Grasping the Particles",
+      "description": "",
+      "skin": "bebus",
+      "contractorName": "Grand Bebus the Wise",
+      "profession": "Wizard",
       "forced": false,
-      "minLevel": 24,
+      "minLevel": 25,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000047"
+        "59c5b082-1004-59dd-af8e-9be07b36d31e"
       ],
-      "experience": 135,
-      "money": 750,
-      "items": [
-        {
-          "item": "darkutils:vector_plate_extreme",
-          "amount": 64
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000081",
-      "name": "Ultimate Mining",
-      "description": "I need to upgrade the efficiency of my mining.",
-      "skin": "miner",
-      "contractorName": "Carl",
-      "profession": "Miner",
-      "forced": false,
-      "minLevel": 26,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000022"
-      ],
-      "experience": 140,
-      "money": 750,
-      "items": [
-        {
-          "item": "mekanism:ultimate_smelting_factory",
-          "amount": 10
-        },
-        {
-          "item": "mekanism:ultimate_enriching_factory",
-          "amount": 10
-        },
-        {
-          "item": "mekanism:ultimate_crushing_factory",
-          "amount": 10
-        },
-        {
-          "item": "mekanism:ultimate_injecting_factory",
-          "amount": 10
-        },
-        {
-          "item": "mekanism:ultimate_purifying_factory",
-          "amount": 10
-        },
-        {
-          "item": "mekanism:electrolytic_separator",
-          "amount": 16
-        },
-        {
-          "item": "rftoolsbuilder:shape_card_quarry_clear",
-          "amount": 5
-        },
-        {
-          "item": "mekanism:upgrade_speed",
-          "amount": 528
-        },
-        {
-          "item": "mekanism:upgrade_energy",
-          "amount": 528
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000082",
-      "name": "Special Request",
-      "description": "We have a special customer request: A guy in the End wants to build a fortress out of enderium blocks.",
-      "skin": "investor",
-      "contractorName": "Igor",
-      "profession": "Investor",
-      "forced": false,
-      "minLevel": 26,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000067"
-      ],
-      "experience": 140,
-      "money": 750,
-      "items": [
-        {
-          "item": "thermal:enderium_block",
-          "amount": 192
-        },
-        {
-          "item": "thermal:enderium_glass",
-          "amount": 128
-        },
-        {
-          "item": "jaopca:storage_blocks.ender_pearl",
-          "amount": 128
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000083",
-      "name": "More Compressium",
-      "description": "I need a lot of material to work. Make sure to compress it, so it's easier to transport.",
-      "skin": "builder",
-      "contractorName": "Bob",
-      "profession": "Builder",
-      "forced": false,
-      "minLevel": 26,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000071"
-      ],
-      "experience": 140,
-      "money": 750,
-      "items": [
-        {
-          "item": "compressium:cobblestone_7",
-          "amount": 1
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000084",
-      "name": "Best Armor",
-      "description": "I need the best armor available right now.",
-      "skin": "knight",
-      "contractorName": "Frank",
-      "profession": "Knight",
-      "forced": false,
-      "minLevel": 27,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000079",
-        "edb577e0-608e-11eb-ae93-000000000075"
-      ],
-      "experience": 140,
+      "experience": 130,
       "money": 1000,
       "items": [
         {
-          "item": "mysticalagriculture:supremium_helmet",
+          "item": "ars_elemental:air_focus",
           "amount": 1
         },
         {
-          "item": "mysticalagriculture:supremium_chestplate",
+          "item": "ars_elemental:earth_focus",
           "amount": 1
         },
         {
-          "item": "mysticalagriculture:supremium_leggings",
+          "item": "ars_elemental:fire_focus",
           "amount": 1
         },
         {
-          "item": "mysticalagriculture:supremium_boots",
+          "item": "ars_elemental:water_focus",
           "amount": 1
         }
       ],
@@ -2261,45 +1939,89 @@
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000085",
-      "name": "Even More Space",
-      "description": "I need much more space around my office.",
-      "skin": "manager",
-      "contractorName": "Marc",
-      "profession": "Manager",
+      "id": "ea9959e0-106f-5955-a0ea-8957200520bd",
+      "name": "The Only Way",
+      "description": "",
+      "skin": "little_timy",
+      "contractorName": "Little Timy",
+      "profession": "Kid",
       "forced": false,
-      "minLevel": 27,
+      "minLevel": 25,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000064"
+        "0bcc22bb-a0db-51d4-9beb-925924ead797"
       ],
-      "experience": 140,
+      "experience": 130,
       "money": 1000,
       "items": [
         {
-          "item": "compactmachines:machine_maximum",
-          "amount": 32
+          "item": "oritech:nuke",
+          "amount": 1
         }
       ],
       "fluids": [],
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000086",
-      "name": "Nearly Unlimited Space",
-      "description": "I need space on my computer to store all of my \"important\" data.",
-      "skin": "scientist",
-      "contractorName": "Larry",
-      "profession": "Laborant",
+      "id": "16e3d93b-c236-5093-ac81-b1fd9c3b1a72",
+      "name": "The Honoured One",
+      "description": "",
+      "skin": "bebus",
+      "contractorName": "Grand Archmage Great Bebus the Wise",
+      "profession": "Wizard",
       "forced": false,
-      "minLevel": 27,
+      "minLevel": 26,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000042"
+        "e628bae1-418a-555f-9b65-422eebd15bae"
       ],
-      "experience": 140,
+      "experience": 150,
       "money": 1000,
       "items": [
         {
-          "item": "extradisks:1048576k_storage_disk",
+          "item": "ars_nouveau:arcanist_hood",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:arcanist_robes",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:arcanist_leggings",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:arcanist_boots",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_hood",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_robes",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_leggings",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_boots",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:battlemage_hood",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:battlemage_robes",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:battlemage_leggings",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:battlemage_boots",
           "amount": 1
         }
       ],
@@ -2307,86 +2029,121 @@
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000087",
-      "name": "Elevator Action",
-      "description": "I need a working elevator in my house.",
-      "skin": "builder",
-      "contractorName": "Bob",
-      "profession": "Builder",
+      "id": "86b4d5f6-af34-5e73-a880-a9e938faf684",
+      "name": "Astronomical Energy",
+      "description": "",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
       "forced": false,
-      "minLevel": 14,
+      "minLevel": 26,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000049"
+        "e25fee4f-6a1f-5c93-aa0b-d6b48d673c58"
       ],
-      "experience": 65,
-      "money": 400,
+      "experience": 150,
+      "money": 1000,
       "items": [
         {
-          "item": "pneumaticcraft:elevator_base",
+          "item": "mekanism:ultimate_induction_cell",
           "amount": 1
         },
         {
-          "item": "pneumaticcraft:elevator_frame",
-          "amount": 16
-        },
-        {
-          "item": "pneumaticcraft:elevator_caller",
-          "amount": 2
+          "item": "mekanism:ultimate_induction_provider",
+          "amount": 1
         }
       ],
       "fluids": [],
       "rewards": []
     },
     {
-      "id": "edb577e0-608e-11eb-ae93-000000000088",
-      "name": "Endgame",
-      "description": "A customer has a ridiculous order.",
-      "skin": "investor",
-      "contractorName": "Igor",
-      "profession": "Investor",
+      "id": "0cfe4698-5c63-5475-9248-3a29e27aa40b",
+      "name": "Patching the Hole",
+      "description": "",
+      "skin": "little_timy",
+      "contractorName": "Little Timy",
+      "profession": "Kid",
+      "forced": false,
+      "minLevel": 27,
+      "dependencies": [
+        "ea9959e0-106f-5955-a0ea-8957200520bd"
+      ],
+      "experience": 200,
+      "money": 1000,
+      "items": [
+        {
+          "item": "allthecompressed:cobblestone_7x",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "d2a74774-5433-53ee-b6c6-1ae4fc547621",
+      "name": "The Heart of Delivery",
+      "description": "",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
+      "forced": false,
+      "minLevel": 27,
+      "dependencies": [
+        "86b4d5f6-af34-5e73-a880-a9e938faf684",
+        "c72ca685-7111-56b2-b41d-baefb1d9cf6d"
+      ],
+      "experience": 200,
+      "money": 1000,
+      "items": [
+        {
+          "item": "oritech:accelerator_ring",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "c72ca685-7111-56b2-b41d-baefb1d9cf6d",
+      "name": "Finally",
+      "description": "",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
+      "forced": false,
+      "minLevel": 27,
+      "dependencies": [
+        "86b4d5f6-af34-5e73-a880-a9e938faf684"
+      ],
+      "experience": 200,
+      "money": 1000,
+      "items": [
+        {
+          "item": "mekanism:pellet_antimatter",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
+      "id": "8178b1bc-5a93-5c6e-9035-a428eafd883a",
+      "name": "Free at Last",
+      "description": "",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
       "forced": false,
       "minLevel": 31,
       "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000086",
-        "edb577e0-608e-11eb-ae93-000000000083"
+        "0cfe4698-5c63-5475-9248-3a29e27aa40b",
+        "d2a74774-5433-53ee-b6c6-1ae4fc547621"
       ],
       "experience": 250,
       "money": 5000,
       "items": [
         {
-          "item": "compressium:cobblestone_8",
+          "item": "minecraft:nether_star",
           "amount": 1
-        },
-        {
-          "item": "compressium:netherrack_7",
-          "amount": 1
-        },
-        {
-          "item": "compressium:endstone_6",
-          "amount": 1
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "edb577e0-608e-11eb-ae93-000000000089",
-      "name": "Lot More Renewable Energy",
-      "description": "I need another upgrade to my solar cells to power the neighbors house too.",
-      "skin": "hippie",
-      "contractorName": "Holger",
-      "profession": "Hippie",
-      "forced": false,
-      "minLevel": 11,
-      "dependencies": [
-        "edb577e0-608e-11eb-ae93-000000000036"
-      ],
-      "experience": 100,
-      "money": 200,
-      "items": [
-        {
-          "item": "solarflux:sp_3",
-          "amount": 8
         }
       ],
       "fluids": [],
