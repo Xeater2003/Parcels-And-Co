@@ -10,7 +10,7 @@ hash = "3711d23625cf2e796d7b0bc1d474965bfb53980f4541e5c258a35285fcbf838e"
 
 [[files]]
 file = "config/delivery_questing_2/tasks.json"
-hash = "e8a6c61290dc8bb6cd7f5fdfeb1c5b90a58f633dcddf81d9700653b57a384079"
+hash = "0a3c8a4db558a7ce5b74c8151ed682e2649058ed1a9cb7cbebae7ac3687f8954"
 
 [[files]]
 file = "mods/akashic-tome.pw.toml"
