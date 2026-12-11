@@ -12,6 +12,7 @@
       "dependencies": [],
       "experience": 5,
       "money": 0,
+      "hideBody": true,
       "items": [
         {
           "item": "minecraft:dirt",
@@ -674,6 +675,7 @@
       ],
       "experience": 15,
       "money": 0,
+      "hideBody": true,
       "items": [
         {
           "item": "allthecompressed:dirt_2x",

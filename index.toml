@@ -2,103 +2,15 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/delivery_questing_2/offers.json"
-hash = "14ef6d2306aa6af431f171d1f643ac7dbe25ec9d0fe82a3e168fcd0e8557c10c"
+hash = "e7a0dd64df3cda4e1c804dfbd37ab690c977a283bf1b940bb5496c5b8d50e680"
 
 [[files]]
-file = "config/delivery_questing_2/skins/adventurer.png"
-hash = "343361e8462fcc8a615409aae12aeceae054e3d0e8162a3ed3fed9ccb380b98e"
-
-[[files]]
-file = "config/delivery_questing_2/skins/artist.png"
-hash = "653572f4df002d9fb6843370bd0119f3dacc662d9d55f202505076af41e8a929"
-
-[[files]]
-file = "config/delivery_questing_2/skins/baker.png"
-hash = "95fc178c56dd520c3b52f0a39aaff6db75d240cbbd8afc767ace64823426dfd2"
-
-[[files]]
-file = "config/delivery_questing_2/skins/beekeeper.png"
-hash = "bde038c264313f6b05966f4130b658e66fcb228cba7afcd501ee29dc39d25e77"
-
-[[files]]
-file = "config/delivery_questing_2/skins/blacksmith.png"
-hash = "756cf5326df9bd041624d05b125310f7e3e41bbe3ff6631b76de159b20f86a52"
-
-[[files]]
-file = "config/delivery_questing_2/skins/builder.png"
-hash = "0f81d34bcaee9a574ee5ed25bd874830012f603d4288a04a8315e5f6fdc9fc51"
-
-[[files]]
-file = "config/delivery_questing_2/skins/butcher.png"
-hash = "d7bc8da6bd2f53eaba20777b9d07063a1355bf1ec0ed16b1b4c00a16060ff33b"
-
-[[files]]
-file = "config/delivery_questing_2/skins/farmer.png"
-hash = "42a4dbb7dbe90dc0d37ee12a899ece72e7beea8531d7a68d49608a88cba568aa"
-
-[[files]]
-file = "config/delivery_questing_2/skins/fisher.png"
-hash = "3e52043365b8ca44ae2ae47fa2b5cca819d808070463538499a0b0e1c6d9c64b"
-
-[[files]]
-file = "config/delivery_questing_2/skins/hacker.png"
-hash = "68132cc3d10725f11d0cd313882358653501a6e96756f7f4631bff6bf091a73b"
-
-[[files]]
-file = "config/delivery_questing_2/skins/hazmat_suit.png"
-hash = "09c6b03d156c3561952f48295b9dc2a1d23dc15d22b7d8e37229cf22762c41a4"
-
-[[files]]
-file = "config/delivery_questing_2/skins/hippie.png"
-hash = "6012450b14dfe06e4ef139d27a17bea736c561b9307cfba71f5d52cea624e0f6"
-
-[[files]]
-file = "config/delivery_questing_2/skins/investor.png"
-hash = "e7d83cea7b64be373702689e3f1e47c5d93bb068168da17e0c4716cc16e84de0"
-
-[[files]]
-file = "config/delivery_questing_2/skins/knight.png"
-hash = "d5beed6bb17151c07c4ec970cfc8674ad89dc6772544ad6e0153e325487eca07"
-
-[[files]]
-file = "config/delivery_questing_2/skins/librarian.png"
-hash = "05db97425575229f073c38ecba8a0b03d804cf6e23ee404ea6ac081cbac3818d"
-
-[[files]]
-file = "config/delivery_questing_2/skins/manager.png"
-hash = "0b27c463dff96c7cbc35ea9dfe4842fafa15d0032e0aac7376937880b1beb672"
-
-[[files]]
-file = "config/delivery_questing_2/skins/miner.png"
-hash = "c9b669197dbc2a446019d6d2d264290c0eb83470700ee9161d931ea2865124f2"
-
-[[files]]
-file = "config/delivery_questing_2/skins/physicist.png"
-hash = "5261730114d4bb6cca62731c078420965e77582eeb286c9fb771c546ad7be99d"
-
-[[files]]
-file = "config/delivery_questing_2/skins/scientist.png"
-hash = "c8548a06aff2557e2b3f2d27420d1219b2ebccf05ed1fe9d988f26ffdf883b6a"
-
-[[files]]
-file = "config/delivery_questing_2/skins/weirdo.png"
-hash = "17620e7472d3ca85300fb9c943d49ef28324a0a8933b30e2778ea8f0955c4996"
-
-[[files]]
-file = "config/delivery_questing_2/skins/zombie.png"
-hash = "473dd821632a5183e64c853ca6d6ae5aa7ec6baf55d1a19be58544645d92e10c"
-
-[[files]]
-file = "config/delivery_questing_2/skins/zoologist.png"
-hash = "57fe239bafeae1c5aef7886bd9655a3a95f6199401f358998971e3625a490810"
-
-[[files]]
-file = "config/delivery_questing_2/skins/zoologist2.png"
-hash = "0f39ab18317332ae681ddac6f5ba117d42d05aacec08d6d7fc5d8dc646f07bf8"
+file = "config/delivery_questing_2/skins/gug.png"
+hash = "3711d23625cf2e796d7b0bc1d474965bfb53980f4541e5c258a35285fcbf838e"
 
 [[files]]
 file = "config/delivery_questing_2/tasks.json"
-hash = "144295b1bfc3ee30f11ee13c233f7f9eae9f80ac563194af4b1224ce208ae1e6"
+hash = "e8a6c61290dc8bb6cd7f5fdfeb1c5b90a58f633dcddf81d9700653b57a384079"
 
 [[files]]
 file = "mods/akashic-tome.pw.toml"
@@ -107,7 +19,7 @@ metafile = true
 
 [[files]]
 file = "mods/allthecompressed.pw.toml"
-hash = "2c7a72885009763e8053c70b8b844dfb699d61df5b1942a5c1e63b8707dfe05b"
+hash = "712bb680e8d2777df81218586fa0725b8a90b4b1e2d1d2b1547cc91b21773638"
 metafile = true
 
 [[files]]
@@ -152,7 +64,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-energistique.pw.toml"
-hash = "8eb8529836c133b3f19645f69b2f97b657c3ef47b9155c993200d5d7069fab73"
+hash = "77c22c9c5acc1be0907e043a198e7c068823c6da58c566caac7110975dcf96cd"
 metafile = true
 
 [[files]]
@@ -422,7 +334,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-dire-things.pw.toml"
-hash = "9064ad42f3bc879a86c50b6fedda1f7c1337264d6027aa5db8439bfcb1e4934d"
+hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
 metafile = true
 
 [[files]]
@@ -587,7 +499,7 @@ metafile = true
 
 [[files]]
 file = "mods/refined-types.pw.toml"
-hash = "69bb7c831744a672221a85156bd90c807fa66ef4e9777b4b5fbbf2cf60d73f9d"
+hash = "ecd47c4a62178610b749901485b14f1a5804ac974bb351517ba303b64d2d9375"
 metafile = true
 
 [[files]]
@@ -597,12 +509,12 @@ metafile = true
 
 [[files]]
 file = "mods/resourceful-bees.pw.toml"
-hash = "6f457fe40a0040507dee84e8664a498b25656aec49c5d2a00ff464f02856ff98"
+hash = "d99337e3f21cc1cda107ecff891ff92728ab66e756e2408617a994624e4fa078"
 metafile = true
 
 [[files]]
 file = "mods/resourceful-config.pw.toml"
-hash = "fe873c740d4e392cd164f67a694b7e75169eb97003df172e4fa447659bfd07e6"
+hash = "89d21f5da7fea8b1197c6e8e5215d45f7400844560e0f7c179d3c6145bd36a95"
 metafile = true
 
 [[files]]
@@ -642,7 +554,7 @@ metafile = true
 
 [[files]]
 file = "mods/snad.pw.toml"
-hash = "87efcca108a4a5f3ae5815faa9c5b8ce13414fe833d1d335ab565fe9de446d04"
+hash = "00ef477d75d3fc3fe9891e15a4bf429fe98101284853111b2fe19b5bb6e1a184"
 metafile = true
 
 [[files]]
