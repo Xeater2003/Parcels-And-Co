@@ -212,6 +212,11 @@ hash = "a08668f08c95c4c28f37aeb856d2201512154d4e0cc32f538962ddcc7c017edc"
 metafile = true
 
 [[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "9009bd5cdcdbc6bc47a7fbb203844d9a551accdd796877bdba5233ac14bbd513"
+metafile = true
+
+[[files]]
 file = "mods/better-title-screen.pw.toml"
 hash = "59a985f4f42b66d361cead232877c37f39efe34d56677d9a5712acbfc12f65b0"
 metafile = true
@@ -467,6 +472,21 @@ hash = "397f35d7eccfd938827dc2e16fad9619213604b5e9f81d0d54f0674b1d3df6b6"
 metafile = true
 
 [[files]]
+file = "mods/kubejs-mekanism.pw.toml"
+hash = "d8e177615c38e56e8f712f9144c0f9f50e74adf5fe88c7fb0aa88e33cb1dbcdc"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-oritech.pw.toml"
+hash = "6532268d9f1e71c6103bb7d3a92a2f56067f7df7f184a54469080b07904a8ffd"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "031e809b62d4d70a66be3e68ab7deeffba17027bb785c83b95c6dcfd4a4e6a8d"
+metafile = true
+
+[[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "93f98a3019a5ce1bda97af2c3e937aaa2adbe4e4dce46e74b130d32cbfdc80a2"
 metafile = true
@@ -654,6 +674,11 @@ metafile = true
 [[files]]
 file = "mods/rftools-builder.pw.toml"
 hash = "88eb44bbd9fe5bfaa0effb20ef0a84e4c9220175ba50f8d576ab024cbc7e7976"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "985a99f7465b68e43b98f3dbe1081b7113d957c7926a8caab163503528910f42"
 metafile = true
 
 [[files]]
