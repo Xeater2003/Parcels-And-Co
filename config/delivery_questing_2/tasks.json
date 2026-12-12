@@ -1886,6 +1886,33 @@
       "rewards": []
     },
     {
+      "id": "86b4d5f6-af34-5e73-a880-a9e938faf684",
+      "name": "Astronomical Energy",
+      "description": "For this next step we are going to need astronomical amounts of energy you better have somewhere to store it.",
+      "skin": "gregorious",
+      "contractorName": "Gregorious Technologies",
+      "profession": "Industrialist",
+      "forced": false,
+      "minLevel": 26,
+      "dependencies": [
+        "e25fee4f-6a1f-5c93-aa0b-d6b48d673c58"
+      ],
+      "experience": 150,
+      "money": 1000,
+      "items": [
+        {
+          "item": "mekanism:ultimate_induction_cell",
+          "amount": 1
+        },
+        {
+          "item": "mekanism:ultimate_induction_provider",
+          "amount": 1
+        }
+      ],
+      "fluids": [],
+      "rewards": []
+    },
+    {
       "id": "16e3d93b-c236-5093-ac81-b1fd9c3b1a72",
       "name": "The Honoured One",
       "description": "I see you combine the homing red with the the burst blue and amplify it, so this is how bebus behemoth felt, TROUGHOUT Heaven and earth i alone am the honoured one",
@@ -1946,33 +1973,6 @@
         },
         {
           "item": "ars_nouveau:battlemage_boots",
-          "amount": 1
-        }
-      ],
-      "fluids": [],
-      "rewards": []
-    },
-    {
-      "id": "86b4d5f6-af34-5e73-a880-a9e938faf684",
-      "name": "Astronomical Energy",
-      "description": "For this next step we are going to need astronomical amounts of energy you better have somewhere to store it.",
-      "skin": "gregorious",
-      "contractorName": "Gregorious Technologies",
-      "profession": "Industrialist",
-      "forced": false,
-      "minLevel": 26,
-      "dependencies": [
-        "e25fee4f-6a1f-5c93-aa0b-d6b48d673c58"
-      ],
-      "experience": 150,
-      "money": 1000,
-      "items": [
-        {
-          "item": "mekanism:ultimate_induction_cell",
-          "amount": 1
-        },
-        {
-          "item": "mekanism:ultimate_induction_provider",
           "amount": 1
         }
       ],
