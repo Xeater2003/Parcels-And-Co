@@ -877,11 +877,7 @@
       "money": 400,
       "items": [
         {
-          "item": "refinedstorage:4k_storage_disk",
-          "amount": 1
-        },
-        {
-          "item": "ae2:cell_component_4k",
+          "tag": "reincorporated:storage_disks_4k",
           "amount": 1
         }
       ],
@@ -1097,7 +1093,13 @@
         }
       ],
       "fluids": [],
-      "rewards": []
+      "rewards": [
+        {
+          "item": "mekanism:basic_chemical_tank",
+          "amount": 1,
+          "nbt": "{\"mekanism:chemicals\":{chemical_tanks:[{id:\"mekanism:ethene\",amount:64000L}]}}"
+        }
+      ]
     },
     {
       "id": "c0f66c4c-2b54-5bb7-b2ee-1a2cc456e411",
@@ -1547,14 +1549,16 @@
         {
           "item": "minecraft:egg",
           "amount": 2048
-        },
-        {
-          "item": "minecraft:paper",
-          "amount": 1
         }
       ],
       "fluids": [],
-      "rewards": []
+      "rewards": [
+        {
+          "item": "minecraft:paper",
+          "amount": 1,
+          "nbt": "{\"minecraft:custom_name\":'\"A note from the Fool\"',\"minecraft:lore\":['\"Basket fell and I lost all my eggs ;(\"']}"
+        }
+      ]
     },
     {
       "id": "e511f585-229a-5d70-83b0-1f876469eae1",

@@ -109,6 +109,14 @@ file = "config/delivery_questing_2/skins/new/fool.png"
 hash = "d95bb55ab6798cf9a23cbd1f835b38da40d3f12e40f6015423dafc3672d0cfb7"
 
 [[files]]
+file = "config/delivery_questing_2/skins/new/fred.png"
+hash = "1a86a527bc20304fcf853cfacbc7a4339f86e461e3fbdfa2dffd4dfd14671748"
+
+[[files]]
+file = "config/delivery_questing_2/skins/new/goop_goblin.png"
+hash = "4e611677512d34bf6bf41e11daf9a5ef6328c34af5b7582981e8dfae67932d29"
+
+[[files]]
 file = "config/delivery_questing_2/skins/new/gug.png"
 hash = "1a465a6f7808fa8288e7e2d897cee90b036451365bb7db8448e2216c85a8f1dc"
 
@@ -134,7 +142,23 @@ hash = "e10a7d0b6ba9951b4615136d5fc1de9d0d7a9d164b48ac87671b3d485fd4755f"
 
 [[files]]
 file = "config/delivery_questing_2/tasks.json"
-hash = "0a3c8a4db558a7ce5b74c8151ed682e2649058ed1a9cb7cbebae7ac3687f8954"
+hash = "bf867725a2a6a4319755cd21ca2cf6d60fa93d8cc7c200909623e802bbe5e2b3"
+
+[[files]]
+file = "kubejs/client_scripts/README.txt"
+hash = "5131b9fb2161a0dcf22cad96be0c5749e4ba99bbf0bb278a258e543286f04172"
+
+[[files]]
+file = "kubejs/server_scripts/recipes.js"
+hash = "6b7243aa8b65eb96a865d31208aec1a9f1646018322a37ff333985d93751f7ae"
+
+[[files]]
+file = "kubejs/server_scripts/tags.js"
+hash = "17dc87c2328f84ad2a8725758ebb140dff1f336e08757ec68484799052504447"
+
+[[files]]
+file = "kubejs/startup_scripts/README.txt"
+hash = "d5cf17c6a757422cbad2bd472ccbfa12c6b91f3d782b74c78733b5e753629239"
 
 [[files]]
 file = "mods/akashic-tome.pw.toml"
@@ -304,11 +328,6 @@ metafile = true
 [[files]]
 file = "mods/corpse.pw.toml"
 hash = "40fc9e871f9d9b2d327ca708a4881b682ca5fa1b9cfea53e2f67478b64783609"
-metafile = true
-
-[[files]]
-file = "mods/crafttweaker.pw.toml"
-hash = "72ea48eeb92f1122ca23268b337af3f95c06f05ad5988e4165b5a86902352ccf"
 metafile = true
 
 [[files]]
