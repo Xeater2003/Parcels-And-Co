@@ -1,0 +1,1950 @@
+{
+  "contracts": [
+    {
+      "id": "5e56b693-c327-5c2b-a4c9-d94d208d1780",
+      "name": "A Dirt Snack",
+      "description": "You get nutrients from plants, plants get nutrients from dirt, i skip the midleman",
+      "trader": "gug",
+      "minLevel": 0,
+      "requires": [],
+      "challenge": false,
+      "xp": 5,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:dirt",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:sand",
+          "amount": 1
+        }
+      ],
+      "hideBody": true
+    },
+    {
+      "id": "02cada3d-7a3d-5193-9f9a-a14f075ba96f",
+      "name": "Woodworking",
+      "description": "Im too scared to get wood can you get me some?\nIl give you some of the lunch my mom packed for me.",
+      "trader": "little_timy",
+      "minLevel": 0,
+      "requires": [],
+      "challenge": false,
+      "xp": 5,
+      "money": 0,
+      "wants": [
+        {
+          "tag": "minecraft:logs",
+          "amount": 16
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:bread",
+          "amount": 32
+        }
+      ]
+    },
+    {
+      "id": "c766c140-29bb-5696-9660-f05bce52eef2",
+      "name": "Light the Mine",
+      "description": "Hey was in a cave and it colapsed cant see anything send some light my way so i can",
+      "trader": "fred",
+      "minLevel": 0,
+      "requires": [],
+      "challenge": false,
+      "xp": 5,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:torch",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "32c05606-adfb-5c1d-bc1b-86f99f73a0c9",
+      "name": "A Bigger Farm",
+      "description": "Hello i need to make my area of farmland bigger can you send a tool equiped for job?",
+      "trader": "timys_mom",
+      "minLevel": 0,
+      "requires": [],
+      "challenge": false,
+      "xp": 10,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:iron_hoe",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "de739d09-f442-5b9a-95e7-5e8c6dae048a",
+      "name": "A Temporary Crown",
+      "description": "Hello i require your services you see my beloved crown has unfortunatly been broken so i require a temporary replacement send my a crown befiting my stature will you.",
+      "trader": "sir_coinsalot_the_2nd",
+      "minLevel": 1,
+      "requires": [],
+      "challenge": false,
+      "xp": 15,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:golden_helmet",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "8ff8e9ca-7d5a-5556-8660-e4314872f2ba",
+      "name": "Even More Wheat",
+      "description": "hello i want to up my wheat production but i dont want to have to tend constantly to my crops, can you send me a botany pot?",
+      "trader": "timys_mom",
+      "minLevel": 1,
+      "requires": [],
+      "challenge": false,
+      "xp": 10,
+      "money": 0,
+      "wants": [
+        {
+          "item": "botanypots:terracotta_botany_pot",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:bread",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "3173c142-edb6-5911-83ca-c2c6eb803906",
+      "name": "A Proper Pickaxe",
+      "description": "Can finaly see prety big blockage here send some equipment my way so i can dig my way out.",
+      "trader": "fred",
+      "minLevel": 1,
+      "requires": [
+        "c766c140-29bb-5696-9660-f05bce52eef2"
+      ],
+      "challenge": false,
+      "xp": 10,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:iron_pickaxe",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:coal",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "d58abccb-53e6-58a9-9ebd-258b1ad3140d",
+      "name": "Farm Opening Invitations",
+      "description": "Hello The farm is finaly opening and i need some paper to send the invitations 16 should do.",
+      "trader": "timys_mom",
+      "minLevel": 2,
+      "requires": [],
+      "challenge": false,
+      "xp": 10,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:paper",
+          "amount": 16
+        }
+      ],
+      "rewards": [
+        {
+          "item": "botanypots:terracotta_hopper_botany_pot",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "d6dab438-3ec3-5ef6-8109-7ebf10bb62f1",
+      "name": "Up Close And Personal",
+      "description": "I NEED TO SEE IT UP CLOSE",
+      "trader": "sardine",
+      "minLevel": 2,
+      "requires": [],
+      "challenge": false,
+      "xp": 10,
+      "money": 0,
+      "wants": [
+        {
+          "tag": "minecraft:fishes",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:diamond",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "2e15e690-d126-506b-9be0-75994c865625",
+      "name": "Scary Creeper",
+      "description": "My friend told me he saw a scare green mob but surely he's lying right i would need a photo to believe such things",
+      "trader": "little_timy",
+      "minLevel": 2,
+      "requires": [],
+      "challenge": false,
+      "xp": 15,
+      "money": 0,
+      "wants": [
+        {
+          "item": "camera:image",
+          "amount": 1,
+          "components": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:creeper\"]}}}"
+        }
+      ],
+      "rewards": [
+        {
+          "item": "sophisticatedbackpacks:backpack",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "9ce933a2-5cf7-58ec-9dbd-b89dc60e3e55",
+      "name": "Storage for the Mine",
+      "description": "So much cobblestone so litle space send some drawers my way will ya?",
+      "trader": "fred",
+      "minLevel": 2,
+      "requires": [
+        "3173c142-edb6-5911-83ca-c2c6eb803906"
+      ],
+      "challenge": false,
+      "xp": 10,
+      "money": 0,
+      "wants": [
+        {
+          "tag": "functionalstorage:drawer",
+          "amount": 8
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:iron_ingot",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "6d5f7efb-9bf1-5fce-8aa0-9492ef165194",
+      "name": "Going Green",
+      "description": "Hello there i require a basic solar panel send it my way and we can start a fruitfull busines partnership",
+      "trader": "timys_dad",
+      "minLevel": 3,
+      "requires": [
+        "d58abccb-53e6-58a9-9ebd-258b1ad3140d"
+      ],
+      "challenge": false,
+      "xp": 10,
+      "money": 0,
+      "wants": [
+        {
+          "item": "solarflux:sp_1",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "botanypots:terracotta_botany_pot",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "f39f2c43-7418-57bf-ad0a-a02fdddb3fde",
+      "name": "Wizard Apprentice",
+      "description": "Quick you gotta help me, the wizard aprenticeship exam is tomorow problem is i have zero clue how to get starbuncle token please help me i will give you a rare glyph as payment.",
+      "trader": "great_bebus_the_not_so_wise",
+      "minLevel": 3,
+      "requires": [],
+      "challenge": false,
+      "xp": 15,
+      "money": 0,
+      "wants": [
+        {
+          "item": "ars_nouveau:starbuncle_shards",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "ars_nouveau:glyph_smelt",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "2a3c3226-a059-583f-aba3-619a5e732a74",
+      "name": "A New Collectible",
+      "description": "I will keep it \"safe\" forever.",
+      "trader": "sardine",
+      "minLevel": 3,
+      "requires": [],
+      "challenge": false,
+      "xp": 10,
+      "money": 0,
+      "wants": [
+        {
+          "item": "easy_villagers:villager",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "easy_villagers:iron_farm",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "079f6e73-1d2d-585a-a9ef-96772b6c5eda",
+      "name": "Hives for the Bees",
+      "description": "Hello some of my hives burned down in a recent forest fire my bees have nowhere to go send me some hives they dont have to be the best, il pay you with some old equipment i have laying arround.",
+      "trader": "john_beekeeping",
+      "minLevel": 3,
+      "requires": [],
+      "challenge": false,
+      "xp": 15,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:beehive",
+          "amount": 4
+        }
+      ],
+      "rewards": [
+        {
+          "item": "resourcefulbees:t1_apiary",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "70dabb8a-e211-55c0-9eeb-be62a828d274",
+      "name": "Keep the Creepers Away",
+      "description": "erm so they are rr-r-r-real well you gota help me now we need to keep them away from my house do you have any ideas?",
+      "trader": "little_timy",
+      "minLevel": 3,
+      "requires": [
+        "2e15e690-d126-506b-9be0-75994c865625"
+      ],
+      "challenge": false,
+      "xp": 10,
+      "money": 0,
+      "wants": [
+        {
+          "item": "mob_grinding_utils:fan",
+          "amount": 4
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:diamond",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "id": "c489d11b-0cdf-5e56-b688-bb432a7ce89c",
+      "name": "Green the World",
+      "description": "",
+      "trader": "timys_dad",
+      "minLevel": 4,
+      "requires": [
+        "6d5f7efb-9bf1-5fce-8aa0-9492ef165194"
+      ],
+      "challenge": false,
+      "xp": 15,
+      "money": 0,
+      "wants": [
+        {
+          "item": "solarflux:sp_2",
+          "amount": 8
+        }
+      ],
+      "rewards": [
+        {
+          "item": "botanypots:terracotta_hopper_botany_pot",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "7fa52523-10f4-5384-a247-318b081d3b26",
+      "name": "A Cube in Space",
+      "description": "Did you know i send a cube to space one prety cool right anyways i need some copper to replace some pipes.",
+      "trader": "mark_rover",
+      "minLevel": 4,
+      "requires": [],
+      "challenge": false,
+      "xp": 10,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:copper_ingot",
+          "amount": 16
+        }
+      ],
+      "rewards": [
+        {
+          "item": "mekanism:enrichment_chamber",
+          "amount": 1
+        },
+        {
+          "item": "mekanism:crusher",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "4f3adc57-f410-5a69-86a7-9d908422ba57",
+      "name": "For the Love of the Game",
+      "description": "Timmy did not even ask for this one we send it PURELY for the love of the game",
+      "trader": "little_timy",
+      "minLevel": 4,
+      "requires": [
+        "70dabb8a-e211-55c0-9eeb-be62a828d274"
+      ],
+      "challenge": false,
+      "xp": 15,
+      "money": 0,
+      "wants": [
+        {
+          "item": "camera:image",
+          "amount": 1,
+          "components": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:blaze\"]}}}"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "e495bd62-5117-5378-bfd1-6d498884437f",
+      "name": "Light from Below",
+      "description": "Timmy has informed me hell exists find me a find me a renewable light source in there ASAP",
+      "trader": "timys_dad",
+      "minLevel": 4,
+      "requires": [
+        "4f3adc57-f410-5a69-86a7-9d908422ba57"
+      ],
+      "challenge": false,
+      "xp": 15,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:shroomlight",
+          "amount": 16
+        }
+      ],
+      "rewards": [
+        {
+          "item": "solarflux:sp_3",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "622e1162-e502-584b-8414-be2d3f7c955a",
+      "name": "Getting into Art",
+      "description": "Hello i have been trying to get into sculpting but all my pieces come out warped perhaps my chisel is the problem can you send me a new one?",
+      "trader": "timys_mom",
+      "minLevel": 4,
+      "requires": [],
+      "challenge": false,
+      "xp": 10,
+      "money": 0,
+      "wants": [
+        {
+          "item": "rechiseled:chisel",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "enderstorage:ender_chest",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "041c9105-e86a-562f-9416-81ad20410c89",
+      "name": "Bombing Hell",
+      "description": "w-w-we need to bomb hell i-its the only way to stop those things.",
+      "trader": "little_timy",
+      "minLevel": 5,
+      "requires": [
+        "4f3adc57-f410-5a69-86a7-9d908422ba57"
+      ],
+      "challenge": false,
+      "xp": 15,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:tnt",
+          "amount": 8
+        }
+      ],
+      "rewards": [
+        {
+          "item": "justdirethings:gooblock_tier2",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "ec42b55d-8bb7-57eb-9e7a-b1f2fa893b37",
+      "name": "Carbon Fibre",
+      "description": "I require 16 carbon fibre strands.",
+      "trader": "gregorious_technologies",
+      "minLevel": 5,
+      "requires": [],
+      "challenge": false,
+      "xp": 25,
+      "money": 0,
+      "wants": [
+        {
+          "item": "oritech:carbon_fibre_strands",
+          "amount": 16
+        }
+      ],
+      "rewards": [
+        {
+          "item": "justdirethings:clickert2",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "5323177a-b044-50b6-aae0-2111b11c837c",
+      "name": "Mineral Rich",
+      "description": "I can already taste the minerals.",
+      "trader": "gug",
+      "minLevel": 5,
+      "requires": [
+        "5e56b693-c327-5c2b-a4c9-d94d208d1780"
+      ],
+      "challenge": false,
+      "xp": 15,
+      "money": 0,
+      "wants": [
+        {
+          "item": "allthecompressed:dirt_2x",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "allthecompressed:sand_2x",
+          "amount": 2
+        }
+      ],
+      "hideBody": true
+    },
+    {
+      "id": "22443974-1079-5a44-9fc9-06f04e632816",
+      "name": "Every Great Mage Has It",
+      "description": "Passed the exam with flying colors, but all the other wizards are flaunting about how they can \"see in the dark\" and \"place infinite light sources\" its the new fad really send me a conjure magelight glyph il send you a charm i found while searching for the starbuncle",
+      "trader": "great_bebus_the_not_so_wise",
+      "minLevel": 5,
+      "requires": [
+        "f39f2c43-7418-57bf-ad0a-a02fdddb3fde"
+      ],
+      "challenge": false,
+      "xp": 20,
+      "money": 0,
+      "wants": [
+        {
+          "item": "ars_nouveau:glyph_light",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "ars_nouveau:bookwyrm_charm",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "c513c363-3670-56d1-86f0-3adc0b6f81fa",
+      "name": "Cheer Timy Up",
+      "description": "Timmy hasnt been the same since he found out hell is real can you get me his favourite fish so i can try to cheer him up.",
+      "trader": "timys_mom",
+      "minLevel": 6,
+      "requires": [
+        "041c9105-e86a-562f-9416-81ad20410c89"
+      ],
+      "challenge": false,
+      "xp": 15,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:tropical_fish",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "ars_nouveau:source_gem",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "6dd7bbfb-c22d-5ab4-87bc-19eaca219960",
+      "name": "Sweet Blocks",
+      "description": "My production fell short and i need more honey to meet my deadlines, i need 16 honey blocks il send some more old equipment your way hope you use it well",
+      "trader": "john_beekeeping",
+      "minLevel": 6,
+      "requires": [
+        "079f6e73-1d2d-585a-a9ef-96772b6c5eda"
+      ],
+      "challenge": false,
+      "xp": 25,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:honey_block",
+          "amount": 16
+        }
+      ],
+      "rewards": [
+        {
+          "item": "resourcefulbees:t2_apiary",
+          "amount": 1
+        },
+        {
+          "item": "resourcefulbees:apiary_breeder",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "2068846c-8ae6-5bea-a025-a653cc8d78b5",
+      "name": "512 Coke Ovens",
+      "description": "Oh hello hello fancy metting \"you\" here, you see im setting up 512 coke ovens but in the meantime i need some fuel to burn up in my boilers need the steam for the alloy sme- oh where was i? right! i need 16 primal coal blocks il be waiting.",
+      "trader": "gregorious_technologies",
+      "minLevel": 6,
+      "requires": [],
+      "challenge": false,
+      "xp": 25,
+      "money": 0,
+      "wants": [
+        {
+          "item": "justdirethings:coalblock_t1",
+          "amount": 16
+        }
+      ],
+      "rewards": [
+        {
+          "item": "mekanism:ingot_steel",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "90e05af2-a76a-5176-8acf-19ddb97e3429",
+      "name": "Storing the Goop",
+      "description": "So i was goopin right? but catch this i had to much goop on me right? so i went to store it right? but then you know what i saw? my chest full of goop! so clearlry i need a bigger chest a copper one will do for now",
+      "trader": "goop_goblin",
+      "minLevel": 6,
+      "requires": [],
+      "challenge": false,
+      "xp": 20,
+      "money": 0,
+      "wants": [
+        {
+          "item": "sophisticatedstorage:basic_to_copper_tier_upgrade",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:slime_ball",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "d6791194-0bc6-5dda-a330-0f5ecff47107",
+      "name": "Opening a Spa",
+      "description": "Hello i wish to open a spa but good quality kelp is hard to come by, could you source some for me?",
+      "trader": "timys_mom",
+      "minLevel": 6,
+      "requires": [],
+      "challenge": false,
+      "xp": 15,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:dried_kelp_block",
+          "amount": 4
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "ca7a14ce-d59e-5912-9919-cffb8cf5afa0",
+      "name": "Things to Touch",
+      "description": "Think of all the things i could touch with theese",
+      "trader": "sardine",
+      "minLevel": 8,
+      "requires": [],
+      "challenge": false,
+      "xp": 30,
+      "money": 200,
+      "wants": [
+        {
+          "item": "industrialforegoing:plastic",
+          "amount": 16
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "d0769257-8a53-5ca0-89c1-cd1e085a159a",
+      "name": "Bigger Orders",
+      "description": "Need you to send proof you are up for bigger orders.",
+      "trader": "timys_dad",
+      "minLevel": 8,
+      "requires": [],
+      "challenge": false,
+      "xp": 20,
+      "money": 100,
+      "wants": [
+        {
+          "item": "parcels_questing:cardboard_box_tier_1",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "parcels_questing:drone_pad",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "27470c65-4d62-524a-9c79-9446c60532b1",
+      "name": "Sugar Rush",
+      "description": "(No mesage atached , prety sure timy has developed a sugar adiction do, FUEL IT!)",
+      "trader": "little_timy",
+      "minLevel": 8,
+      "requires": [
+        "041c9105-e86a-562f-9416-81ad20410c89"
+      ],
+      "challenge": false,
+      "xp": 20,
+      "money": 200,
+      "wants": [
+        {
+          "item": "minecraft:sugar",
+          "amount": 1024
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "79693c17-dca3-5e19-8b6a-3cbd4a0014d2",
+      "name": "A Picture of the Cube",
+      "description": "I have so many pictures of the cube i sent to space prety cool right? i think so too but my computer is running out of space to hold them can you send me some new drives.",
+      "trader": "mark_rover",
+      "minLevel": 9,
+      "requires": [
+        "7fa52523-10f4-5384-a247-318b081d3b26"
+      ],
+      "challenge": false,
+      "xp": 60,
+      "money": 400,
+      "wants": [
+        {
+          "anyOf": [
+            {
+              "item": "refinedstorage:4k_storage_disk"
+            },
+            {
+              "item": "ae2:item_storage_cell_4k"
+            }
+          ],
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "c88077f7-972e-5279-8240-f0109af6786a",
+      "name": "The Four Elements",
+      "description": "Oh god its finaly here the WIZARD EXAM i cant relly on you like last time so can you send me some elemental essences? i can study them and get a good grade",
+      "trader": "great_bebus_the_ever_so_slightly_wiser",
+      "minLevel": 9,
+      "requires": [
+        "22443974-1079-5a44-9fc9-06f04e632816"
+      ],
+      "challenge": false,
+      "xp": 60,
+      "money": 300,
+      "wants": [
+        {
+          "item": "ars_nouveau:earth_essence",
+          "amount": 16
+        },
+        {
+          "item": "ars_nouveau:water_essence",
+          "amount": 16
+        },
+        {
+          "item": "ars_nouveau:air_essence",
+          "amount": 16
+        },
+        {
+          "item": "ars_nouveau:fire_essence",
+          "amount": 16
+        }
+      ],
+      "rewards": [
+        {
+          "item": "ars_nouveau:arcanist_hood",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:arcanist_robes",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:arcanist_leggings",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:arcanist_boots",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "0843a720-6bf3-57f8-a538-535b772267b3",
+      "name": "A House of Gold",
+      "description": "Hello once more i really enjoyed the quality of the services provided last time so i came to employ you once more i wish to make my house solid gold but alas sourcing that gold is becoming a problem, i will pay handsomly so solve that problem for me.",
+      "trader": "sir_coinsalot_the_2nd",
+      "minLevel": 10,
+      "requires": [],
+      "challenge": false,
+      "xp": 60,
+      "money": 1500,
+      "wants": [
+        {
+          "item": "minecraft:gold_block",
+          "amount": 256
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "a2c9e50c-1b8e-55b5-be16-cd461b53627d",
+      "name": "The Three Schools",
+      "description": "i need the rest of the essences if i want to pass this test make sure they are the schools of magic ones.",
+      "trader": "great_bebus_the_increasingly_wiser",
+      "minLevel": 10,
+      "requires": [
+        "c88077f7-972e-5279-8240-f0109af6786a"
+      ],
+      "challenge": false,
+      "xp": 60,
+      "money": 300,
+      "wants": [
+        {
+          "item": "ars_nouveau:abjuration_essence",
+          "amount": 16
+        },
+        {
+          "item": "ars_nouveau:conjuration_essence",
+          "amount": 16
+        },
+        {
+          "item": "ars_nouveau:manipulation_essence",
+          "amount": 16
+        }
+      ],
+      "rewards": [
+        {
+          "item": "ars_nouveau:sorcerer_hood",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_robes",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_leggings",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_boots",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "e1810ce9-4659-5982-b63d-c4d935cf9e0d",
+      "name": "Green the World II",
+      "description": "Hello i am counting on you to provide suficient solar energy for our next conference, lets make this world a greener place",
+      "trader": "timys_dad",
+      "minLevel": 10,
+      "requires": [
+        "d0769257-8a53-5ca0-89c1-cd1e085a159a"
+      ],
+      "challenge": false,
+      "xp": 60,
+      "money": 400,
+      "wants": [
+        {
+          "item": "solarflux:sp_3",
+          "amount": 8
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "5fc4f51b-5879-531f-ac0a-525a876bf312",
+      "name": "Dont Throw Stones From a Glass house",
+      "description": "Hi my neighbor has started making a house out of solid gold can you believe it? i want to make a house as prety as his so i need a lot of glass, il then throw stones from my roof at him when hes passing by.",
+      "trader": "fool",
+      "minLevel": 11,
+      "requires": [
+        "0843a720-6bf3-57f8-a538-535b772267b3"
+      ],
+      "challenge": false,
+      "xp": 90,
+      "money": 300,
+      "wants": [
+        {
+          "item": "minecraft:glass",
+          "amount": 256
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "5e76f699-efb6-58b9-ac34-a0af5c292409",
+      "name": "Curing a Sugar Addiction",
+      "description": "I want to cure my sugar adiction, help.",
+      "trader": "little_timy",
+      "minLevel": 11,
+      "requires": [
+        "27470c65-4d62-524a-9c79-9446c60532b1"
+      ],
+      "challenge": false,
+      "xp": 100,
+      "money": 400,
+      "wants": [
+        {
+          "item": "ars_nouveau:glyph_heal",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "4f53f55a-32a9-5d5b-8115-a08fcc34463e",
+      "name": "Plant Powered",
+      "description": "I have found a technique that allows for power generation purely from plant based renewably sourced materials i however lack the materials to make the generator ,thats where you come in.",
+      "trader": "timys_dad",
+      "minLevel": 12,
+      "requires": [],
+      "challenge": false,
+      "xp": 70,
+      "money": 400,
+      "wants": [
+        {
+          "item": "mekanismgenerators:gas_burning_generator",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "mekanism:basic_chemical_tank",
+          "amount": 1,
+          "components": "{\"mekanism:chemicals\":{chemical_tanks:[{id:\"mekanism:ethene\",amount:64000L}]}}"
+        }
+      ]
+    },
+    {
+      "id": "c0f66c4c-2b54-5bb7-b2ee-1a2cc456e411",
+      "name": "Too Many Zombies",
+      "description": "So im trying to mine you see? and these mobs keep pestering me, now i could be a sensible mole about this and get a mega torch, but a gigantic mob crusher sounds way cooler , and i wont be the number 1 miner if im not cool.",
+      "trader": "fred",
+      "minLevel": 12,
+      "requires": [
+        "6a6046a3-d241-5585-8883-54b12b29cafd"
+      ],
+      "challenge": false,
+      "xp": 70,
+      "money": 400,
+      "wants": [
+        {
+          "item": "mob_grinding_utils:saw",
+          "amount": 1
+        },
+        {
+          "item": "mob_grinding_utils:saw_upgrade_smite",
+          "amount": 10
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "7bd795a9-70c7-5653-b7b5-c4365225c905",
+      "name": "The Queen",
+      "description": "(Timmy didnt even ask for this we do it purely cause we kinda feel bad :( he likes bees right?)",
+      "trader": "little_timy",
+      "minLevel": 13,
+      "requires": [
+        "5e76f699-efb6-58b9-ac34-a0af5c292409"
+      ],
+      "challenge": false,
+      "xp": 100,
+      "money": 300,
+      "wants": [
+        {
+          "item": "camera:image",
+          "amount": 1,
+          "components": "{\"minecraft:custom_data\":{image:{entities:[\"the_bumblezone:bee_queen\"]}}}"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "65680051-1bcc-5499-9206-4d4a628ef0c5",
+      "name": "Green the World III",
+      "description": "Wonderfull service as always, but we can always do better.",
+      "trader": "timys_dad",
+      "minLevel": 13,
+      "requires": [
+        "e1810ce9-4659-5982-b63d-c4d935cf9e0d"
+      ],
+      "challenge": false,
+      "xp": 110,
+      "money": 400,
+      "wants": [
+        {
+          "item": "solarflux:sp_4",
+          "amount": 8
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "8938949e-cbdd-56db-971a-062ff2fb3c5b",
+      "name": "Tired of Stairs",
+      "description": "Im tired of walking up and down stairs while mining that time loss is costing me hundred of milions, do happen to have teleporters?",
+      "trader": "fred",
+      "minLevel": 14,
+      "requires": [],
+      "challenge": false,
+      "xp": 110,
+      "money": 450,
+      "wants": [
+        {
+          "tag": "elevatorid:elevators",
+          "amount": 64
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "be13b5e3-fd85-5947-ab3a-92a8229d12d1",
+      "name": "Steel for LV",
+      "description": "Oh hello once more, i HEAVELY underestimated the amount of steel needed to progress in LV so YOU need to send me some ok?",
+      "trader": "gregorious_technologies",
+      "minLevel": 14,
+      "requires": [
+        "66931fc2-77b3-57a3-b237-1bb2edafeeab"
+      ],
+      "challenge": false,
+      "xp": 110,
+      "money": 500,
+      "wants": [
+        {
+          "tag": "c:ingots/steel",
+          "amount": 256
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "caa1cd87-3de6-5ff9-aa26-97a365655920",
+      "name": "Good for the Skin",
+      "description": "Hello i need some bones to upgrade the farm and i can always use the surplus for the spa heard they are good for the skin.",
+      "trader": "timys_mom",
+      "minLevel": 15,
+      "requires": [],
+      "challenge": false,
+      "xp": 90,
+      "money": 500,
+      "wants": [
+        {
+          "item": "minecraft:bone",
+          "amount": 6400
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "94cbbdab-86be-53b9-9064-d538e177a8ff",
+      "name": "More Nutrients",
+      "description": "d-dirt b-b-ut moist? but- dry? who ever tought of this was a genius i need A LOT OF IT",
+      "trader": "gug",
+      "minLevel": 15,
+      "requires": [
+        "5323177a-b044-50b6-aae0-2111b11c837c"
+      ],
+      "challenge": false,
+      "xp": 90,
+      "money": 500,
+      "wants": [
+        {
+          "item": "allthecompressed:clay_4x",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "1cc2b9a5-26c6-55f1-9346-bd2594c25215",
+      "name": "Here Be Dragons",
+      "description": "The bee was cool but i wanna see a dragon THEY ARE Sso cool.",
+      "trader": "little_timy",
+      "minLevel": 15,
+      "requires": [
+        "7bd795a9-70c7-5653-b7b5-c4365225c905"
+      ],
+      "challenge": false,
+      "xp": 80,
+      "money": 500,
+      "wants": [
+        {
+          "item": "camera:image",
+          "amount": 1,
+          "components": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:ender_dragon\"]}}}"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "9e7ca1f6-9288-591f-860e-9386574f3a9e",
+      "name": "Green the World IV",
+      "description": "These ones might be enough to power a small city.",
+      "trader": "timys_dad",
+      "minLevel": 15,
+      "requires": [
+        "65680051-1bcc-5499-9206-4d4a628ef0c5"
+      ],
+      "challenge": false,
+      "xp": 100,
+      "money": 500,
+      "wants": [
+        {
+          "item": "solarflux:sp_5",
+          "amount": 8
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "44bad423-ae32-5387-b0e1-5934dd62d7a3",
+      "name": "Another Me",
+      "description": "With another me arround think of all the things that can be \"acquired\"",
+      "trader": "sardine",
+      "minLevel": 16,
+      "requires": [],
+      "challenge": false,
+      "xp": 110,
+      "money": 500,
+      "wants": [
+        {
+          "item": "ars_nouveau:glyph_summon_decoy",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "331d5774-afec-5c89-9c65-6a6578effcbc",
+      "name": "Just Borrowing It",
+      "description": "passed the exam with flyign colors thanks to your help now i can finaly pursure my dream of being the best WIZARD ,I need a archmage book to study dont worry il give it back, i promise ;)",
+      "trader": "bebus_the_wise",
+      "minLevel": 16,
+      "requires": [
+        "a2c9e50c-1b8e-55b5-be16-cd461b53627d"
+      ],
+      "challenge": false,
+      "xp": 120,
+      "money": 500,
+      "wants": [
+        {
+          "item": "ars_nouveau:archmage_spell_book",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "ars_nouveau:archmage_spell_book",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:paper",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "ddad9c49-b599-5ddb-85dd-76f5d52c409d",
+      "name": "Stones to Throw",
+      "description": "Ok so i made the house, but getting the stones would be sooo much work cant you just send me some?",
+      "trader": "fool",
+      "minLevel": 16,
+      "requires": [
+        "5fc4f51b-5879-531f-ac0a-525a876bf312"
+      ],
+      "challenge": false,
+      "xp": 100,
+      "money": 400,
+      "wants": [
+        {
+          "item": "allthecompressed:stone_4x",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "cb175d38-5267-5ca7-932f-e3359afa9c2c",
+      "name": "Kickstarting the Farm",
+      "description": "Hello i need a kickstart to the final step of my farm make sure you scale your production aswell il be needing much more than this",
+      "trader": "timys_mom",
+      "minLevel": 17,
+      "requires": [
+        "caa1cd87-3de6-5ff9-aa26-97a365655920"
+      ],
+      "challenge": false,
+      "xp": 80,
+      "money": 600,
+      "wants": [
+        {
+          "item": "mysticalagriculture:inferium_seeds",
+          "amount": 512
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "e5fa4a55-0aed-5666-9fd7-9c3bf29cdf41",
+      "name": "Green the World V",
+      "description": "30% of the worlds energy is green thanks to you",
+      "trader": "timys_dad",
+      "minLevel": 17,
+      "requires": [
+        "9e7ca1f6-9288-591f-860e-9386574f3a9e"
+      ],
+      "challenge": false,
+      "xp": 80,
+      "money": 600,
+      "wants": [
+        {
+          "item": "solarflux:sp_6",
+          "amount": 8
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "02ada95b-6b42-5b03-ac08-cb215a4cb7e0",
+      "name": "Exposure Therapy",
+      "description": "Ok , i can do this show me the WORST creature you know i need exposure therapy.\n(this is gona end badly i just know it)",
+      "trader": "little_timy",
+      "minLevel": 17,
+      "requires": [
+        "1cc2b9a5-26c6-55f1-9346-bd2594c25215"
+      ],
+      "challenge": false,
+      "xp": 80,
+      "money": 400,
+      "wants": [
+        {
+          "item": "camera:image",
+          "amount": 1,
+          "components": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:warden\"]}}}"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "65a20ee0-890b-52d6-ad43-50010d48f898",
+      "name": "Studying the Goo",
+      "description": "I must study this block to further my magical intelect i will return it once im done.",
+      "trader": "great_bebus_the_wise",
+      "minLevel": 18,
+      "requires": [
+        "331d5774-afec-5c89-9c65-6a6578effcbc"
+      ],
+      "challenge": false,
+      "xp": 100,
+      "money": 650,
+      "wants": [
+        {
+          "item": "justdirethings:gooblock_tier4",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "justdirethings:gooblock_tier4",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "047ee2c3-9a58-5a3d-9aae-71744d3bce50",
+      "name": "A Bad Honey Year",
+      "description": "I wish to make the biggest apieary this world has ever seen and i need so much honey to do it send the most you can my way please.",
+      "trader": "john_beekeeping",
+      "minLevel": 18,
+      "requires": [
+        "6dd7bbfb-c22d-5ab4-87bc-19eaca219960"
+      ],
+      "challenge": false,
+      "xp": 100,
+      "money": 650,
+      "wants": [
+        {
+          "fluid": "resourcefulbees:honey",
+          "amount": 512000
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "32a3c42f-22dc-5e75-9157-147f752c8fa5",
+      "name": "Industrial Needs",
+      "description": "I was informed you can now finaly meet my industrial needs, ONWARDS TO PROGRESS ONWARDS TO FREEDOM!",
+      "trader": "gregorious_technologies",
+      "minLevel": 19,
+      "requires": [
+        "be13b5e3-fd85-5947-ab3a-92a8229d12d1",
+        "65a20ee0-890b-52d6-ad43-50010d48f898"
+      ],
+      "challenge": false,
+      "xp": 110,
+      "money": 1000,
+      "wants": [
+        {
+          "item": "mekanism:alloy_atomic",
+          "amount": 64
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "f0558664-e3a2-59ed-be37-018878520d1c",
+      "name": "Dont Put All Your Eggs In One Basket",
+      "description": "Realized throwing stones would be mean so il throw eggs instead already got a REEEALY big basket to hold them so just send them my way",
+      "trader": "fool",
+      "minLevel": 19,
+      "requires": [
+        "ddad9c49-b599-5ddb-85dd-76f5d52c409d"
+      ],
+      "challenge": false,
+      "xp": 100,
+      "money": 1000,
+      "wants": [
+        {
+          "item": "minecraft:egg",
+          "amount": 2048
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:paper",
+          "amount": 1,
+          "components": "{\"minecraft:custom_name\":'\"A note from the Fool\"',\"minecraft:lore\":['\"Basket fell and I lost all my eggs ;(\"']}"
+        }
+      ]
+    },
+    {
+      "id": "e511f585-229a-5d70-83b0-1f876469eae1",
+      "name": "The Great Hum",
+      "description": "Can you not hear it already the great humm of a nuclear reactor if not did you not build one yet? you should they are great.",
+      "trader": "gregorious_technologies",
+      "minLevel": 20,
+      "requires": [
+        "32a3c42f-22dc-5e75-9157-147f752c8fa5"
+      ],
+      "challenge": false,
+      "xp": 110,
+      "money": 750,
+      "wants": [
+        {
+          "item": "mekanism:reprocessed_fissile_fragment",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "910b9b36-ec0b-5c85-8a64-0140afc8b8db",
+      "name": "Nectar of the Gods",
+      "description": "Ah yes the nectar of the gods made to fuel only grandest of plans.",
+      "trader": "gregorious_technologies",
+      "minLevel": 20,
+      "requires": [
+        "32a3c42f-22dc-5e75-9157-147f752c8fa5"
+      ],
+      "challenge": false,
+      "xp": 110,
+      "money": 750,
+      "wants": [
+        {
+          "fluid": "oritech:still_oil",
+          "amount": 64000
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "305a75ee-6cea-5e1b-b076-931a7a0d8974",
+      "name": "A Castle of Gold",
+      "description": "My next door neighboor has built a beautifull glass house, an atempt to one up me no doubt i must leave no doubt i am the best i shall make a castle of gold, once more you will source the materials i will provide the funds",
+      "trader": "sir_coinsalot_the_2nd",
+      "minLevel": 20,
+      "requires": [
+        "f0558664-e3a2-59ed-be37-018878520d1c"
+      ],
+      "challenge": false,
+      "xp": 130,
+      "money": 5000,
+      "wants": [
+        {
+          "item": "minecraft:gold_block",
+          "amount": 12000
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "59c5b082-1004-59dd-af8e-9be07b36d31e",
+      "name": "Endless Research",
+      "description": "I require a very large quantity of source to continue my research im getting close to the end of it all i can feel it",
+      "trader": "great_bebus_the_wisest",
+      "minLevel": 22,
+      "requires": [
+        "65a20ee0-890b-52d6-ad43-50010d48f898"
+      ],
+      "challenge": false,
+      "xp": 130,
+      "money": 1000,
+      "wants": [
+        {
+          "item": "ars_nouveau:source_gem",
+          "amount": 12800
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "58f4bd6b-18ca-5716-961e-adcab3eaa976",
+      "name": "Dont Burn Your Bridges",
+      "description": "Burned a prety big bridge recently so i need to rebuild it and would it not be way pretier if it was made of glass?\n",
+      "trader": "fool",
+      "minLevel": 22,
+      "requires": [
+        "f0558664-e3a2-59ed-be37-018878520d1c"
+      ],
+      "challenge": false,
+      "xp": 130,
+      "money": 750,
+      "wants": [
+        {
+          "item": "minecraft:glass",
+          "amount": 27648
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "c67ee3d8-c7ef-50ed-b807-2f2502f14ea4",
+      "name": "Green the World VI",
+      "description": "I heard you are working with gregorious i advize agaisnt it , that man wants nothing more than the endles expansion of his factories no mater the cost",
+      "trader": "timys_dad",
+      "minLevel": 22,
+      "requires": [
+        "e5fa4a55-0aed-5666-9fd7-9c3bf29cdf41",
+        "910b9b36-ec0b-5c85-8a64-0140afc8b8db"
+      ],
+      "challenge": false,
+      "xp": 130,
+      "money": 1000,
+      "wants": [
+        {
+          "item": "solarflux:sp_8",
+          "amount": 2
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "e189cad0-028c-5047-8c41-31f0ffabb8ad",
+      "name": "A Small Accident",
+      "description": "Oh hello i require some of the outputs from your reactor mine had a uhh... accident",
+      "trader": "gregorious_technologies",
+      "minLevel": 23,
+      "requires": [
+        "e511f585-229a-5d70-83b0-1f876469eae1"
+      ],
+      "challenge": false,
+      "xp": 140,
+      "money": 750,
+      "wants": [
+        {
+          "item": "mekanism:pellet_plutonium",
+          "amount": 16
+        },
+        {
+          "item": "mekanism:pellet_polonium",
+          "amount": 16
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "3724eecf-1e4b-5232-b414-1f92db61f529",
+      "name": "Optimal Tilling",
+      "description": "With this hoe i will finaly be able to optimaly farm sugarcane for the contests, i thank you in advance for your services.",
+      "trader": "timys_mom",
+      "minLevel": 23,
+      "requires": [
+        "cb175d38-5267-5ca7-932f-e3359afa9c2c"
+      ],
+      "challenge": false,
+      "xp": 140,
+      "money": 750,
+      "wants": [
+        {
+          "item": "mysticalagriculture:awakened_supremium_hoe",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "0bcc22bb-a0db-51d4-9beb-925924ead797",
+      "name": "Facing My Fears",
+      "description": "OK I WILL GO FACE MY FEARS I WILL FIGHT T-T-THE WARDEN WISH ME LUCK",
+      "trader": "little_timy",
+      "minLevel": 24,
+      "requires": [
+        "e189cad0-028c-5047-8c41-31f0ffabb8ad"
+      ],
+      "challenge": false,
+      "xp": 140,
+      "money": 750,
+      "wants": [
+        {
+          "item": "mekanism:mekasuit_helmet",
+          "amount": 1
+        },
+        {
+          "item": "mekanism:mekasuit_bodyarmor",
+          "amount": 1
+        },
+        {
+          "item": "mekanism:mekasuit_pants",
+          "amount": 1
+        },
+        {
+          "item": "mekanism:mekasuit_boots",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "23a15bae-3b22-55d4-963f-3c0c8bba28d3",
+      "name": "Structurally Sound",
+      "description": "Turns out it needs to be \"structurly sound\" and glass is a \"dangerous material\" all lies im sure, but they are making me rebuild it using stone bricks",
+      "trader": "fool",
+      "minLevel": 24,
+      "requires": [
+        "58f4bd6b-18ca-5716-961e-adcab3eaa976"
+      ],
+      "challenge": false,
+      "xp": 140,
+      "money": 750,
+      "wants": [
+        {
+          "item": "minecraft:stone_bricks",
+          "amount": 27648
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "e25fee4f-6a1f-5c93-aa0b-d6b48d673c58",
+      "name": "Alternate Fuel",
+      "description": "While i fix my reactor i will need an alternate fuel source provide it",
+      "trader": "gregorious_technologies",
+      "minLevel": 25,
+      "requires": [
+        "910b9b36-ec0b-5c85-8a64-0140afc8b8db",
+        "e189cad0-028c-5047-8c41-31f0ffabb8ad"
+      ],
+      "challenge": false,
+      "xp": 130,
+      "money": 1000,
+      "wants": [
+        {
+          "fluid": "oritech:still_diesel",
+          "amount": 512000
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "e628bae1-418a-555f-9b65-422eebd15bae",
+      "name": "Grasping the Particles",
+      "description": "I-I CAN GRASP AT THE PARTICLES AT EACH AND EVERY ONE OF THEM IM SO CLOSE TO THE TRUTH I CAN FEEL IT",
+      "trader": "grand_bebus_the_wise",
+      "minLevel": 25,
+      "requires": [
+        "59c5b082-1004-59dd-af8e-9be07b36d31e"
+      ],
+      "challenge": false,
+      "xp": 130,
+      "money": 1000,
+      "wants": [
+        {
+          "item": "ars_elemental:air_focus",
+          "amount": 1
+        },
+        {
+          "item": "ars_elemental:earth_focus",
+          "amount": 1
+        },
+        {
+          "item": "ars_elemental:fire_focus",
+          "amount": 1
+        },
+        {
+          "item": "ars_elemental:water_focus",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "ea9959e0-106f-5955-a0ea-8957200520bd",
+      "name": "We Gotta Blow Up The Earth",
+      "description": "We need to nuke it , its the only way.",
+      "trader": "little_timy",
+      "minLevel": 25,
+      "requires": [
+        "0bcc22bb-a0db-51d4-9beb-925924ead797"
+      ],
+      "challenge": false,
+      "xp": 130,
+      "money": 1000,
+      "wants": [
+        {
+          "item": "oritech:nuke",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "86b4d5f6-af34-5e73-a880-a9e938faf684",
+      "name": "Astronomical Energy",
+      "description": "For this next step we are going to need astronomical amounts of energy you better have somewhere to store it.",
+      "trader": "gregorious_technologies",
+      "minLevel": 26,
+      "requires": [
+        "e25fee4f-6a1f-5c93-aa0b-d6b48d673c58"
+      ],
+      "challenge": false,
+      "xp": 150,
+      "money": 1000,
+      "wants": [
+        {
+          "item": "mekanism:ultimate_induction_cell",
+          "amount": 1
+        },
+        {
+          "item": "mekanism:ultimate_induction_provider",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "16e3d93b-c236-5093-ac81-b1fd9c3b1a72",
+      "name": "The Honoured One",
+      "description": "I see you combine the homing red with the the burst blue and amplify it, so this is how bebus behemoth felt, TROUGHOUT Heaven and earth i alone am the honoured one",
+      "trader": "grand_archmage_great_bebus_the_wise",
+      "minLevel": 26,
+      "requires": [
+        "e628bae1-418a-555f-9b65-422eebd15bae"
+      ],
+      "challenge": false,
+      "xp": 150,
+      "money": 1000,
+      "wants": [
+        {
+          "item": "ars_nouveau:arcanist_hood",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:arcanist_robes",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:arcanist_leggings",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:arcanist_boots",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_hood",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_robes",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_leggings",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:sorcerer_boots",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:battlemage_hood",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:battlemage_robes",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:battlemage_leggings",
+          "amount": 1
+        },
+        {
+          "item": "ars_nouveau:battlemage_boots",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "0cfe4698-5c63-5475-9248-3a29e27aa40b",
+      "name": "Patching the Hole",
+      "description": "Need to patch up the hole i made, i did good dough, by blowing it up ,i think, anyways you helped me a lot over my little journey so i put together a bit of every delivery i made from you ,yknow as a reminder that you helped me\nps:there was a lot so i made 2",
+      "trader": "little_timy",
+      "minLevel": 27,
+      "requires": [
+        "ea9959e0-106f-5955-a0ea-8957200520bd"
+      ],
+      "challenge": false,
+      "xp": 200,
+      "money": 1000,
+      "wants": [
+        {
+          "item": "allthecompressed:cobblestone_7x",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "d2a74774-5433-53ee-b6c6-1ae4fc547621",
+      "name": "The Heart of Delivery",
+      "description": "WE ARE SO CLOSE NOW ALL WE NEED IS THE HEART OF DELIVERY I WILL FINALY BE FREE FROM THIS PRISON",
+      "trader": "gregorious_technologies",
+      "minLevel": 27,
+      "requires": [
+        "86b4d5f6-af34-5e73-a880-a9e938faf684",
+        "c72ca685-7111-56b2-b41d-baefb1d9cf6d"
+      ],
+      "challenge": false,
+      "xp": 200,
+      "money": 1000,
+      "wants": [
+        {
+          "item": "oritech:accelerator_ring",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "c72ca685-7111-56b2-b41d-baefb1d9cf6d",
+      "name": "Finally",
+      "description": "YES FINALY AFTER SO MANY YEARS but we are not done yet there is one final step",
+      "trader": "gregorious_technologies",
+      "minLevel": 27,
+      "requires": [
+        "86b4d5f6-af34-5e73-a880-a9e938faf684"
+      ],
+      "challenge": false,
+      "xp": 200,
+      "money": 1000,
+      "wants": [
+        {
+          "item": "mekanism:pellet_antimatter",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "8178b1bc-5a93-5c6e-9035-a428eafd883a",
+      "name": "Free at Last",
+      "description": "I thank you i truly do",
+      "trader": "gregorious_technologies",
+      "minLevel": 31,
+      "requires": [
+        "0cfe4698-5c63-5475-9248-3a29e27aa40b",
+        "d2a74774-5433-53ee-b6c6-1ae4fc547621"
+      ],
+      "challenge": false,
+      "xp": 250,
+      "money": 5000,
+      "wants": [
+        {
+          "item": "minecraft:nether_star",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "7124d116-4f8d-5caa-819b-e457fe03c24c",
+      "name": "Best Miner Around",
+      "description": "Trying to be the best miner i can here but my tools keep breaking send me one fit for the job will ya.",
+      "trader": "fred",
+      "minLevel": 2,
+      "requires": [
+        "9ce933a2-5cf7-58ec-9dbd-b89dc60e3e55"
+      ],
+      "challenge": false,
+      "xp": 10,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:diamond_pickaxe",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:lapis_lazuli",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "66931fc2-77b3-57a3-b237-1bb2edafeeab",
+      "name": "Bricked Blast Furnaces",
+      "description": "Hello hello the coal worked wonders think im finaly ready for the next \"step\" ubt brick blast furnaces are expensive could you send me a large quantity of bricks il source the other materials myself.",
+      "trader": "gregorious_technologies",
+      "minLevel": 9,
+      "requires": [
+        "2068846c-8ae6-5bea-a025-a653cc8d78b5"
+      ],
+      "challenge": false,
+      "xp": 30,
+      "money": 300,
+      "wants": [
+        {
+          "item": "minecraft:bricks",
+          "amount": 512
+        }
+      ],
+      "rewards": [
+        {
+          "item": "mekanism:ingot_steel",
+          "amount": 64
+        }
+      ]
+    },
+    {
+      "id": "6a6046a3-d241-5585-8883-54b12b29cafd",
+      "name": "Hey, I'm Mining Here",
+      "description": "Need you to send me a better tool the last pickaxe broke aswell",
+      "trader": "fred",
+      "minLevel": 4,
+      "requires": [
+        "7124d116-4f8d-5caa-819b-e457fe03c24c"
+      ],
+      "challenge": false,
+      "xp": 15,
+      "money": 0,
+      "wants": [
+        {
+          "item": "mekanismtools:osmium_paxel",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "mekanism:energized_smelter",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:diamond",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "7afa4dff-3c9b-495f-9d43-d276649fdd8b",
+      "name": "New quest",
+      "description": "Need the best of the best tools, send me one them fancy eletric ones.",
+      "trader": "fred",
+      "minLevel": 16,
+      "requires": [
+        "8938949e-cbdd-56db-971a-062ff2fb3c5b"
+      ],
+      "challenge": false,
+      "xp": 100,
+      "money": 500,
+      "wants": [
+        {
+          "item": "mekanism:atomic_disassembler",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    }
+  ]
+}

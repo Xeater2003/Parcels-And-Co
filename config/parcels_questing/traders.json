@@ -1,0 +1,232 @@
+{
+  "traders": [
+    {
+      "id": "gug",
+      "name": "Gug",
+      "profession": "Hungry Neighbour",
+      "skin": "gug"
+    },
+    {
+      "id": "little_timy",
+      "name": "Little Timy",
+      "profession": "Kid",
+      "skin": "little_timy"
+    },
+    {
+      "id": "fred",
+      "name": "Fred",
+      "profession": "Miner",
+      "skin": "fred"
+    },
+    {
+      "id": "timys_mom",
+      "name": "Timy's Mom",
+      "profession": "Farmer",
+      "skin": "timys_mom"
+    },
+    {
+      "id": "sir_coinsalot_the_2nd",
+      "name": "Sir Coinsalot the 2nd",
+      "profession": "Noble",
+      "skin": "sir_coinsalot"
+    },
+    {
+      "id": "sardine",
+      "name": "Sardine",
+      "profession": "Collector",
+      "skin": "sardine"
+    },
+    {
+      "id": "timys_dad",
+      "name": "Timy's Dad",
+      "profession": "Owner of Big Green",
+      "skin": "timys_dad"
+    },
+    {
+      "id": "great_bebus_the_not_so_wise",
+      "name": "Great Bebus the Not So Wise",
+      "profession": "Wizard",
+      "skin": "bebus_1"
+    },
+    {
+      "id": "john_beekeeping",
+      "name": "John Beekeeping",
+      "profession": "Beekeeper",
+      "skin": "john_beekeeping"
+    },
+    {
+      "id": "mark_rover",
+      "name": "Mark Rover",
+      "profession": "Space Enthusiast",
+      "skin": "mark_rover"
+    },
+    {
+      "id": "gregorious_technologies",
+      "name": "Gregorious Technologies",
+      "profession": "Industrialist",
+      "skin": "gregorious"
+    },
+    {
+      "id": "goop_goblin",
+      "name": "Goop Goblin",
+      "profession": "Goblin",
+      "skin": "goop_goblin"
+    },
+    {
+      "id": "great_bebus_the_ever_so_slightly_wiser",
+      "name": "Great Bebus the Ever So Slightly Wiser",
+      "profession": "Wizard",
+      "skin": "bebus_2"
+    },
+    {
+      "id": "great_bebus_the_increasingly_wiser",
+      "name": "Great Bebus the Increasingly Wiser",
+      "profession": "Wizard",
+      "skin": "bebus_3"
+    },
+    {
+      "id": "fool",
+      "name": "Fool",
+      "profession": "Fool",
+      "skin": "fool"
+    },
+    {
+      "id": "bebus_the_wise",
+      "name": "Bebus the Wise",
+      "profession": "Wizard",
+      "skin": "bebus_4"
+    },
+    {
+      "id": "great_bebus_the_wise",
+      "name": "Great Bebus the Wise",
+      "profession": "Wizard",
+      "skin": "bebus_5"
+    },
+    {
+      "id": "great_bebus_the_wisest",
+      "name": "Great Bebus the Wisest",
+      "profession": "Wizard",
+      "skin": "bebus_6"
+    },
+    {
+      "id": "grand_bebus_the_wise",
+      "name": "Grand Bebus the Wise",
+      "profession": "Wizard",
+      "skin": "bebus_7"
+    },
+    {
+      "id": "grand_archmage_great_bebus_the_wise",
+      "name": "Grand Archmage Great Bebus the Wise",
+      "profession": "Wizard",
+      "skin": "bebus_8"
+    },
+    {
+      "id": "joe",
+      "name": "Joe",
+      "profession": "Farmer",
+      "skin": "farmer"
+    },
+    {
+      "id": "holger",
+      "name": "Holger",
+      "profession": "Hippie",
+      "skin": "hippie"
+    },
+    {
+      "id": "boris",
+      "name": "Boris",
+      "profession": "Beekeeper",
+      "skin": "beekeeper"
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel",
+      "profession": "Nuclear Physicist",
+      "skin": "physicist"
+    },
+    {
+      "id": "carl",
+      "name": "Carl",
+      "profession": "Miner",
+      "skin": "miner"
+    },
+    {
+      "id": "larry",
+      "name": "Larry",
+      "profession": "Laborant",
+      "skin": "scientist"
+    },
+    {
+      "id": "bob",
+      "name": "Bob",
+      "profession": "Builder",
+      "skin": "builder"
+    },
+    {
+      "id": "alina",
+      "name": "Alina",
+      "profession": "Adventurer",
+      "skin": "adventurer"
+    },
+    {
+      "id": "marc",
+      "name": "Marc",
+      "profession": "Manager",
+      "skin": "manager"
+    },
+    {
+      "id": "will",
+      "name": "Will",
+      "profession": "Blacksmith",
+      "skin": "blacksmith"
+    },
+    {
+      "id": "felix",
+      "name": "Felix",
+      "profession": "Zombie",
+      "skin": "zombie"
+    },
+    {
+      "id": "evets",
+      "name": "Evets",
+      "profession": "",
+      "skin": "weirdo"
+    },
+    {
+      "id": "annie",
+      "name": "Annie",
+      "profession": "Artist",
+      "skin": "artist"
+    },
+    {
+      "id": "keneth",
+      "name": "Keneth",
+      "profession": "Baker",
+      "skin": "baker"
+    },
+    {
+      "id": "frank",
+      "name": "Frank",
+      "profession": "Knight",
+      "skin": "knight"
+    },
+    {
+      "id": "harry",
+      "name": "Harry",
+      "profession": "Hacker",
+      "skin": "hacker"
+    },
+    {
+      "id": "paul",
+      "name": "Paul",
+      "profession": "Zoologist",
+      "skin": "zoologist"
+    },
+    {
+      "id": "igor",
+      "name": "Igor",
+      "profession": "Investor",
+      "skin": "investor"
+    }
+  ]
+}

@@ -1,168 +1,172 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/delivery_questing_2/offers.json"
-hash = "14ef6d2306aa6af431f171d1f643ac7dbe25ec9d0fe82a3e168fcd0e8557c10c"
+file = "config/mekanism/generators.toml"
+hash = "7976077dfe62652ac6b2fbfda8f10581cbb7cc5c95e87b71d23d4e80b718366e"
 
 [[files]]
-file = "config/delivery_questing_2/skins/bebus_1.png"
+file = "config/parcels_questing/endgame.json"
+hash = "da326c1b9fdc63cace0f44940ef3de003078da0107610d1ae654a86ed48c820e"
+
+[[files]]
+file = "config/parcels_questing/offers.json"
+hash = "dca33c6693794f5df2fa119f5c354959fe9ac2caf4103fea4095a2687b4b152d"
+
+[[files]]
+file = "config/parcels_questing/quests.json"
+hash = "954f289bda29b90217749f43ccb57aab24f255373b2079b5752475c3fbcb57c2"
+
+[[files]]
+file = "config/parcels_questing/skins/bebus_1.png"
 hash = "1ae6f88dd688d82333a99667020d7362e1462465c89ab88153b0dd5d04dc3485"
 
 [[files]]
-file = "config/delivery_questing_2/skins/bebus_2.png"
+file = "config/parcels_questing/skins/bebus_2.png"
 hash = "93b3e4293e646e8bc7bcf245b1a5d5caf0c5f97fc1d17604feb41e9f77dd9df6"
 
 [[files]]
-file = "config/delivery_questing_2/skins/bebus_3.png"
+file = "config/parcels_questing/skins/bebus_3.png"
 hash = "4dba4c3b1f9291bfa4617c22889fcd0562f92930c121c505456b47498a84807d"
 
 [[files]]
-file = "config/delivery_questing_2/skins/bebus_4.png"
+file = "config/parcels_questing/skins/bebus_4.png"
 hash = "7b1f80d28840703753ec693ad8a69b48ad337c121eae5c36dd0ed921cb363559"
 
 [[files]]
-file = "config/delivery_questing_2/skins/bebus_5.png"
+file = "config/parcels_questing/skins/bebus_5.png"
 hash = "daf3aabd8983250e4acbebf70fb58b362c6af7407e020e9bfdd56008c7b5bc52"
 
 [[files]]
-file = "config/delivery_questing_2/skins/bebus_6.png"
+file = "config/parcels_questing/skins/bebus_6.png"
 hash = "8574acc750b6c155b04cc8eaad4e22fa7a7dec985d3b656564acac2dd5afd4ae"
 
 [[files]]
-file = "config/delivery_questing_2/skins/bebus_7.png"
+file = "config/parcels_questing/skins/bebus_7.png"
 hash = "921bed7fb322d3b1a1842da8dbf5e930ef9d1986fa18037bd837c14e222fbb9f"
 
 [[files]]
-file = "config/delivery_questing_2/skins/bebus_8.png"
+file = "config/parcels_questing/skins/bebus_8.png"
 hash = "aaebac5eae8e0a2f892e170021bb0b72ddb3b332007368585e795935cfa2c868"
 
 [[files]]
-file = "config/delivery_questing_2/skins/fool.png"
+file = "config/parcels_questing/skins/fool.png"
 hash = "8a9e56548abc6aa7966afd1569aa2c1727498acec384e7a513e10c5985a155ad"
 
 [[files]]
-file = "config/delivery_questing_2/skins/fred.png"
+file = "config/parcels_questing/skins/fred.png"
 hash = "5f8de0177c5f18e3d3854846d56cc90fbfdd0d648c7b95a29a2e2174e2c8981f"
 
 [[files]]
-file = "config/delivery_questing_2/skins/goop_goblin.png"
+file = "config/parcels_questing/skins/goop_goblin.png"
 hash = "b3a155e927a25381865000412d2d56e4bc1849ad711f93fe4c89aee3d4c9faa4"
 
 [[files]]
-file = "config/delivery_questing_2/skins/gregorious.png"
+file = "config/parcels_questing/skins/gregorious.png"
 hash = "7d4283e3c77f4cfc4e0dab9d4cbcfa13c84b377021b07212d0e6c9cba2dc716b"
 
 [[files]]
-file = "config/delivery_questing_2/skins/gug.png"
+file = "config/parcels_questing/skins/gug.png"
 hash = "3711d23625cf2e796d7b0bc1d474965bfb53980f4541e5c258a35285fcbf838e"
 
 [[files]]
-file = "config/delivery_questing_2/skins/john_beekeeping.png"
+file = "config/parcels_questing/skins/john_beekeeping.png"
 hash = "8ecd8c0237adcb04ba811f32466990e7ac737159d2a70cbe576c92304822582c"
 
 [[files]]
-file = "config/delivery_questing_2/skins/little_timy.png"
+file = "config/parcels_questing/skins/little_timy.png"
 hash = "ef43f60cb7197131e99aa35c3208ec5789f0e61d519172ec111be793dbc7f11b"
 
 [[files]]
-file = "config/delivery_questing_2/skins/mark_rover.png"
+file = "config/parcels_questing/skins/mark_rover.png"
 hash = "5dd477206f83c9b418333777820209df76494fdfd05959e9895fb817b1d65e6c"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/astro_girl.png"
+file = "config/parcels_questing/skins/new/astro_girl.png"
 hash = "ad4cda4eba710e9d653bea4b2ad677d2d1afd11c50b31008f319f588f0bd7a86"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/bebus_1.png"
+file = "config/parcels_questing/skins/new/bebus_1.png"
 hash = "558449fd627bc1ebdf895ef00b9e52aaead21174794c816e553f003d8b5459e1"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/bebus_2.png"
+file = "config/parcels_questing/skins/new/bebus_2.png"
 hash = "409c272d0ddb59fd2f3f88561f5feefde5295c835f45db3ccf8fb43a00ec787f"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/bebus_3.png"
+file = "config/parcels_questing/skins/new/bebus_3.png"
 hash = "5dab941b0ff0ea51fc253ae6a2df8ad62a4668c3d4d79113622900df6ec9f7c1"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/bebus_4.png"
+file = "config/parcels_questing/skins/new/bebus_4.png"
 hash = "428d928aa3919b0ee3f270c7fb4ce41eeb461bbec5bdf1b9fc1743a96dcf7f9f"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/bebus_5.png"
+file = "config/parcels_questing/skins/new/bebus_5.png"
 hash = "fb3f71097d9362e1fde3a93705f61cb00eb87fb275afea621513e44372f7e3bf"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/bebus_6.png"
+file = "config/parcels_questing/skins/new/bebus_6.png"
 hash = "db4e78c50736f4af94515b288310201f39cde5cc39c2fe52e44c9245b49a88e9"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/bebus_7.png"
+file = "config/parcels_questing/skins/new/bebus_7.png"
 hash = "078be9ed28718a6c1565885299720972d1c9937a0aec1238b1dc35723a442e7d"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/bebus_8.png"
+file = "config/parcels_questing/skins/new/bebus_8.png"
 hash = "c452b4e1082ed92e2225a544479df18fd1b5e285f80b30d1b56ffa6eb6e3355b"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/fool.png"
+file = "config/parcels_questing/skins/new/fool.png"
 hash = "d95bb55ab6798cf9a23cbd1f835b38da40d3f12e40f6015423dafc3672d0cfb7"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/fred.png"
+file = "config/parcels_questing/skins/new/fred.png"
 hash = "1a86a527bc20304fcf853cfacbc7a4339f86e461e3fbdfa2dffd4dfd14671748"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/goop_goblin.png"
+file = "config/parcels_questing/skins/new/goop_goblin.png"
 hash = "4e611677512d34bf6bf41e11daf9a5ef6328c34af5b7582981e8dfae67932d29"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/gug.png"
+file = "config/parcels_questing/skins/new/gug.png"
 hash = "1a465a6f7808fa8288e7e2d897cee90b036451365bb7db8448e2216c85a8f1dc"
 
 [[files]]
-file = "config/delivery_questing_2/skins/new/sardine.png"
+file = "config/parcels_questing/skins/new/sardine.png"
 hash = "c08f4e32582dfa485b6c20f1236caaec73b598502a8ac820afbcac50e3291750"
 
 [[files]]
-file = "config/delivery_questing_2/skins/sardine.png"
+file = "config/parcels_questing/skins/sardine.png"
 hash = "6614275ae2a4d8c0d715c2d2a730efe1c7aacebce757e422e531b26d6d7ea900"
 
 [[files]]
-file = "config/delivery_questing_2/skins/sir_coinsalot.png"
+file = "config/parcels_questing/skins/sir_coinsalot.png"
 hash = "1d74bc828425f055ccdf76927eaf4363b75e37a4a4c099e0fc02333b6950ef38"
 
 [[files]]
-file = "config/delivery_questing_2/skins/timys_dad.png"
+file = "config/parcels_questing/skins/timys_dad.png"
 hash = "c13c702b464923f8ba8aa51e7d097b7b7d3118af99e6a5288597ffdbafcd8e4e"
 
 [[files]]
-file = "config/delivery_questing_2/skins/timys_mom.png"
+file = "config/parcels_questing/skins/timys_mom.png"
 hash = "e10a7d0b6ba9951b4615136d5fc1de9d0d7a9d164b48ac87671b3d485fd4755f"
 
 [[files]]
-file = "config/delivery_questing_2/tasks.json"
-hash = "f39f98172e05461f313b684e9c6e99d7a521dea20f2f63d7d60bc11534281bd1"
-
-[[files]]
-file = "config/mekanism/generators.toml"
-hash = "2de0e1a66c9c448a2c97d07994b4c07501a7497b1988e67fbf136fb579d208d1"
+file = "config/parcels_questing/traders.json"
+hash = "f82232cbcde7c8f5bdfd1cf6e5d76231302c466387f00890a11d48f4129ca61b"
 
 [[files]]
 file = "kubejs/client_scripts/README.txt"
-hash = "0a07968b827ba1918e55a54cbcd53ccef752e500521eb257745e83ba55a828c3"
+hash = "5131b9fb2161a0dcf22cad96be0c5749e4ba99bbf0bb278a258e543286f04172"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "62c064d19dac05dbebd229b05f0a3eeef205a4a69650e0ff3fab39f29c8c0928"
-
-[[files]]
-file = "kubejs/server_scripts/tags.js"
-hash = "8d8ed9f0ef9b98beafa3a6a912acb8bcaf8129f234ebc881f454084d749b08d1"
+hash = "b1e1f8adba12a05639d0893497984ccad1864c537cdf425010019cadfc81b623"
 
 [[files]]
 file = "kubejs/startup_scripts/README.txt"
-hash = "782b060ffccbf34718c98064f0e4504930114efa18a51c6dedb29f76d05be87d"
+hash = "d5cf17c6a757422cbad2bd472ccbfa12c6b91f3d782b74c78733b5e753629239"
 
 [[files]]
 file = "mods/advancedae.pw.toml"
@@ -181,7 +185,7 @@ metafile = true
 
 [[files]]
 file = "mods/allthecompressed.pw.toml"
-hash = "2c7a72885009763e8053c70b8b844dfb699d61df5b1942a5c1e63b8707dfe05b"
+hash = "712bb680e8d2777df81218586fa0725b8a90b4b1e2d1d2b1547cc91b21773638"
 metafile = true
 
 [[files]]
@@ -226,7 +230,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-energistique.pw.toml"
-hash = "8eb8529836c133b3f19645f69b2f97b657c3ef47b9155c993200d5d7069fab73"
+hash = "77c22c9c5acc1be0907e043a198e7c068823c6da58c566caac7110975dcf96cd"
 metafile = true
 
 [[files]]
@@ -506,7 +510,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-dire-things.pw.toml"
-hash = "9064ad42f3bc879a86c50b6fedda1f7c1337264d6027aa5db8439bfcb1e4934d"
+hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
 metafile = true
 
 [[files]]
@@ -635,6 +639,11 @@ hash = "556d61abbb49eab961c9d70b55ccdc10de455b4d7454a78ec6a99883cbeea7d9"
 metafile = true
 
 [[files]]
+file = "mods/parcels-questing.pw.toml"
+hash = "eb5cbdab7c3094a451b43df2166fb52cc926c35edf3e5fef6c4d00c1cdeaf4d7"
+metafile = true
+
+[[files]]
 file = "mods/patchouli.pw.toml"
 hash = "3718e8a37d0dc2939cc350cce74bcb9c36b59f48baf4560e62804f7ca6478185"
 metafile = true
@@ -701,7 +710,7 @@ metafile = true
 
 [[files]]
 file = "mods/refined-types.pw.toml"
-hash = "69bb7c831744a672221a85156bd90c807fa66ef4e9777b4b5fbbf2cf60d73f9d"
+hash = "ecd47c4a62178610b749901485b14f1a5804ac974bb351517ba303b64d2d9375"
 metafile = true
 
 [[files]]
@@ -711,12 +720,12 @@ metafile = true
 
 [[files]]
 file = "mods/resourceful-bees.pw.toml"
-hash = "6f457fe40a0040507dee84e8664a498b25656aec49c5d2a00ff464f02856ff98"
+hash = "d99337e3f21cc1cda107ecff891ff92728ab66e756e2408617a994624e4fa078"
 metafile = true
 
 [[files]]
 file = "mods/resourceful-config.pw.toml"
-hash = "fe873c740d4e392cd164f67a694b7e75169eb97003df172e4fa447659bfd07e6"
+hash = "89d21f5da7fea8b1197c6e8e5215d45f7400844560e0f7c179d3c6145bd36a95"
 metafile = true
 
 [[files]]
@@ -761,7 +770,7 @@ metafile = true
 
 [[files]]
 file = "mods/snad.pw.toml"
-hash = "87efcca108a4a5f3ae5815faa9c5b8ce13414fe833d1d335ab565fe9de446d04"
+hash = "00ef477d75d3fc3fe9891e15a4bf429fe98101284853111b2fe19b5bb6e1a184"
 metafile = true
 
 [[files]]
