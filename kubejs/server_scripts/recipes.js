@@ -2,8 +2,31 @@
 // Errors show up in logs/kubejs/server.log.
 
 ServerEvents.recipes(event => {
-  // Example (placeholder): a shapeless recipe that turns 2 sugar cane into 4 paper.
-  event.shapeless('4x minecraft:paper', ['minecraft:sugar_cane', 'minecraft:sugar_cane'])
+
+  event.replaceInput(
+    { output: 'mekanism:ingot_steel' },
+    'minecraft:iron_ingot',
+    'justdirethings:ferricore_ingot'
+  )
+
+  event.replaceInput(
+    { output: 'mekanism:alloy_reinforced' },
+    'mekanism:alloy_infused',
+    'justdirethings:celestigem'
+  )
+
+  event.replaceInput(
+    { output: 'mekanism:alloy_atomic' },
+    'mekanism:alloy_reinforced',
+    'justdirethings:eclipsealloy_ingot'
+  )
+
+  event.replaceInput(
+    { output: 'mekanism:alloy_infused' },
+    'minecraft:copper_ingot',
+    'justdirethings:blazegold_ingot'
+  )
+
 
   // Remove a recipe:            event.remove({ output: 'modid:item' })
   // Shaped recipe:              event.shaped('modid:item', ['AAA', 'ABA', 'AAA'], { A: 'minecraft:iron_ingot', B: '#c:chests' })

@@ -1,0 +1,13 @@
+# Mekanism Generators configuration
+
+[solar_generator]
+# Base Solar Generator output (default: 2 FE/t)
+solarGeneration = 4
+# Advanced Solar Generator output (default: 12 FE/t)
+advancedSolarGeneration = 24
+
+[wind_generator]
+# Minimum Wind Generator output (default: 1 FE/t)
+generationMin = 2
+# Maximum Wind Generator output (default: 5 FE/t)
+generationMax = 10
