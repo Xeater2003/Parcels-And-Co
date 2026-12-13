@@ -2,6 +2,7 @@
 // Errors show up in logs/kubejs/server.log.
 
 ServerEvents.recipes(event => {
+  event.remove({ output: 'angelring:diamond_ring' })
 
   const printedCircuitRecipes = [
     ['ae2:inscriber/logic_processor_print', 'ae2:logic_processor_press', 'ae2:printed_logic_processor', { tag: 'c:ingots/gold' }],

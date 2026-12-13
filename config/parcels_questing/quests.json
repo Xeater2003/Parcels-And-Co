@@ -3,7 +3,7 @@
     {
       "id": "5e56b693-c327-5c2b-a4c9-d94d208d1780",
       "name": "A Dirt Snack",
-      "description": "You get nutrients from plants, plants get nutrients from dirt, i skip the midleman",
+      "description": "You get nutrients from plants, plants get nutrients from dirt, i skip the midleman.",
       "trader": "gug",
       "minLevel": 0,
       "requires": [],
@@ -50,7 +50,7 @@
     {
       "id": "c766c140-29bb-5696-9660-f05bce52eef2",
       "name": "Light the Mine",
-      "description": "Hey was in a cave and it colapsed cant see anything send some light my way so i can",
+      "description": "Hey was in a cave and it colapsed cant see anything send some light my way will ya?",
       "trader": "fred",
       "minLevel": 0,
       "requires": [],
@@ -60,24 +60,6 @@
       "wants": [
         {
           "item": "minecraft:torch",
-          "amount": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "32c05606-adfb-5c1d-bc1b-86f99f73a0c9",
-      "name": "A Bigger Farm",
-      "description": "Hello i need to make my area of farmland bigger can you send a tool equiped for job?",
-      "trader": "timys_mom",
-      "minLevel": 0,
-      "requires": [],
-      "challenge": false,
-      "xp": 10,
-      "money": 0,
-      "wants": [
-        {
-          "item": "minecraft:iron_hoe",
           "amount": 1
         }
       ],
@@ -104,7 +86,7 @@
     {
       "id": "8ff8e9ca-7d5a-5556-8660-e4314872f2ba",
       "name": "Even More Wheat",
-      "description": "hello i want to up my wheat production but i dont want to have to tend constantly to my crops, can you send me a botany pot?",
+      "description": "Hello i want to up my wheat production but i dont want to have to tend constantly to my crops, can you send me a botany pot?",
       "trader": "timys_mom",
       "minLevel": 1,
       "requires": [],
@@ -127,7 +109,7 @@
     {
       "id": "3173c142-edb6-5911-83ca-c2c6eb803906",
       "name": "A Proper Pickaxe",
-      "description": "Can finaly see prety big blockage here send some equipment my way so i can dig my way out.",
+      "description": "Can finaly see theres a prety big blockage here send some equipment my way so i can dig my way out.",
       "trader": "fred",
       "minLevel": 1,
       "requires": [
@@ -152,7 +134,7 @@
     {
       "id": "d58abccb-53e6-58a9-9ebd-258b1ad3140d",
       "name": "Farm Opening Invitations",
-      "description": "Hello The farm is finaly opening and i need some paper to send the invitations 16 should do.",
+      "description": "Hello the farm is finaly opening and i need some paper to send the invitations 16 should do.",
       "trader": "timys_mom",
       "minLevel": 2,
       "requires": [],
@@ -175,7 +157,7 @@
     {
       "id": "d6dab438-3ec3-5ef6-8109-7ebf10bb62f1",
       "name": "Up Close And Personal",
-      "description": "I NEED TO SEE IT UP CLOSE",
+      "description": "I NEED TO SEE IT UP CLOSE!",
       "trader": "sardine",
       "minLevel": 2,
       "requires": [],
@@ -198,7 +180,7 @@
     {
       "id": "2e15e690-d126-506b-9be0-75994c865625",
       "name": "Scary Creeper",
-      "description": "My friend told me he saw a scare green mob but surely he's lying right i would need a photo to believe such things",
+      "description": "My friend told me he saw a scary green mob but surely he's lying right? I would need a photo to believe such things.",
       "trader": "little_timy",
       "minLevel": 2,
       "requires": [],
@@ -222,7 +204,7 @@
     {
       "id": "9ce933a2-5cf7-58ec-9dbd-b89dc60e3e55",
       "name": "Storage for the Mine",
-      "description": "So much cobblestone so litle space send some drawers my way will ya?",
+      "description": "So much cobblestone so little space send some drawers my way will ya?",
       "trader": "fred",
       "minLevel": 2,
       "requires": [
@@ -247,7 +229,7 @@
     {
       "id": "6d5f7efb-9bf1-5fce-8aa0-9492ef165194",
       "name": "Going Green",
-      "description": "Hello there i require a basic solar panel send it my way and we can start a fruitfull busines partnership",
+      "description": "Hello there i require a basic solar panel send it my way and we can start a fruitfull business partnership.",
       "trader": "timys_dad",
       "minLevel": 3,
       "requires": [
@@ -272,7 +254,7 @@
     {
       "id": "f39f2c43-7418-57bf-ad0a-a02fdddb3fde",
       "name": "Wizard Apprentice",
-      "description": "Quick you gotta help me, the wizard aprenticeship exam is tomorow problem is i have zero clue how to get starbuncle token please help me i will give you a rare glyph as payment.",
+      "description": "Quick you gotta help me, the wizard aprenticeship exam is tomorow problem is i have zero clue how to get starbuncle tokens please help me i will give you a rare glyph as payment.",
       "trader": "great_bebus_the_not_so_wise",
       "minLevel": 3,
       "requires": [],
@@ -341,7 +323,7 @@
     {
       "id": "70dabb8a-e211-55c0-9eeb-be62a828d274",
       "name": "Keep the Creepers Away",
-      "description": "erm so they are rr-r-r-real well you gota help me now we need to keep them away from my house do you have any ideas?",
+      "description": "Erm so they are rr-r-r-real well you gota help me now! We need to keep them away from my base do you have any ideas?",
       "trader": "little_timy",
       "minLevel": 3,
       "requires": [
@@ -366,7 +348,7 @@
     {
       "id": "c489d11b-0cdf-5e56-b688-bb432a7ce89c",
       "name": "Green the World",
-      "description": "",
+      "description": "We at Big Green have 1 objective, to green the world and so we ALWAYS need better and stronger solar power.",
       "trader": "timys_dad",
       "minLevel": 4,
       "requires": [
@@ -391,7 +373,7 @@
     {
       "id": "7fa52523-10f4-5384-a247-318b081d3b26",
       "name": "A Cube in Space",
-      "description": "Did you know i send a cube to space one prety cool right anyways i need some copper to replace some pipes.",
+      "description": "Did you know i send a cube to space once prety cool right anyways i need some copper to replace some pipes.",
       "trader": "mark_rover",
       "minLevel": 4,
       "requires": [],
@@ -418,7 +400,7 @@
     {
       "id": "4f3adc57-f410-5a69-86a7-9d908422ba57",
       "name": "For the Love of the Game",
-      "description": "Timmy did not even ask for this one we send it PURELY for the love of the game",
+      "description": "Timmy did not even ask for this one we send it PURELY for the love of the game.",
       "trader": "little_timy",
       "minLevel": 4,
       "requires": [
@@ -439,7 +421,7 @@
     {
       "id": "e495bd62-5117-5378-bfd1-6d498884437f",
       "name": "Light from Below",
-      "description": "Timmy has informed me hell exists find me a find me a renewable light source in there ASAP",
+      "description": "Timmy has informed me hell exists find me a find me a renewable light source in there ASAP.",
       "trader": "timys_dad",
       "minLevel": 4,
       "requires": [
@@ -561,7 +543,7 @@
     {
       "id": "22443974-1079-5a44-9fc9-06f04e632816",
       "name": "Every Great Mage Has It",
-      "description": "Passed the exam with flying colors, but all the other wizards are flaunting about how they can \"see in the dark\" and \"place infinite light sources\" its the new fad really send me a conjure magelight glyph il send you a charm i found while searching for the starbuncle",
+      "description": "Passed the exam with flying colors, but all the other wizards are flaunting about how they can \"see in the dark\" and \"place infinite light sources\" its the new fad really send me a conjure magelight glyph il send you a charm i found while searching for the starbuncle.",
       "trader": "great_bebus_the_not_so_wise",
       "minLevel": 5,
       "requires": [
@@ -611,7 +593,7 @@
     {
       "id": "6dd7bbfb-c22d-5ab4-87bc-19eaca219960",
       "name": "Sweet Blocks",
-      "description": "My production fell short and i need more honey to meet my deadlines, i need 16 honey blocks il send some more old equipment your way hope you use it well",
+      "description": "My production fell short and i need more honey to meet my deadlines, i need 16 honey blocks il send some more old equipment your way hope you use it well.",
       "trader": "john_beekeeping",
       "minLevel": 6,
       "requires": [
@@ -661,29 +643,6 @@
       ]
     },
     {
-      "id": "90e05af2-a76a-5176-8acf-19ddb97e3429",
-      "name": "Storing the Goop",
-      "description": "So i was goopin right? but catch this i had to much goop on me right? so i went to store it right? but then you know what i saw? my chest full of goop! so clearlry i need a bigger chest a copper one will do for now",
-      "trader": "goop_goblin",
-      "minLevel": 6,
-      "requires": [],
-      "challenge": false,
-      "xp": 20,
-      "money": 0,
-      "wants": [
-        {
-          "item": "sophisticatedstorage:basic_to_copper_tier_upgrade",
-          "amount": 1
-        }
-      ],
-      "rewards": [
-        {
-          "item": "minecraft:slime_ball",
-          "amount": 16
-        }
-      ]
-    },
-    {
       "id": "d6791194-0bc6-5dda-a330-0f5ecff47107",
       "name": "Opening a Spa",
       "description": "Hello i wish to open a spa but good quality kelp is hard to come by, could you source some for me?",
@@ -704,7 +663,7 @@
     {
       "id": "ca7a14ce-d59e-5912-9919-cffb8cf5afa0",
       "name": "Things to Touch",
-      "description": "Think of all the things i could touch with theese",
+      "description": "Think of all the things i could touch with theese.",
       "trader": "sardine",
       "minLevel": 8,
       "requires": [],
@@ -745,7 +704,7 @@
     {
       "id": "27470c65-4d62-524a-9c79-9446c60532b1",
       "name": "Sugar Rush",
-      "description": "(No mesage atached , prety sure timy has developed a sugar adiction do, FUEL IT!)",
+      "description": "(No message atached , prety sure timy has developed a sugar adiction , FUEL IT!)",
       "trader": "little_timy",
       "minLevel": 8,
       "requires": [
@@ -776,14 +735,11 @@
       "money": 400,
       "wants": [
         {
-          "anyOf": [
-            {
-              "item": "refinedstorage:4k_storage_disk"
-            },
-            {
-              "item": "ae2:item_storage_cell_4k"
-            }
-          ],
+          "item": "refinedstorage:4k_storage_disk",
+          "amount": 1
+        },
+        {
+          "item": "ae2:item_storage_cell_4k",
           "amount": 1
         }
       ],
@@ -792,7 +748,7 @@
     {
       "id": "c88077f7-972e-5279-8240-f0109af6786a",
       "name": "The Four Elements",
-      "description": "Oh god its finaly here the WIZARD EXAM i cant relly on you like last time so can you send me some elemental essences? i can study them and get a good grade",
+      "description": "Oh god its finaly here the WIZARD EXAM i cant relly on you like last time so can you send me some elemental essences? I can study them and get a good grade~.",
       "trader": "great_bebus_the_ever_so_slightly_wiser",
       "minLevel": 9,
       "requires": [
@@ -859,7 +815,7 @@
     {
       "id": "a2c9e50c-1b8e-55b5-be16-cd461b53627d",
       "name": "The Three Schools",
-      "description": "i need the rest of the essences if i want to pass this test make sure they are the schools of magic ones.",
+      "description": "Need the rest of the essences if i want to pass this exam.",
       "trader": "great_bebus_the_increasingly_wiser",
       "minLevel": 10,
       "requires": [
@@ -904,11 +860,12 @@
     {
       "id": "e1810ce9-4659-5982-b63d-c4d935cf9e0d",
       "name": "Green the World II",
-      "description": "Hello i am counting on you to provide suficient solar energy for our next conference, lets make this world a greener place",
+      "description": "Hello i am counting on you to provide suficient solar energy for our next conference, lets make this world a greener place.",
       "trader": "timys_dad",
       "minLevel": 10,
       "requires": [
-        "d0769257-8a53-5ca0-89c1-cd1e085a159a"
+        "d0769257-8a53-5ca0-89c1-cd1e085a159a",
+        "c489d11b-0cdf-5e56-b688-bb432a7ce89c"
       ],
       "challenge": false,
       "xp": 60,
@@ -924,7 +881,7 @@
     {
       "id": "5fc4f51b-5879-531f-ac0a-525a876bf312",
       "name": "Dont Throw Stones From a Glass house",
-      "description": "Hi my neighbor has started making a house out of solid gold can you believe it? i want to make a house as prety as his so i need a lot of glass, il then throw stones from my roof at him when hes passing by.",
+      "description": "Hi my neighbor has started making a house out of solid gold can you believe it? I want to make a house as prety as his so i need a lot of glass, il then throw stones from my roof at him when hes passing by.",
       "trader": "fool",
       "minLevel": 11,
       "requires": [
@@ -974,7 +931,7 @@
       "wants": [
         {
           "item": "mekanismgenerators:gas_burning_generator",
-          "amount": 1
+          "amount": 4
         }
       ],
       "rewards": [
@@ -1143,26 +1100,6 @@
           "item": "camera:image",
           "amount": 1,
           "components": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:ender_dragon\"]}}}"
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "9e7ca1f6-9288-591f-860e-9386574f3a9e",
-      "name": "Green the World IV",
-      "description": "These ones might be enough to power a small city.",
-      "trader": "timys_dad",
-      "minLevel": 15,
-      "requires": [
-        "65680051-1bcc-5499-9206-4d4a628ef0c5"
-      ],
-      "challenge": false,
-      "xp": 100,
-      "money": 500,
-      "wants": [
-        {
-          "item": "solarflux:sp_5",
-          "amount": 8
         }
       ],
       "rewards": []
@@ -1850,7 +1787,7 @@
     {
       "id": "7124d116-4f8d-5caa-819b-e457fe03c24c",
       "name": "Best Miner Around",
-      "description": "Trying to be the best miner i can here but my tools keep breaking send me one fit for the job will ya.",
+      "description": "Trying to be the best miner i can here but my tools keep breaking send me one fit for the job.",
       "trader": "fred",
       "minLevel": 2,
       "requires": [
@@ -1898,9 +1835,110 @@
       ]
     },
     {
+      "id": "7afa4dff-3c9b-495f-9d43-d276649fdd8b",
+      "name": "New quest",
+      "description": "Need the best of the best tools, send me one them fancy eletric ones.",
+      "trader": "fred",
+      "minLevel": 16,
+      "requires": [
+        "8938949e-cbdd-56db-971a-062ff2fb3c5b"
+      ],
+      "challenge": false,
+      "xp": 100,
+      "money": 500,
+      "wants": [
+        {
+          "item": "mekanism:atomic_disassembler",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "32c05606-adfb-5c1d-bc1b-86f99f73a0c9",
+      "name": "A Bigger Farm",
+      "description": "Hello i need to make my area of farmland bigger can you send a tool equiped for the job?",
+      "trader": "timys_mom",
+      "minLevel": 0,
+      "requires": [],
+      "challenge": false,
+      "xp": 10,
+      "money": 0,
+      "wants": [
+        {
+          "item": "minecraft:iron_hoe",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "90e05af2-a76a-5176-8acf-19ddb97e3429",
+      "name": "Storing the Goop",
+      "description": "So i was goopin right? but catch this i had to much goop on me right? so i went to store it right? but then you know what i saw? my chest full of goop! so clearlry i need a bigger chest a copper one will do for now",
+      "trader": "goop_goblin",
+      "minLevel": 26,
+      "requires": [],
+      "challenge": false,
+      "xp": 20,
+      "money": 0,
+      "wants": [
+        {
+          "item": "sophisticatedstorage:basic_to_copper_tier_upgrade",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:slime_ball",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "80e25f45-3a5a-4bc9-838c-337976a72816",
+      "name": "Mud",
+      "description": "Mud, yummy delicious the only food i will ever need",
+      "trader": "gug",
+      "minLevel": 24,
+      "requires": [
+        "94cbbdab-86be-53b9-9064-d538e177a8ff"
+      ],
+      "challenge": false,
+      "xp": 140,
+      "money": 5000,
+      "wants": [
+        {
+          "item": "allthecompressed:mud_8x",
+          "amount": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "9e7ca1f6-9288-591f-860e-9386574f3a9e",
+      "name": "Green the World IV",
+      "description": "These ones might be enough to power a small city.",
+      "trader": "timys_dad",
+      "minLevel": 15,
+      "requires": [
+        "65680051-1bcc-5499-9206-4d4a628ef0c5"
+      ],
+      "challenge": false,
+      "xp": 100,
+      "money": 500,
+      "wants": [
+        {
+          "item": "solarflux:sp_5",
+          "amount": 8
+        }
+      ],
+      "rewards": []
+    },
+    {
       "id": "6a6046a3-d241-5585-8883-54b12b29cafd",
       "name": "Hey, I'm Mining Here",
-      "description": "Need you to send me a better tool the last pickaxe broke aswell",
+      "description": "Need you to send me a better tool the last pickaxe broke aswell.",
       "trader": "fred",
       "minLevel": 4,
       "requires": [
@@ -1927,20 +1965,20 @@
       ]
     },
     {
-      "id": "7afa4dff-3c9b-495f-9d43-d276649fdd8b",
-      "name": "New quest",
-      "description": "Need the best of the best tools, send me one them fancy eletric ones.",
-      "trader": "fred",
-      "minLevel": 16,
+      "id": "9d026210-ffa2-41be-81fa-aa5c633ec53e",
+      "name": "Lots of Cookies",
+      "description": "Request came in from a famous bakery but i simple canot meet this demand passing the contract along to you",
+      "trader": "john_beekeeping",
+      "minLevel": 20,
       "requires": [
-        "8938949e-cbdd-56db-971a-062ff2fb3c5b"
+        "047ee2c3-9a58-5a3d-9aae-71744d3bce50"
       ],
       "challenge": false,
-      "xp": 100,
-      "money": 500,
+      "xp": 120,
+      "money": 3000,
       "wants": [
         {
-          "item": "mekanism:atomic_disassembler",
+          "item": "farmersdelight:honey_cookie",
           "amount": 1
         }
       ],

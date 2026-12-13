@@ -10,11 +10,11 @@ hash = "6815f9717f2dd71ff32ff71ba08fea359fdebdadb98d24dc6a60180f3b80b2ef"
 
 [[files]]
 file = "config/parcels_questing/offers.json"
-hash = "2a038f4d59d349c39f1f1f85f3eec45d587a2c7666c3b437c410b671fbe4561f"
+hash = "8faa4a65b671250c713e47f7ce56d0ce269d3c50cc8b2502cdd42ab8f0a6f690"
 
 [[files]]
 file = "config/parcels_questing/quests.json"
-hash = "6e90cb7bc1fa890aed9db605bdae6130c6cb8b41b141dd117e82a1872b6f49d7"
+hash = "161ec2d1b92ead3f73bb5350d4213a51880e6f025436314dfb01f6d042acb311"
 
 [[files]]
 file = "config/parcels_questing/skins/bebus_1.png"
@@ -162,7 +162,7 @@ hash = "0a07968b827ba1918e55a54cbcd53ccef752e500521eb257745e83ba55a828c3"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "b5131cec9803c1fddccd83d0f6fbc20c6bfe120e9767a61df72efc854452f612"
+hash = "c5d692dc52354b5aa180edc5c0067c5d6eccd5ab334dca3794f8082060d7b255"
 
 [[files]]
 file = "kubejs/startup_scripts/README.txt"
@@ -371,6 +371,11 @@ metafile = true
 [[files]]
 file = "mods/default-options.pw.toml"
 hash = "12602d5c4952c42a2390b1d78869777d81e37f0393188a3bb409ded91e18f373"
+metafile = true
+
+[[files]]
+file = "mods/dynamiclights-reforged.pw.toml"
+hash = "9cd0986a694aeec910134f5fc157e7da9bad957b41bc974c81b0eb5b525a6fe5"
 metafile = true
 
 [[files]]
@@ -789,6 +794,16 @@ hash = "87efcca108a4a5f3ae5815faa9c5b8ce13414fe833d1d335ab565fe9de446d04"
 metafile = true
 
 [[files]]
+file = "mods/sodium-options-api.pw.toml"
+hash = "4c776f2a52207f7b31d3dbcf5eedf701015290e10ffe0ec6fd1190c452b74a94"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "7540f337533809e84f838a5cccfed12bfca5d7f2f1a8f13a87e407c6b968f2d3"
+metafile = true
+
+[[files]]
 file = "mods/solar-flux-reborn.pw.toml"
 hash = "00b5410e4e61d67f4c6b67a6eeb1f3da5092d6775c0b3d26b321d7d8ecee65db"
 metafile = true
@@ -846,6 +861,11 @@ metafile = true
 [[files]]
 file = "mods/trash-cans.pw.toml"
 hash = "d7c58f2875722afafadd5770053534f232786b6527bd1c67003a611907e05ee8"
+metafile = true
+
+[[files]]
+file = "mods/txnilib.pw.toml"
+hash = "62e547459ef55c30ff7b11b14aa3cb70cddac27678ec14001dfe792a2373839c"
 metafile = true
 
 [[files]]
