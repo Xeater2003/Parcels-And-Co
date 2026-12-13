@@ -2,19 +2,19 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/mekanism/generators.toml"
-hash = "7976077dfe62652ac6b2fbfda8f10581cbb7cc5c95e87b71d23d4e80b718366e"
+hash = "2de0e1a66c9c448a2c97d07994b4c07501a7497b1988e67fbf136fb579d208d1"
 
 [[files]]
 file = "config/parcels_questing/endgame.json"
-hash = "da326c1b9fdc63cace0f44940ef3de003078da0107610d1ae654a86ed48c820e"
+hash = "6815f9717f2dd71ff32ff71ba08fea359fdebdadb98d24dc6a60180f3b80b2ef"
 
 [[files]]
 file = "config/parcels_questing/offers.json"
-hash = "dca33c6693794f5df2fa119f5c354959fe9ac2caf4103fea4095a2687b4b152d"
+hash = "2a038f4d59d349c39f1f1f85f3eec45d587a2c7666c3b437c410b671fbe4561f"
 
 [[files]]
 file = "config/parcels_questing/quests.json"
-hash = "954f289bda29b90217749f43ccb57aab24f255373b2079b5752475c3fbcb57c2"
+hash = "6e90cb7bc1fa890aed9db605bdae6130c6cb8b41b141dd117e82a1872b6f49d7"
 
 [[files]]
 file = "config/parcels_questing/skins/bebus_1.png"
@@ -154,19 +154,19 @@ hash = "e10a7d0b6ba9951b4615136d5fc1de9d0d7a9d164b48ac87671b3d485fd4755f"
 
 [[files]]
 file = "config/parcels_questing/traders.json"
-hash = "f82232cbcde7c8f5bdfd1cf6e5d76231302c466387f00890a11d48f4129ca61b"
+hash = "3d5ad3775337416cdc61367fcfddc0b5c17bc739b431a3e3c039c2f9b8a24eae"
 
 [[files]]
 file = "kubejs/client_scripts/README.txt"
-hash = "5131b9fb2161a0dcf22cad96be0c5749e4ba99bbf0bb278a258e543286f04172"
+hash = "0a07968b827ba1918e55a54cbcd53ccef752e500521eb257745e83ba55a828c3"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "b1e1f8adba12a05639d0893497984ccad1864c537cdf425010019cadfc81b623"
+hash = "b5131cec9803c1fddccd83d0f6fbc20c6bfe120e9767a61df72efc854452f612"
 
 [[files]]
 file = "kubejs/startup_scripts/README.txt"
-hash = "d5cf17c6a757422cbad2bd472ccbfa12c6b91f3d782b74c78733b5e753629239"
+hash = "782b060ffccbf34718c98064f0e4504930114efa18a51c6dedb29f76d05be87d"
 
 [[files]]
 file = "mods/advancedae.pw.toml"
@@ -185,7 +185,7 @@ metafile = true
 
 [[files]]
 file = "mods/allthecompressed.pw.toml"
-hash = "712bb680e8d2777df81218586fa0725b8a90b4b1e2d1d2b1547cc91b21773638"
+hash = "2c7a72885009763e8053c70b8b844dfb699d61df5b1942a5c1e63b8707dfe05b"
 metafile = true
 
 [[files]]
@@ -230,12 +230,17 @@ metafile = true
 
 [[files]]
 file = "mods/ars-energistique.pw.toml"
-hash = "77c22c9c5acc1be0907e043a198e7c068823c6da58c566caac7110975dcf96cd"
+hash = "8eb8529836c133b3f19645f69b2f97b657c3ef47b9155c993200d5d7069fab73"
 metafile = true
 
 [[files]]
 file = "mods/ars-nouveau.pw.toml"
 hash = "9e488ed9c3c342d69f985178c7a88c7f91468d2d9c67b10a2b24263f3fab05a7"
+metafile = true
+
+[[files]]
+file = "mods/ars-nouveaus-flavors-delight.pw.toml"
+hash = "39191a33a2cd91b3e23dc49f5ae4318beeec34c77040d4daa0b22ab6181ad735"
 metafile = true
 
 [[files]]
@@ -399,6 +404,11 @@ hash = "16619a6c7d8d9b50fc76dd77005d24c8fa915ec834f2e2d524ead726dd68ef47"
 metafile = true
 
 [[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "d9ed9ac8e0db9db29078dafa22bc2d86ac702f10863ae7cb1d5245111c5ea17b"
+metafile = true
+
+[[files]]
 file = "mods/fastfurnace.pw.toml"
 hash = "4f7c443c70a28284bfb40e613c835167c9c71f2db257714275041f16e280b6d9"
 metafile = true
@@ -510,7 +520,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-dire-things.pw.toml"
-hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
+hash = "9064ad42f3bc879a86c50b6fedda1f7c1337264d6027aa5db8439bfcb1e4934d"
 metafile = true
 
 [[files]]
@@ -536,6 +546,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "93f98a3019a5ce1bda97af2c3e937aaa2adbe4e4dce46e74b130d32cbfdc80a2"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "ff152357ebb175e8e8c58ecda4f9814d398c5668f3311b0ad6a4afcb1dc26d13"
 metafile = true
 
 [[files]]
@@ -640,7 +655,7 @@ metafile = true
 
 [[files]]
 file = "mods/parcels-questing.pw.toml"
-hash = "eb5cbdab7c3094a451b43df2166fb52cc926c35edf3e5fef6c4d00c1cdeaf4d7"
+hash = "28848696bcf6fe85a10bff430432337921fa7f8ba3774c2f5df0e33747a57313"
 metafile = true
 
 [[files]]
@@ -710,7 +725,7 @@ metafile = true
 
 [[files]]
 file = "mods/refined-types.pw.toml"
-hash = "ecd47c4a62178610b749901485b14f1a5804ac974bb351517ba303b64d2d9375"
+hash = "69bb7c831744a672221a85156bd90c807fa66ef4e9777b4b5fbbf2cf60d73f9d"
 metafile = true
 
 [[files]]
@@ -720,12 +735,12 @@ metafile = true
 
 [[files]]
 file = "mods/resourceful-bees.pw.toml"
-hash = "d99337e3f21cc1cda107ecff891ff92728ab66e756e2408617a994624e4fa078"
+hash = "6f457fe40a0040507dee84e8664a498b25656aec49c5d2a00ff464f02856ff98"
 metafile = true
 
 [[files]]
 file = "mods/resourceful-config.pw.toml"
-hash = "89d21f5da7fea8b1197c6e8e5215d45f7400844560e0f7c179d3c6145bd36a95"
+hash = "fe873c740d4e392cd164f67a694b7e75169eb97003df172e4fa447659bfd07e6"
 metafile = true
 
 [[files]]
@@ -770,7 +785,7 @@ metafile = true
 
 [[files]]
 file = "mods/snad.pw.toml"
-hash = "00ef477d75d3fc3fe9891e15a4bf429fe98101284853111b2fe19b5bb6e1a184"
+hash = "87efcca108a4a5f3ae5815faa9c5b8ce13414fe833d1d335ab565fe9de446d04"
 metafile = true
 
 [[files]]
