@@ -374,11 +374,6 @@ hash = "12602d5c4952c42a2390b1d78869777d81e37f0393188a3bb409ded91e18f373"
 metafile = true
 
 [[files]]
-file = "mods/dynamiclights-reforged.pw.toml"
-hash = "9cd0986a694aeec910134f5fc157e7da9bad957b41bc974c81b0eb5b525a6fe5"
-metafile = true
-
-[[files]]
 file = "mods/easy-villagers.pw.toml"
 hash = "6c96305eaaddf8bb13c9454b7291ee884ebfef4c4b83649a5b99aa7fe1bd95d5"
 metafile = true
@@ -794,13 +789,8 @@ hash = "87efcca108a4a5f3ae5815faa9c5b8ce13414fe833d1d335ab565fe9de446d04"
 metafile = true
 
 [[files]]
-file = "mods/sodium-options-api.pw.toml"
-hash = "4c776f2a52207f7b31d3dbcf5eedf701015290e10ffe0ec6fd1190c452b74a94"
-metafile = true
-
-[[files]]
 file = "mods/sodium.pw.toml"
-hash = "7540f337533809e84f838a5cccfed12bfca5d7f2f1a8f13a87e407c6b968f2d3"
+hash = "da1de507d70440752b19e273e4eba49f3c5016b37556b71bebde2e728fc8a38b"
 metafile = true
 
 [[files]]

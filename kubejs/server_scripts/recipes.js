@@ -2,6 +2,10 @@
 // Errors show up in logs/kubejs/server.log.
 
 ServerEvents.recipes(event => {
+  event.remove({ id: 'mekanism:control_circuit/infused_advanced' })
+  event.remove({ id: 'mekanism:control_circuit/infused_elite' })
+  event.remove({ id: 'mekanism:control_circuit/infused_ultimate' })
+
   event.remove({ output: 'angelring:diamond_ring' })
 
   const printedCircuitRecipes = [
@@ -27,16 +31,29 @@ ServerEvents.recipes(event => {
   }
 
   event.replaceInput(
+    { output: 'oritech:steel_ingot' },
+    '#c:ingots/iron',
+    'justdirethings:ferricore_ingot'
+  )
+
+  event.replaceInput(
+    { output: 'oritech:biosteel_ingot' },
+    '#c:ingots/iron',
+    'justdirethings:ferricore_ingot'
+  )
+
+  event.replaceInput(
+    { id: 'mekanism:processing/steel/enriched_iron_to_dust' },
+    'mekanism:enriched_iron',
+    'justdirethings:ferricore_ingot'
+  )
+
+  event.replaceInput(
     { id: 'refinedstorage:processor_binding' },
     '#c:slime_balls',
     '#c:plastics'
   )
 
-  event.replaceInput(
-    { output: 'mekanism:ingot_steel' },
-    'minecraft:iron_ingot',
-    'justdirethings:ferricore_ingot'
-  )
 
   event.replaceInput(
     { output: 'mekanism:alloy_reinforced' },
