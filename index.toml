@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/bettertitlescreen-client.toml"
+hash = "2c6766f0eab69b56607e637eafcbef1c358ec8b5cd6a54dc325b8508741519f0"
+
+[[files]]
 file = "config/mekanism/generators.toml"
 hash = "2de0e1a66c9c448a2c97d07994b4c07501a7497b1988e67fbf136fb579d208d1"
 
@@ -441,6 +445,11 @@ hash = "16619a6c7d8d9b50fc76dd77005d24c8fa915ec834f2e2d524ead726dd68ef47"
 metafile = true
 
 [[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "42f8f301b34ee924e311d3b071d6d93f3852486f3bfcbcba71084e6faa3afb94"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "d9ed9ac8e0db9db29078dafa22bc2d86ac702f10863ae7cb1d5245111c5ea17b"
 metafile = true
@@ -566,6 +575,11 @@ hash = "397f35d7eccfd938827dc2e16fad9619213604b5e9f81d0d54f0674b1d3df6b6"
 metafile = true
 
 [[files]]
+file = "mods/konkrete.pw.toml"
+hash = "e8ad4c0b1a01858f6d653672472641f24aeacf7d6fb3b63a4358157312381a76"
+metafile = true
+
+[[files]]
 file = "mods/kubejs-mekanism.pw.toml"
 hash = "d8e177615c38e56e8f712f9144c0f9f50e74adf5fe88c7fb0aa88e33cb1dbcdc"
 metafile = true
@@ -613,6 +627,11 @@ metafile = true
 [[files]]
 file = "mods/mekanism.pw.toml"
 hash = "290b13afab94146d1159d821b73c8c98f5299b4df75fd28e826f9fd409e9bb40"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "4acb02c7e590ebb510be417e6269e7f07c7b650cf95080cab0daa3005cc8c919"
 metafile = true
 
 [[files]]
