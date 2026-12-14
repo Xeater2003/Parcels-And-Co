@@ -1,0 +1,7 @@
+["custom text"]
+text = ["§6Welcome to Parcels & Co!", "§7Ready to deliver?"]
+
+[versions]
+showMcVersion = true
+showNeoForgeVersion = false
+showModsLoaded = false

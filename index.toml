@@ -1,28 +1,32 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/bettertitlescreen-client.toml"
+hash = "2c6766f0eab69b56607e637eafcbef1c358ec8b5cd6a54dc325b8508741519f0"
+
+[[files]]
 file = "config/mekanism/generators.toml"
-hash = "7976077dfe62652ac6b2fbfda8f10581cbb7cc5c95e87b71d23d4e80b718366e"
+hash = "2de0e1a66c9c448a2c97d07994b4c07501a7497b1988e67fbf136fb579d208d1"
 
 [[files]]
 file = "config/parcels_questing/daily.json"
-hash = "050ec79c05b516eff954230c33a1bf19812f731bd16aa1835348f4cc27d39cf4"
+hash = "73ce77494765662c5ff4f2b0b0251d6b19ee0fe5d5a55795829277ea3b078796"
 
 [[files]]
 file = "config/parcels_questing/endgame.json"
-hash = "da326c1b9fdc63cace0f44940ef3de003078da0107610d1ae654a86ed48c820e"
+hash = "6815f9717f2dd71ff32ff71ba08fea359fdebdadb98d24dc6a60180f3b80b2ef"
 
 [[files]]
 file = "config/parcels_questing/features.json"
-hash = "0161878be15f49baf6a5e50998627bb25362dd6db5be2bd90ccf221e2f34ff03"
+hash = "1b5497439fcdbff49a73c3351fb365c49a40f89380dc92bae169ab9278b461c3"
 
 [[files]]
 file = "config/parcels_questing/offers.json"
-hash = "0162a918738e7726dadc8bbb68425776eb958df2f4c8c78c4494dab6b32349d9"
+hash = "8faa4a65b671250c713e47f7ce56d0ce269d3c50cc8b2502cdd42ab8f0a6f690"
 
 [[files]]
 file = "config/parcels_questing/quests.json"
-hash = "7e8a921f039899d909f419f7661650fb2977265dee3610070c3ac8dc7067e62e"
+hash = "67ebb7800e30bcbdae48528a7f4f8d45f0a0dd96ee70c40b513ebb456ba60940"
 
 [[files]]
 file = "config/parcels_questing/skins/bebus_1.png"
@@ -162,23 +166,43 @@ hash = "e10a7d0b6ba9951b4615136d5fc1de9d0d7a9d164b48ac87671b3d485fd4755f"
 
 [[files]]
 file = "config/parcels_questing/traders.json"
-hash = "f82232cbcde7c8f5bdfd1cf6e5d76231302c466387f00890a11d48f4129ca61b"
+hash = "3d5ad3775337416cdc61367fcfddc0b5c17bc739b431a3e3c039c2f9b8a24eae"
+
+[[files]]
+file = "config/parcels_questing/voices/sardine/ilkeptsafe.ogg"
+hash = "e7269e23b402c0f2a2589f2c90ea3cb6429f362f5bb3a89e012d76ede74f5469"
+
+[[files]]
+file = "config/parcels_questing/voices/sardine/iwillacquireyou.ogg"
+hash = "c94d1a06c447922b30c5c9109aba15dce9b42da79d4d75be4a5117f2be2bf79a"
+
+[[files]]
+file = "config/parcels_questing/voices/sardine/iwilltouchthem.ogg"
+hash = "39bd861abcf6f04f06fdba79e3e3c3c806a5b963bd9147f943a1265de702f969"
+
+[[files]]
+file = "config/parcels_questing/voices/sardine/thx.ogg"
+hash = "5ca7d6e4f3460929d8d73bab265b86035b1405e364e0fb00b056c7b6ce39cf5f"
+
+[[files]]
+file = "config/parcels_questing/voices/sardine/untitled.ogg"
+hash = "e4126930113efaedd76ce2179a64bb5c4799743940696103a04266f35edec177"
 
 [[files]]
 file = "kubejs/client_scripts/README.txt"
-hash = "5131b9fb2161a0dcf22cad96be0c5749e4ba99bbf0bb278a258e543286f04172"
+hash = "0a07968b827ba1918e55a54cbcd53ccef752e500521eb257745e83ba55a828c3"
 
 [[files]]
 file = "kubejs/server_scripts/editor_recipes.js"
-hash = "1c73545a1f5a7ccc6cb8457243f47f2f627355e80b9a6443dd40377d10f29d71"
+hash = "dc6c8611d84db8a29ec640f55ad501dc2d0df3cdfa24cfa1130fa737272b187e"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
-hash = "077acdf8f8ad1949c99da136abf564bd25f5d32da2fac41c63fadf93c9ebd033"
+hash = "f8c38443986e12bfe1cad05366bab9bb8d0829f23260a30dc6ec8d3b9be6952e"
 
 [[files]]
 file = "kubejs/startup_scripts/README.txt"
-hash = "d5cf17c6a757422cbad2bd472ccbfa12c6b91f3d782b74c78733b5e753629239"
+hash = "782b060ffccbf34718c98064f0e4504930114efa18a51c6dedb29f76d05be87d"
 
 [[files]]
 file = "mods/advancedae.pw.toml"
@@ -197,7 +221,7 @@ metafile = true
 
 [[files]]
 file = "mods/allthecompressed.pw.toml"
-hash = "712bb680e8d2777df81218586fa0725b8a90b4b1e2d1d2b1547cc91b21773638"
+hash = "2c7a72885009763e8053c70b8b844dfb699d61df5b1942a5c1e63b8707dfe05b"
 metafile = true
 
 [[files]]
@@ -242,7 +266,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-energistique.pw.toml"
-hash = "77c22c9c5acc1be0907e043a198e7c068823c6da58c566caac7110975dcf96cd"
+hash = "8eb8529836c133b3f19645f69b2f97b657c3ef47b9155c993200d5d7069fab73"
 metafile = true
 
 [[files]]
@@ -366,6 +390,11 @@ hash = "40fc9e871f9d9b2d327ca708a4881b682ca5fa1b9cfea53e2f67478b64783609"
 metafile = true
 
 [[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "06c5a874ac690e50f58a517836e71b80909fcd7d244abd498ca1c403f15f2282"
+metafile = true
+
+[[files]]
 file = "mods/cucumber.pw.toml"
 hash = "a1e99e73f9b3d71358832896d6a08d45c55b7a0037e00df69f98ba6880994341"
 metafile = true
@@ -413,6 +442,11 @@ metafile = true
 [[files]]
 file = "mods/extreme-sound-muffler.pw.toml"
 hash = "16619a6c7d8d9b50fc76dd77005d24c8fa915ec834f2e2d524ead726dd68ef47"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "42f8f301b34ee924e311d3b071d6d93f3852486f3bfcbcba71084e6faa3afb94"
 metafile = true
 
 [[files]]
@@ -532,12 +566,17 @@ metafile = true
 
 [[files]]
 file = "mods/just-dire-things.pw.toml"
-hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
+hash = "9064ad42f3bc879a86c50b6fedda1f7c1337264d6027aa5db8439bfcb1e4934d"
 metafile = true
 
 [[files]]
 file = "mods/just-enough-resources-jer.pw.toml"
 hash = "397f35d7eccfd938827dc2e16fad9619213604b5e9f81d0d54f0674b1d3df6b6"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "e8ad4c0b1a01858f6d653672472641f24aeacf7d6fb3b63a4358157312381a76"
 metafile = true
 
 [[files]]
@@ -588,6 +627,11 @@ metafile = true
 [[files]]
 file = "mods/mekanism.pw.toml"
 hash = "290b13afab94146d1159d821b73c8c98f5299b4df75fd28e826f9fd409e9bb40"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "4acb02c7e590ebb510be417e6269e7f07c7b650cf95080cab0daa3005cc8c919"
 metafile = true
 
 [[files]]
@@ -667,7 +711,7 @@ metafile = true
 
 [[files]]
 file = "mods/parcel-questing.pw.toml"
-hash = "9e68a3ebe8d30f4815d2d1408e3cccdaf77ea75578538ba8a49d736a813e7513"
+hash = "dab233a2b079f8185b16df6d8daca88c2ae6f689cebad494bd7d3d6828d176d6"
 metafile = true
 
 [[files]]
@@ -737,7 +781,7 @@ metafile = true
 
 [[files]]
 file = "mods/refined-types.pw.toml"
-hash = "ecd47c4a62178610b749901485b14f1a5804ac974bb351517ba303b64d2d9375"
+hash = "69bb7c831744a672221a85156bd90c807fa66ef4e9777b4b5fbbf2cf60d73f9d"
 metafile = true
 
 [[files]]
@@ -747,12 +791,12 @@ metafile = true
 
 [[files]]
 file = "mods/resourceful-bees.pw.toml"
-hash = "d99337e3f21cc1cda107ecff891ff92728ab66e756e2408617a994624e4fa078"
+hash = "6f457fe40a0040507dee84e8664a498b25656aec49c5d2a00ff464f02856ff98"
 metafile = true
 
 [[files]]
 file = "mods/resourceful-config.pw.toml"
-hash = "89d21f5da7fea8b1197c6e8e5215d45f7400844560e0f7c179d3c6145bd36a95"
+hash = "fe873c740d4e392cd164f67a694b7e75169eb97003df172e4fa447659bfd07e6"
 metafile = true
 
 [[files]]
@@ -797,7 +841,7 @@ metafile = true
 
 [[files]]
 file = "mods/snad.pw.toml"
-hash = "00ef477d75d3fc3fe9891e15a4bf429fe98101284853111b2fe19b5bb6e1a184"
+hash = "87efcca108a4a5f3ae5815faa9c5b8ce13414fe833d1d335ab565fe9de446d04"
 metafile = true
 
 [[files]]
