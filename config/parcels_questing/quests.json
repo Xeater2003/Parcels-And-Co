@@ -50,7 +50,7 @@
     {
       "id": "c766c140-29bb-5696-9660-f05bce52eef2",
       "name": "Light the Mine",
-      "description": "Hey was in a cave and it colapsed cant see anything send some light my way will ya?",
+      "description": "Hey im in cave and it colapsed cant see anything send some light my way will ya?",
       "trader": "fred",
       "minLevel": 0,
       "requires": [],
@@ -280,7 +280,10 @@
           "item": "ars_nouveau:glyph_smelt",
           "amount": 1
         }
-      ]
+      ],
+      "voice": {
+        "line": "great_bebus_the_not_so_wise/bebus_1"
+      }
     },
     {
       "id": "2a3c3226-a059-583f-aba3-619a5e732a74",
