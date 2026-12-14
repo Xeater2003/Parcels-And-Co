@@ -17,6 +17,22 @@ file = "config/fancymenu/assets/button_normal.png"
 hash = "d383cb233a81345ea78e8a43586ca33eb242175027033a7ada3e3772840f2ad5"
 
 [[files]]
+file = "config/fancymenu/assets/icon.icns"
+hash = "3fc2dc5594cf18b8e7f1cc777b7a351b0f48535fb6b9490eb3b2a5d4dce2e8fe"
+
+[[files]]
+file = "config/fancymenu/assets/icon.png"
+hash = "c6221e37889cd867f27d4ce1e6677167bcf47fb224566ad5dd469a6c51145b8c"
+
+[[files]]
+file = "config/fancymenu/assets/icon_16.png"
+hash = "807a8c2bd04ae6bfa64a60b9387a316c736540d52a2fe1d2815b79b142d268cb"
+
+[[files]]
+file = "config/fancymenu/assets/icon_32.png"
+hash = "e0073b23acf367f53fc497c4daee2399c894e0f4a6aa7ec0c75ed01938f7ddff"
+
+[[files]]
 file = "config/fancymenu/assets/menu_day.png"
 hash = "a1ae45aeca88278fe8a64e862eece5ad894dce928337ffab8e88dc380b9d8a81"
 
@@ -43,6 +59,10 @@ hash = "850444882a2005bcd59216ec4efb3faa69d4e09d589d748fc45bfb3154958c5e"
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
 hash = "61562aa4733da83f8a74d2f8693aff74ed7d0913d5a3beb7a7babe85741b1f4a"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "9bd792a3e8b4bb5bccb8f31a6aa30d415b40cfd41b05106d4cc58995f4720252"
 
 [[files]]
 file = "config/mekanism/generators.toml"
