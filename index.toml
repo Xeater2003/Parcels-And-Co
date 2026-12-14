@@ -86,7 +86,7 @@ hash = "0162a918738e7726dadc8bbb68425776eb958df2f4c8c78c4494dab6b32349d9"
 
 [[files]]
 file = "config/parcels_questing/quests.json"
-hash = "0b652c1de85cb2bc5e59c9ba94d23ae321ae18b9072f5f723d2a059d3b8dc1c9"
+hash = "d167cb24e83ab608456d6f5ceeb152c5ef8b0d8a732fa04c441f9ad2d7ad2208"
 
 [[files]]
 file = "config/parcels_questing/skins/astro_girl.png"

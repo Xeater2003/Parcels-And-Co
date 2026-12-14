@@ -27,7 +27,7 @@
     {
       "id": "02cada3d-7a3d-5193-9f9a-a14f075ba96f",
       "name": "Woodworking",
-      "description": "Im too scared to get wood can you get me some?\nIl give you some of the lunch my mom packed for me.",
+      "description": "I'm too scared to get wood, can you get me some?\nI'll give you some of the lunch my mom packed for me.",
       "trader": "little_timy",
       "minLevel": 0,
       "requires": [],
@@ -136,7 +136,7 @@
     {
       "id": "d58abccb-53e6-58a9-9ebd-258b1ad3140d",
       "name": "Farm Opening Invitations",
-      "description": "Hello the farm is finaly opening and i need some paper to send the invitations 16 should do.",
+      "description": "Hello, the farm is finaly opening and I need some paper to send the invitations, 16 should do.",
       "trader": "timys_mom",
       "minLevel": 2,
       "requires": [],
@@ -237,7 +237,7 @@
     {
       "id": "6d5f7efb-9bf1-5fce-8aa0-9492ef165194",
       "name": "Going Green",
-      "description": "Hello there i require a basic solar panel send it my way and we can start a fruitfull business partnership.",
+      "description": "Hello there, I require a basic solar panel, send it my way and we can start a fruitfull business partnership.",
       "trader": "timys_dad",
       "minLevel": 3,
       "requires": [
@@ -262,7 +262,7 @@
     {
       "id": "f39f2c43-7418-57bf-ad0a-a02fdddb3fde",
       "name": "Wizard Apprentice",
-      "description": "Quick you gotta help me, the wizard aprenticeship exam is tomorow problem is i have zero clue how to get starbuncle tokens please help me i will give you a rare glyph as payment.",
+      "description": "Quick, you gotta help me, the wizard apprenticeship exam is tomorow, problem is I have zero clue how to get starbuncle tokens. Please help me, I will give you a rare glyph as payment.",
       "trader": "great_bebus_the_not_so_wise",
       "minLevel": 3,
       "requires": [],
@@ -336,7 +336,7 @@
     {
       "id": "70dabb8a-e211-55c0-9eeb-be62a828d274",
       "name": "Keep the Creepers Away",
-      "description": "Erm so they are rr-r-r-real well you gota help me now! We need to keep them away from my base do you have any ideas?",
+      "description": "Erm so they are rr-r-r-real, well you gota help me now! We need to keep them away from my base, do you have any ideas?",
       "trader": "little_timy",
       "minLevel": 3,
       "requires": [
@@ -361,7 +361,7 @@
     {
       "id": "c489d11b-0cdf-5e56-b688-bb432a7ce89c",
       "name": "Green the World",
-      "description": "We at Big Green have 1 objective, to green the world and so we ALWAYS need better and stronger solar power.",
+      "description": "We at Big Green have 1 objective, to green the world and so, we ALWAYS need better and stronger solar power.",
       "trader": "timys_dad",
       "minLevel": 4,
       "requires": [
@@ -413,7 +413,7 @@
     {
       "id": "4f3adc57-f410-5a69-86a7-9d908422ba57",
       "name": "For the Love of the Game",
-      "description": "Timmy did not even ask for this one we send it PURELY for the love of the game.",
+      "description": "Timy did not even ask for this one we send it PURELY for the love of the game.",
       "trader": "little_timy",
       "minLevel": 4,
       "requires": [
@@ -434,7 +434,7 @@
     {
       "id": "e495bd62-5117-5378-bfd1-6d498884437f",
       "name": "Light from Below",
-      "description": "Timmy has informed me hell exists find me a find me a renewable light source in there ASAP.",
+      "description": "Timy has informed me hell exists, find me a renewable light source in there ASAP.",
       "trader": "timys_dad",
       "minLevel": 4,
       "requires": [
@@ -482,7 +482,7 @@
     {
       "id": "041c9105-e86a-562f-9416-81ad20410c89",
       "name": "Bombing Hell",
-      "description": "w-w-we need to bomb hell i-its the only way to stop those things.",
+      "description": "W-w-we need to bomb hell i-its the only way to stop those things.",
       "trader": "little_timy",
       "minLevel": 5,
       "requires": [
@@ -556,7 +556,7 @@
     {
       "id": "22443974-1079-5a44-9fc9-06f04e632816",
       "name": "Every Great Mage Has It",
-      "description": "Passed the exam with flying colors, but all the other wizards are flaunting about how they can \"see in the dark\" and \"place infinite light sources\" its the new fad really send me a conjure magelight glyph il send you a charm i found while searching for the starbuncle.",
+      "description": "Passed the exam with flying colors, but all the other wizards are flaunting about how they can \"see in the dark\" and \"place infinite light sources\" its the new fad really, send me a \"conjure magelight glyph\" I'll send you a charm I found while searching for the starbuncle.",
       "trader": "great_bebus_the_not_so_wise",
       "minLevel": 5,
       "requires": [
@@ -635,7 +635,7 @@
     {
       "id": "2068846c-8ae6-5bea-a025-a653cc8d78b5",
       "name": "512 Coke Ovens",
-      "description": "Oh hello hello fancy metting \"you\" here, you see im setting up 512 coke ovens but in the meantime i need some fuel to burn up in my boilers need the steam for the alloy sme- oh where was i? right! i need 16 primal coal blocks il be waiting.",
+      "description": "Oh hello hello fancy metting \"you\" here, you see... I'm setting up 512 coke ovens but in the meantime I need some fuel to burn up in my boilers. I need the steam for the alloy sme- oh where was I? Right! I need 16 primal coal blocks I'll be waiting.",
       "trader": "gregorious_technologies",
       "minLevel": 6,
       "requires": [
@@ -703,7 +703,7 @@
     {
       "id": "d0769257-8a53-5ca0-89c1-cd1e085a159a",
       "name": "Bigger Orders",
-      "description": "Need you to send proof you are up for bigger orders.",
+      "description": "Need you to send me proof that you are up for big orders.",
       "trader": "timys_dad",
       "minLevel": 8,
       "requires": [],
@@ -726,7 +726,7 @@
     {
       "id": "27470c65-4d62-524a-9c79-9446c60532b1",
       "name": "Sugar Rush",
-      "description": "(No message atached , prety sure timy has developed a sugar adiction , FUEL IT!)",
+      "description": "(No message attached , prety sure timy has developed a sugar adiction , FUEL IT!)",
       "trader": "little_timy",
       "minLevel": 8,
       "requires": [
@@ -770,7 +770,7 @@
     {
       "id": "c88077f7-972e-5279-8240-f0109af6786a",
       "name": "The Four Elements",
-      "description": "Oh god its finaly here the WIZARD EXAM i cant relly on you like last time so can you send me some elemental essences? I can study them and get a good grade~.",
+      "description": "Oh god its finaly here, the WIZARD EXAM. I can't really rely on you like last time, so can you send me some elemental essences? I can study them and get a good grade.",
       "trader": "great_bebus_the_ever_so_slightly_wiser",
       "minLevel": 9,
       "requires": [
@@ -839,7 +839,7 @@
     {
       "id": "a2c9e50c-1b8e-55b5-be16-cd461b53627d",
       "name": "The Three Schools",
-      "description": "Need the rest of the essences if i want to pass this exam.",
+      "description": "Need the rest of the essences if I want to pass this exam.",
       "trader": "great_bebus_the_increasingly_wiser",
       "minLevel": 10,
       "requires": [
@@ -884,7 +884,7 @@
     {
       "id": "e1810ce9-4659-5982-b63d-c4d935cf9e0d",
       "name": "Green the World II",
-      "description": "Hello i am counting on you to provide suficient solar energy for our next conference, lets make this world a greener place.",
+      "description": "Hello, I am counting on you to provide sufficient solar energy for our next conference, let's make this world a greener place.",
       "trader": "timys_dad",
       "minLevel": 10,
       "requires": [
@@ -925,7 +925,7 @@
     {
       "id": "5e76f699-efb6-58b9-ac34-a0af5c292409",
       "name": "Curing a Sugar Addiction",
-      "description": "I want to cure my sugar adiction, help.",
+      "description": "I want to cure my sugar adiction, help!!!",
       "trader": "little_timy",
       "minLevel": 11,
       "requires": [
@@ -945,7 +945,7 @@
     {
       "id": "4f53f55a-32a9-5d5b-8115-a08fcc34463e",
       "name": "Plant Powered",
-      "description": "I have found a technique that allows for power generation purely from plant based renewably sourced materials i however lack the materials to make the generator ,thats where you come in.",
+      "description": "I have found a technique that allows for power generation, it's purely from plant based renewably sourced materials. I, however, lack the materials to make the generator... Thats where YOU come in.",
       "trader": "timys_dad",
       "minLevel": 12,
       "requires": [
@@ -995,7 +995,7 @@
     {
       "id": "7bd795a9-70c7-5653-b7b5-c4365225c905",
       "name": "The Queen",
-      "description": "(Timmy didnt even ask for this we do it purely cause we kinda feel bad :( he likes bees right?)",
+      "description": "(Timy didn't even ask for this we do it purely cause we kinda feel bad :( he likes bees right?)",
       "trader": "little_timy",
       "minLevel": 13,
       "requires": [
@@ -1016,7 +1016,7 @@
     {
       "id": "65680051-1bcc-5499-9206-4d4a628ef0c5",
       "name": "Green the World III",
-      "description": "Wonderfull service as always, but we can always do better.",
+      "description": "Wonderful service as always, but we can always do better. ",
       "trader": "timys_dad",
       "minLevel": 13,
       "requires": [
@@ -1056,7 +1056,7 @@
     {
       "id": "be13b5e3-fd85-5947-ab3a-92a8229d12d1",
       "name": "Steel for LV",
-      "description": "Oh hello once more, i HEAVELY underestimated the amount of steel needed to progress in LV so YOU need to send me some ok?",
+      "description": "Oh hello once more, I HEAVILY underestimated the amount of steel needed to progress in LV, so YOU need to send me some ok?",
       "trader": "gregorious_technologies",
       "minLevel": 14,
       "requires": [
@@ -1117,7 +1117,7 @@
     {
       "id": "1cc2b9a5-26c6-55f1-9346-bd2594c25215",
       "name": "Here Be Dragons",
-      "description": "The bee was cool but i wanna see a dragon THEY ARE Sso cool.",
+      "description": "The bee was cool but I wanna see a dragon. THEY ARE SsoOoOo cool.",
       "trader": "little_timy",
       "minLevel": 15,
       "requires": [
@@ -1161,7 +1161,7 @@
     {
       "id": "331d5774-afec-5c89-9c65-6a6578effcbc",
       "name": "Just Borrowing It",
-      "description": "passed the exam with flyign colors thanks to your help now i can finaly pursure my dream of being the best WIZARD ,I need a archmage book to study dont worry il give it back, i promise ;)",
+      "description": "Passed the exam with flying colors. Thanks to your help, now I can finaly pursue my dream of being the best WIZARD, I need an archmage book to study. Don't worry I'll give it back, I promise ;)",
       "trader": "bebus_the_wise",
       "minLevel": 16,
       "requires": [
@@ -1230,7 +1230,7 @@
     {
       "id": "e5fa4a55-0aed-5666-9fd7-9c3bf29cdf41",
       "name": "Green the World V",
-      "description": "30% of the worlds energy is green thanks to you",
+      "description": "30% of the worlds energy is green thanks to you!",
       "trader": "timys_dad",
       "minLevel": 17,
       "requires": [
@@ -1250,7 +1250,7 @@
     {
       "id": "02ada95b-6b42-5b03-ac08-cb215a4cb7e0",
       "name": "Exposure Therapy",
-      "description": "Ok , i can do this show me the WORST creature you know i need exposure therapy.\n(this is gona end badly i just know it)",
+      "description": "Ok , I can do this show me the WORST creature you know, I need exposure therapy.\n(this is gonna end badly I just know it)",
       "trader": "little_timy",
       "minLevel": 17,
       "requires": [
@@ -1271,7 +1271,7 @@
     {
       "id": "65a20ee0-890b-52d6-ad43-50010d48f898",
       "name": "Studying the Goo",
-      "description": "I must study this block to further my magical intelect i will return it once im done.",
+      "description": "I must study this block to further my magical intellect, I will return it once I'm done.",
       "trader": "great_bebus_the_wise",
       "minLevel": 18,
       "requires": [
@@ -1316,7 +1316,7 @@
     {
       "id": "32a3c42f-22dc-5e75-9157-147f752c8fa5",
       "name": "Industrial Needs",
-      "description": "I was informed you can now finaly meet my industrial needs, ONWARDS TO PROGRESS ONWARDS TO FREEDOM!",
+      "description": "I was informed you can now finaly meet my industrial needs. ONWARDS TO PROGRESS, ONWARDS TO FREEDOM!!!",
       "trader": "gregorious_technologies",
       "minLevel": 19,
       "requires": [
@@ -1363,7 +1363,7 @@
     {
       "id": "e511f585-229a-5d70-83b0-1f876469eae1",
       "name": "The Great Hum",
-      "description": "Can you not hear it already the great humm of a nuclear reactor if not did you not build one yet? you should they are great.",
+      "description": "Can you not hear it already? The great humm of a nuclear reactor, if not did you not build one yet? You should... they are great.",
       "trader": "gregorious_technologies",
       "minLevel": 20,
       "requires": [
@@ -1383,7 +1383,7 @@
     {
       "id": "910b9b36-ec0b-5c85-8a64-0140afc8b8db",
       "name": "Nectar of the Gods",
-      "description": "Ah yes the nectar of the gods made to fuel only grandest of plans.",
+      "description": "Ah yes... the nectar of the gods, made to fuel only the grandest of plans.",
       "trader": "gregorious_technologies",
       "minLevel": 20,
       "requires": [
@@ -1423,7 +1423,7 @@
     {
       "id": "59c5b082-1004-59dd-af8e-9be07b36d31e",
       "name": "Endless Research",
-      "description": "I require a very large quantity of source to continue my research im getting close to the end of it all i can feel it",
+      "description": "I require a very large quantity of source to continue my research, I'm getting close to the end of it all, I can feel it!",
       "trader": "great_bebus_the_wisest",
       "minLevel": 22,
       "requires": [
@@ -1463,7 +1463,7 @@
     {
       "id": "c67ee3d8-c7ef-50ed-b807-2f2502f14ea4",
       "name": "Green the World VI",
-      "description": "I heard you are working with gregorious i advize agaisnt it , that man wants nothing more than the endles expansion of his factories no mater the cost",
+      "description": "I heard you are working with Gregorious, I advise against it, that man wants nothing more than the endless expansion of his factories, no matter the cost",
       "trader": "timys_dad",
       "minLevel": 22,
       "requires": [
@@ -1484,7 +1484,7 @@
     {
       "id": "e189cad0-028c-5047-8c41-31f0ffabb8ad",
       "name": "A Small Accident",
-      "description": "Oh hello i require some of the outputs from your reactor mine had a uhh... accident",
+      "description": "Oh hello, I require some of the outputs from your reactor mine had a uhh... little accident...",
       "trader": "gregorious_technologies",
       "minLevel": 23,
       "requires": [
@@ -1528,7 +1528,7 @@
     {
       "id": "0bcc22bb-a0db-51d4-9beb-925924ead797",
       "name": "Facing My Fears",
-      "description": "OK I WILL GO FACE MY FEARS I WILL FIGHT T-T-THE WARDEN WISH ME LUCK",
+      "description": "OK I WILL GO FACE MY FEARS I WILL FIGHT T-T-THE WARDEN WISH ME LUCK!",
       "trader": "little_timy",
       "minLevel": 24,
       "requires": [
@@ -1581,7 +1581,7 @@
     {
       "id": "e25fee4f-6a1f-5c93-aa0b-d6b48d673c58",
       "name": "Alternate Fuel",
-      "description": "While i fix my reactor i will need an alternate fuel source provide it",
+      "description": "While I fix my reactor I will need an alternate fuel source, provide it!",
       "trader": "gregorious_technologies",
       "minLevel": 25,
       "requires": [
@@ -1634,7 +1634,7 @@
     {
       "id": "ea9959e0-106f-5955-a0ea-8957200520bd",
       "name": "We Gotta Blow Up The Earth",
-      "description": "We need to nuke it , its the only way.",
+      "description": "We need to nuke it, its the only way.",
       "trader": "little_timy",
       "minLevel": 25,
       "requires": [
@@ -1654,7 +1654,7 @@
     {
       "id": "86b4d5f6-af34-5e73-a880-a9e938faf684",
       "name": "Astronomical Energy",
-      "description": "For this next step we are going to need astronomical amounts of energy you better have somewhere to store it.",
+      "description": "For this next step we are going to need astronomical amounts of energy, you better have somewhere to store it.",
       "trader": "gregorious_technologies",
       "minLevel": 26,
       "requires": [
@@ -1678,7 +1678,7 @@
     {
       "id": "16e3d93b-c236-5093-ac81-b1fd9c3b1a72",
       "name": "The Honoured One",
-      "description": "I see you combine the homing red with the the burst blue and amplify it, so this is how bebus behemoth felt, TROUGHOUT Heaven and earth i alone am the honoured one",
+      "description": "I see... you combine the homing red with the burst blue and amplify it, so this is how bebus behemoth felt, TROUGHOUT Heaven and earth, I alone am the honoured one.",
       "trader": "grand_archmage_great_bebus_the_wise",
       "minLevel": 26,
       "requires": [
@@ -1742,7 +1742,7 @@
     {
       "id": "0cfe4698-5c63-5475-9248-3a29e27aa40b",
       "name": "Patching the Hole",
-      "description": "Need to patch up the hole i made, i did good dough, by blowing it up ,i think, anyways you helped me a lot over my little journey so i put together a bit of every delivery i made from you ,yknow as a reminder that you helped me\nps:there was a lot so i made 2",
+      "description": "Need to patch up the hole I made, I did good though. By blowing it up, i think, anyways you helped me a lot over my little journey so I put together a bit of every delivery I made from you, you know as a reminder that you helped me.\nps:there was a lot so I made 2",
       "trader": "little_timy",
       "minLevel": 27,
       "requires": [
@@ -1762,7 +1762,7 @@
     {
       "id": "d2a74774-5433-53ee-b6c6-1ae4fc547621",
       "name": "The Heart of Delivery",
-      "description": "WE ARE SO CLOSE NOW ALL WE NEED IS THE HEART OF DELIVERY I WILL FINALY BE FREE FROM THIS PRISON",
+      "description": "WE ARE SO CLOSE NOW ALL WE NEED IS THE HEART OF DELIVERY, I WILL FINALY BE FREE FROM THIS PRISON.",
       "trader": "gregorious_technologies",
       "minLevel": 27,
       "requires": [
@@ -1783,7 +1783,7 @@
     {
       "id": "c72ca685-7111-56b2-b41d-baefb1d9cf6d",
       "name": "Finally",
-      "description": "YES FINALY AFTER SO MANY YEARS but we are not done yet there is one final step",
+      "description": "YES FINALLY AFTER SO MANY YEARS... but we are not done yet, there is one final step.",
       "trader": "gregorious_technologies",
       "minLevel": 27,
       "requires": [
@@ -1803,7 +1803,7 @@
     {
       "id": "8178b1bc-5a93-5c6e-9035-a428eafd883a",
       "name": "Free at Last",
-      "description": "I thank you i truly do",
+      "description": "I thank you, I truly do...",
       "trader": "gregorious_technologies",
       "minLevel": 31,
       "requires": [
@@ -1849,7 +1849,7 @@
     {
       "id": "66931fc2-77b3-57a3-b237-1bb2edafeeab",
       "name": "Bricked Blast Furnaces",
-      "description": "Hello hello the coal worked wonders think im finaly ready for the next \"step\" ubt brick blast furnaces are expensive could you send me a large quantity of bricks il source the other materials myself.",
+      "description": "Hello hello, the coal worked wonders think I'm finaly ready for the next \"step\" but bricked blast furnaces are expensive, could you send me a large quantity of bricks? I'll source the other materials myself.",
       "trader": "gregorious_technologies",
       "minLevel": 9,
       "requires": [
