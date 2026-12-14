@@ -89,48 +89,52 @@ file = "config/parcels_questing/quests.json"
 hash = "0b652c1de85cb2bc5e59c9ba94d23ae321ae18b9072f5f723d2a059d3b8dc1c9"
 
 [[files]]
+file = "config/parcels_questing/skins/astro_girl.png"
+hash = "ad4cda4eba710e9d653bea4b2ad677d2d1afd11c50b31008f319f588f0bd7a86"
+
+[[files]]
 file = "config/parcels_questing/skins/bebus_1.png"
-hash = "1ae6f88dd688d82333a99667020d7362e1462465c89ab88153b0dd5d04dc3485"
+hash = "558449fd627bc1ebdf895ef00b9e52aaead21174794c816e553f003d8b5459e1"
 
 [[files]]
 file = "config/parcels_questing/skins/bebus_2.png"
-hash = "93b3e4293e646e8bc7bcf245b1a5d5caf0c5f97fc1d17604feb41e9f77dd9df6"
+hash = "409c272d0ddb59fd2f3f88561f5feefde5295c835f45db3ccf8fb43a00ec787f"
 
 [[files]]
 file = "config/parcels_questing/skins/bebus_3.png"
-hash = "4dba4c3b1f9291bfa4617c22889fcd0562f92930c121c505456b47498a84807d"
+hash = "5dab941b0ff0ea51fc253ae6a2df8ad62a4668c3d4d79113622900df6ec9f7c1"
 
 [[files]]
 file = "config/parcels_questing/skins/bebus_4.png"
-hash = "7b1f80d28840703753ec693ad8a69b48ad337c121eae5c36dd0ed921cb363559"
+hash = "428d928aa3919b0ee3f270c7fb4ce41eeb461bbec5bdf1b9fc1743a96dcf7f9f"
 
 [[files]]
 file = "config/parcels_questing/skins/bebus_5.png"
-hash = "daf3aabd8983250e4acbebf70fb58b362c6af7407e020e9bfdd56008c7b5bc52"
+hash = "fb3f71097d9362e1fde3a93705f61cb00eb87fb275afea621513e44372f7e3bf"
 
 [[files]]
 file = "config/parcels_questing/skins/bebus_6.png"
-hash = "8574acc750b6c155b04cc8eaad4e22fa7a7dec985d3b656564acac2dd5afd4ae"
+hash = "db4e78c50736f4af94515b288310201f39cde5cc39c2fe52e44c9245b49a88e9"
 
 [[files]]
 file = "config/parcels_questing/skins/bebus_7.png"
-hash = "921bed7fb322d3b1a1842da8dbf5e930ef9d1986fa18037bd837c14e222fbb9f"
+hash = "078be9ed28718a6c1565885299720972d1c9937a0aec1238b1dc35723a442e7d"
 
 [[files]]
 file = "config/parcels_questing/skins/bebus_8.png"
-hash = "aaebac5eae8e0a2f892e170021bb0b72ddb3b332007368585e795935cfa2c868"
+hash = "c452b4e1082ed92e2225a544479df18fd1b5e285f80b30d1b56ffa6eb6e3355b"
 
 [[files]]
 file = "config/parcels_questing/skins/fool.png"
-hash = "8a9e56548abc6aa7966afd1569aa2c1727498acec384e7a513e10c5985a155ad"
+hash = "d95bb55ab6798cf9a23cbd1f835b38da40d3f12e40f6015423dafc3672d0cfb7"
 
 [[files]]
 file = "config/parcels_questing/skins/fred.png"
-hash = "5f8de0177c5f18e3d3854846d56cc90fbfdd0d648c7b95a29a2e2174e2c8981f"
+hash = "1a86a527bc20304fcf853cfacbc7a4339f86e461e3fbdfa2dffd4dfd14671748"
 
 [[files]]
 file = "config/parcels_questing/skins/goop_goblin.png"
-hash = "b3a155e927a25381865000412d2d56e4bc1849ad711f93fe4c89aee3d4c9faa4"
+hash = "4e611677512d34bf6bf41e11daf9a5ef6328c34af5b7582981e8dfae67932d29"
 
 [[files]]
 file = "config/parcels_questing/skins/gregorious.png"
@@ -138,95 +142,35 @@ hash = "7d4283e3c77f4cfc4e0dab9d4cbcfa13c84b377021b07212d0e6c9cba2dc716b"
 
 [[files]]
 file = "config/parcels_questing/skins/gug.png"
-hash = "3711d23625cf2e796d7b0bc1d474965bfb53980f4541e5c258a35285fcbf838e"
-
-[[files]]
-file = "config/parcels_questing/skins/john_beekeeping.png"
-hash = "8ecd8c0237adcb04ba811f32466990e7ac737159d2a70cbe576c92304822582c"
-
-[[files]]
-file = "config/parcels_questing/skins/little_timy.png"
-hash = "ef43f60cb7197131e99aa35c3208ec5789f0e61d519172ec111be793dbc7f11b"
-
-[[files]]
-file = "config/parcels_questing/skins/mark_rover.png"
-hash = "5dd477206f83c9b418333777820209df76494fdfd05959e9895fb817b1d65e6c"
-
-[[files]]
-file = "config/parcels_questing/skins/new/astro_girl.png"
-hash = "ad4cda4eba710e9d653bea4b2ad677d2d1afd11c50b31008f319f588f0bd7a86"
-
-[[files]]
-file = "config/parcels_questing/skins/new/bebus_1.png"
-hash = "558449fd627bc1ebdf895ef00b9e52aaead21174794c816e553f003d8b5459e1"
-
-[[files]]
-file = "config/parcels_questing/skins/new/bebus_2.png"
-hash = "409c272d0ddb59fd2f3f88561f5feefde5295c835f45db3ccf8fb43a00ec787f"
-
-[[files]]
-file = "config/parcels_questing/skins/new/bebus_3.png"
-hash = "5dab941b0ff0ea51fc253ae6a2df8ad62a4668c3d4d79113622900df6ec9f7c1"
-
-[[files]]
-file = "config/parcels_questing/skins/new/bebus_4.png"
-hash = "428d928aa3919b0ee3f270c7fb4ce41eeb461bbec5bdf1b9fc1743a96dcf7f9f"
-
-[[files]]
-file = "config/parcels_questing/skins/new/bebus_5.png"
-hash = "fb3f71097d9362e1fde3a93705f61cb00eb87fb275afea621513e44372f7e3bf"
-
-[[files]]
-file = "config/parcels_questing/skins/new/bebus_6.png"
-hash = "db4e78c50736f4af94515b288310201f39cde5cc39c2fe52e44c9245b49a88e9"
-
-[[files]]
-file = "config/parcels_questing/skins/new/bebus_7.png"
-hash = "078be9ed28718a6c1565885299720972d1c9937a0aec1238b1dc35723a442e7d"
-
-[[files]]
-file = "config/parcels_questing/skins/new/bebus_8.png"
-hash = "c452b4e1082ed92e2225a544479df18fd1b5e285f80b30d1b56ffa6eb6e3355b"
-
-[[files]]
-file = "config/parcels_questing/skins/new/fool.png"
-hash = "d95bb55ab6798cf9a23cbd1f835b38da40d3f12e40f6015423dafc3672d0cfb7"
-
-[[files]]
-file = "config/parcels_questing/skins/new/fred.png"
-hash = "1a86a527bc20304fcf853cfacbc7a4339f86e461e3fbdfa2dffd4dfd14671748"
-
-[[files]]
-file = "config/parcels_questing/skins/new/goop_goblin.png"
-hash = "4e611677512d34bf6bf41e11daf9a5ef6328c34af5b7582981e8dfae67932d29"
-
-[[files]]
-file = "config/parcels_questing/skins/new/gug.png"
 hash = "1a465a6f7808fa8288e7e2d897cee90b036451365bb7db8448e2216c85a8f1dc"
 
 [[files]]
-file = "config/parcels_questing/skins/new/sardine.png"
-hash = "c08f4e32582dfa485b6c20f1236caaec73b598502a8ac820afbcac50e3291750"
+file = "config/parcels_questing/skins/john_beekeeping.png"
+hash = "45a2d63a45853a0a794d2153a46aa832d65363dc1e07aa0c61fb8d7eb96f4019"
+
+[[files]]
+file = "config/parcels_questing/skins/little_timy.png"
+hash = "67cb12bc1565bab67baecbd791049afbe16bb6804aa41b97fa598c33a9d01e79"
 
 [[files]]
 file = "config/parcels_questing/skins/sardine.png"
-hash = "6614275ae2a4d8c0d715c2d2a730efe1c7aacebce757e422e531b26d6d7ea900"
+hash = "c08f4e32582dfa485b6c20f1236caaec73b598502a8ac820afbcac50e3291750"
 
 [[files]]
 file = "config/parcels_questing/skins/sir_coinsalot.png"
-hash = "1d74bc828425f055ccdf76927eaf4363b75e37a4a4c099e0fc02333b6950ef38"
+hash = "961d4225f3a9d70a33aebf180f47c51dd2f1f3ad73a3f8eafde172ebee8ecc85"
 
 [[files]]
 file = "config/parcels_questing/skins/timys_dad.png"
-hash = "c13c702b464923f8ba8aa51e7d097b7b7d3118af99e6a5288597ffdbafcd8e4e"
+hash = "9a1f8935cae12aa553b5a4fd209947f00336e5804cfc45c8ac9d5796e278418e"
 
 [[files]]
 file = "config/parcels_questing/skins/timys_mom.png"
-hash = "e10a7d0b6ba9951b4615136d5fc1de9d0d7a9d164b48ac87671b3d485fd4755f"
+hash = "95ab2dcf9ced7ccb5bd2ee2073d7221489ce5fd8a7059a04c67599fc981d1fa1"
 
 [[files]]
 file = "config/parcels_questing/traders.json"
-hash = "f82232cbcde7c8f5bdfd1cf6e5d76231302c466387f00890a11d48f4129ca61b"
+hash = "6c95931a44ec6e826d111f8301b4908194dc6e3e5c82c01417b0c77080724c9b"
 
 [[files]]
 file = "config/parcels_questing/voices/sardine/ilkeptsafe.ogg"
