@@ -1,4 +1,4 @@
-# Delivery Reincorporated
+# Parcels & Co.
 
 A progression-based technical modpack built around delivery questing, inspired by
 [Delivery Inc.](https://github.com/henkelmax/delivery-inc) by Max Henkel and Yannick Gardt.

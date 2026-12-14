@@ -1,4 +1,4 @@
-name = "Delivery Reincorporated"
+name = "Parcels & Co."
 author = "Rodrigo Pinto"
 version = "0.1.0"
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "84cffb8888d3943162830cf2b36e31044f3d916a1dad0e1ecbcfbf93a42b98f5"
+hash = "5b7c9a2ad6e3a7ac014f21fd7890bf75a32c7735d22533bc82c4881463a7f4ed"
 
 [versions]
 minecraft = "1.21.1"
