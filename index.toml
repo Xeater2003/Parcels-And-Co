@@ -666,8 +666,8 @@ hash = "556d61abbb49eab961c9d70b55ccdc10de455b4d7454a78ec6a99883cbeea7d9"
 metafile = true
 
 [[files]]
-file = "mods/parcels-questing.pw.toml"
-hash = "eb5cbdab7c3094a451b43df2166fb52cc926c35edf3e5fef6c4d00c1cdeaf4d7"
+file = "mods/parcel-questing.pw.toml"
+hash = "9e68a3ebe8d30f4815d2d1408e3cccdaf77ea75578538ba8a49d736a813e7513"
 metafile = true
 
 [[files]]

@@ -1,12 +1,12 @@
 name = "Parcels & Co."
-author = "Rodrigo Pinto"
+author = "Xeater, mineturne"
 version = "0.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5b7c9a2ad6e3a7ac014f21fd7890bf75a32c7735d22533bc82c4881463a7f4ed"
+hash = "c3a496e5bbc4308b281c01ff65da1532c69c8aaccb92d2b22ad34150beb40e68"
 
 [versions]
 minecraft = "1.21.1"

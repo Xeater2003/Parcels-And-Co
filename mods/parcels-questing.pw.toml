@@ -1,8 +1,0 @@
-name = "Parcels Questing"
-filename = "parcels_questing-0.1.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/Xeater2003/Parcel-Questing/releases/download/v0.1.0/parcels_questing-0.1.0.jar"
-hash-format = "sha256"
-hash = "dd72e6cba9b67895c8600c07d688faa8de374e6796a88287726152cc08d077f1"

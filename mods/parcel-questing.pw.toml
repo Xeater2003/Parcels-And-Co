@@ -1,0 +1,15 @@
+name = "Parcel-Questing"
+filename = "parcels_questing-0.2.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Xeater2003/Parcel-Questing/releases/download/v0.2.0/parcels_questing-0.2.0.jar"
+hash-format = "sha256"
+hash = "45dc7d612991c5202f72d409883aa076c4f9828eb3f1146aa68d36dcdca30da5"
+
+[update]
+[update.github]
+branch = "main"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "Xeater2003/Parcel-Questing"
+tag = "v0.2.0"
