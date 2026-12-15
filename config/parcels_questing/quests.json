@@ -159,7 +159,7 @@
     {
       "id": "d6dab438-3ec3-5ef6-8109-7ebf10bb62f1",
       "name": "Up Close And Personal",
-      "description": "I NEED TO SEE IT UP CLOSE!",
+      "description": "I NEED TO \"SEE\" IT UP CLOSE!",
       "trader": "sardine",
       "minLevel": 2,
       "requires": [],
@@ -179,7 +179,7 @@
         }
       ],
       "voice": {
-        "line": "sardine/untitled",
+        "line": "sardine/sardine_1",
         "completeLine": "sardine/thx"
       }
     },
@@ -282,7 +282,7 @@
         }
       ],
       "voice": {
-        "line": "great_bebus_the_not_so_wise/bebus_1"
+        "line": "great_bebus_the_not_so_wise/bebus_1_1"
       }
     },
     {
@@ -310,7 +310,7 @@
         }
       ],
       "voice": {
-        "line": "sardine/ilkeptsafe"
+        "line": "sardine/sardine_2"
       }
     },
     {
@@ -579,7 +579,10 @@
           "item": "ars_nouveau:bookwyrm_charm",
           "amount": 1
         }
-      ]
+      ],
+      "voice": {
+        "line": "great_bebus_the_not_so_wise/bebus_2"
+      }
     },
     {
       "id": "c513c363-3670-56d1-86f0-3adc0b6f81fa",
@@ -683,7 +686,7 @@
     {
       "id": "ca7a14ce-d59e-5912-9919-cffb8cf5afa0",
       "name": "Things to Touch",
-      "description": "Think of all the things i could touch with theese.",
+      "description": "Think of all the things i could \"touch\" with theese.",
       "trader": "sardine",
       "minLevel": 8,
       "requires": [
@@ -700,7 +703,7 @@
       ],
       "rewards": [],
       "voice": {
-        "line": "sardine/iwilltouchthem"
+        "line": "sardine/sardine_3"
       }
     },
     {
@@ -817,7 +820,10 @@
           "item": "ars_nouveau:arcanist_boots",
           "amount": 1
         }
-      ]
+      ],
+      "voice": {
+        "line": "great_bebus_the_ever_so_slightly_wiser/bebus_3"
+      }
     },
     {
       "id": "0843a720-6bf3-57f8-a538-535b772267b3",
@@ -882,7 +888,10 @@
           "item": "ars_nouveau:sorcerer_boots",
           "amount": 1
         }
-      ]
+      ],
+      "voice": {
+        "line": "great_bebus_the_increasingly_wiser/bebus_4"
+      }
     },
     {
       "id": "e1810ce9-4659-5982-b63d-c4d935cf9e0d",
@@ -908,7 +917,7 @@
     {
       "id": "5fc4f51b-5879-531f-ac0a-525a876bf312",
       "name": "Dont Throw Stones From a Glass house",
-      "description": "Hi my neighbor has started making a house out of solid gold can you believe it? I want to make a house as prety as his so i need a lot of glass, il then throw stones from my roof at him when hes passing by.",
+      "description": "Hi my neighbor has started making a house out of solid gold can you believe it?Anyways I want to make a house as prety as his so i need a lot of glass, need to make the house tall so that i can throw stones at him when he's passing by.",
       "trader": "fool",
       "minLevel": 11,
       "requires": [
@@ -923,7 +932,10 @@
           "amount": 256
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "fool/thefool_1"
+      }
     },
     {
       "id": "5e76f699-efb6-58b9-ac34-a0af5c292409",
@@ -1158,13 +1170,13 @@
       ],
       "rewards": [],
       "voice": {
-        "line": "sardine/iwillacquireyou"
+        "line": "sardine/sardine_4"
       }
     },
     {
       "id": "331d5774-afec-5c89-9c65-6a6578effcbc",
       "name": "Just Borrowing It",
-      "description": "Passed the exam with flying colors. Thanks to your help, now I can finaly pursue my dream of being the best WIZARD, I need an archmage book to study. Don't worry I'll give it back, I promise ;)",
+      "description": "Passed the WIZARD exam with flying colors. Thanks to your help, now I can finaly pursue my dream of being the best WIZARD, I need an archmage book to study. Don't worry I'll give it back, I promise ;)",
       "trader": "bebus_the_wise",
       "minLevel": 16,
       "requires": [
@@ -1188,7 +1200,10 @@
           "item": "minecraft:paper",
           "amount": 1
         }
-      ]
+      ],
+      "voice": {
+        "line": "bebus_the_wise/bebus_5"
+      }
     },
     {
       "id": "ddad9c49-b599-5ddb-85dd-76f5d52c409d",
@@ -1208,7 +1223,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "fool/thefool_2"
+      }
     },
     {
       "id": "cb175d38-5267-5ca7-932f-e3359afa9c2c",
@@ -1274,7 +1292,7 @@
     {
       "id": "65a20ee0-890b-52d6-ad43-50010d48f898",
       "name": "Studying the Goo",
-      "description": "I must study this block to further my magical intellect, I will return it once I'm done.",
+      "description": "I must study The Goo to further my magical intellect, I will return it once I'm done.",
       "trader": "great_bebus_the_wise",
       "minLevel": 18,
       "requires": [
@@ -1294,7 +1312,10 @@
           "item": "justdirethings:gooblock_tier4",
           "amount": 1
         }
-      ]
+      ],
+      "voice": {
+        "line": "great_bebus_the_wise/bebus_6"
+      }
     },
     {
       "id": "047ee2c3-9a58-5a3d-9aae-71744d3bce50",
@@ -1340,7 +1361,7 @@
     {
       "id": "f0558664-e3a2-59ed-be37-018878520d1c",
       "name": "Dont Put All Your Eggs In One Basket",
-      "description": "Realized throwing stones would be mean so il throw eggs instead already got a REEEALY big basket to hold them so just send them my way",
+      "description": "Ok so I realized throwing stones might be mean so il throw eggs instead already got a REEEALY big basket to hold them so just send as many as you can my way.",
       "trader": "fool",
       "minLevel": 19,
       "requires": [
@@ -1361,7 +1382,10 @@
           "amount": 1,
           "components": "{\"minecraft:custom_name\":'\"A note from the Fool\"',\"minecraft:lore\":['\"Basket fell and I lost all my eggs ;(\"']}"
         }
-      ]
+      ],
+      "voice": {
+        "line": "fool/thefool_3"
+      }
     },
     {
       "id": "e511f585-229a-5d70-83b0-1f876469eae1",
@@ -1441,12 +1465,15 @@
           "amount": 12800
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "great_bebus_the_wisest/bebus_7"
+      }
     },
     {
       "id": "58f4bd6b-18ca-5716-961e-adcab3eaa976",
       "name": "Dont Burn Your Bridges",
-      "description": "Burned a prety big bridge recently so i need to rebuild it and would it not be way pretier if it was made of glass?\n",
+      "description": "I burned a prety big bridge recently so i need to rebuild it and would it not be way pretier if it was made of glass?\n",
       "trader": "fool",
       "minLevel": 22,
       "requires": [
@@ -1461,7 +1488,10 @@
           "amount": 27648
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "fool/thefool_4"
+      }
     },
     {
       "id": "c67ee3d8-c7ef-50ed-b807-2f2502f14ea4",
@@ -1564,7 +1594,7 @@
     {
       "id": "23a15bae-3b22-55d4-963f-3c0c8bba28d3",
       "name": "Structurally Sound",
-      "description": "Turns out it needs to be \"structurly sound\" and glass is a \"dangerous material\" all lies im sure, but they are making me rebuild it using stone bricks",
+      "description": "Okay, turns out it needs to be \"structurly sound\" and glass is a \"dangerous material\" all lies im sure, but they are making me rebuild it so im using stone bricks.",
       "trader": "fool",
       "minLevel": 24,
       "requires": [
@@ -1579,7 +1609,10 @@
           "amount": 27648
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "fool/thefool_end"
+      }
     },
     {
       "id": "e25fee4f-6a1f-5c93-aa0b-d6b48d673c58",
@@ -1632,7 +1665,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "grand_bebus_the_wise/bebus_8"
+      }
     },
     {
       "id": "ea9959e0-106f-5955-a0ea-8957200520bd",
@@ -1681,7 +1717,7 @@
     {
       "id": "16e3d93b-c236-5093-ac81-b1fd9c3b1a72",
       "name": "The Honoured One",
-      "description": "I see... you combine the homing red with the burst blue and amplify it, so this is how bebus behemoth felt, TROUGHOUT Heaven and earth, I alone am the honoured one.",
+      "description": "I see... you combine the homing red with the burst blue and amplify it ... So this is how bebol behemoth felt, this magical technique ... I shall name it Hollow Purple.",
       "trader": "grand_archmage_great_bebus_the_wise",
       "minLevel": 26,
       "requires": [
@@ -1740,7 +1776,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "grand_archmage_great_bebus_the_wise/bebol_end"
+      }
     },
     {
       "id": "0cfe4698-5c63-5475-9248-3a29e27aa40b",
