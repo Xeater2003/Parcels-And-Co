@@ -3,7 +3,7 @@
     {
       "id": "5e56b693-c327-5c2b-a4c9-d94d208d1780",
       "name": "A Dirt Snack",
-      "description": "You get nutrients from plants, plants get nutrients from dirt, i skip the midleman.",
+      "description": "You get nutrient from plant, plant get nutrient from dirt, i skip midleman.",
       "trader": "gug",
       "minLevel": 0,
       "requires": [],
@@ -22,7 +22,10 @@
           "amount": 1
         }
       ],
-      "hideBody": true
+      "hideBody": true,
+      "voice": {
+        "line": "gug/gug1"
+      }
     },
     {
       "id": "02cada3d-7a3d-5193-9f9a-a14f075ba96f",
@@ -63,7 +66,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "fred/fred1"
+      }
     },
     {
       "id": "de739d09-f442-5b9a-95e7-5e8c6dae048a",
@@ -114,7 +120,7 @@
     {
       "id": "3173c142-edb6-5911-83ca-c2c6eb803906",
       "name": "A Proper Pickaxe",
-      "description": "Can finaly see theres a prety big blockage here send some equipment my way so i can dig my way out.",
+      "description": "Can finaly see theres a prety big blockage here send me some equipment  i can dig my way out.",
       "trader": "fred",
       "minLevel": 1,
       "requires": [
@@ -134,7 +140,10 @@
           "item": "minecraft:coal",
           "amount": 16
         }
-      ]
+      ],
+      "voice": {
+        "line": "fred/fred2"
+      }
     },
     {
       "id": "d58abccb-53e6-58a9-9ebd-258b1ad3140d",
@@ -215,7 +224,7 @@
     {
       "id": "9ce933a2-5cf7-58ec-9dbd-b89dc60e3e55",
       "name": "Storage for the Mine",
-      "description": "So much cobblestone so little space send some drawers my way will ya?",
+      "description": "So much cobblestone so little space, send some drawers my way will ya?",
       "trader": "fred",
       "minLevel": 2,
       "requires": [
@@ -235,7 +244,10 @@
           "item": "minecraft:iron_ingot",
           "amount": 16
         }
-      ]
+      ],
+      "voice": {
+        "line": "fred/fred3"
+      }
     },
     {
       "id": "6d5f7efb-9bf1-5fce-8aa0-9492ef165194",
@@ -542,7 +554,7 @@
     {
       "id": "5323177a-b044-50b6-aae0-2111b11c837c",
       "name": "Mineral Rich",
-      "description": "I can already taste the minerals.",
+      "description": "Gug can already taste the minerals.",
       "trader": "gug",
       "minLevel": 5,
       "requires": [
@@ -563,7 +575,10 @@
           "amount": 2
         }
       ],
-      "hideBody": true
+      "hideBody": true,
+      "voice": {
+        "line": "gug/gug2"
+      }
     },
     {
       "id": "22443974-1079-5a44-9fc9-06f04e632816",
@@ -1004,7 +1019,7 @@
     {
       "id": "c0f66c4c-2b54-5bb7-b2ee-1a2cc456e411",
       "name": "Too Many Zombies",
-      "description": "So im trying to mine you see? and these mobs keep pestering me, now i could be a sensible mole about this and get a mega torch, but a gigantic mob crusher sounds way cooler , and i wont be the number 1 miner if im not cool.",
+      "description": "So im minin here right? But these mobs keep pestering me, now i could be a sensible mole about this and get a mega torch, but a gigantic mob crusher sounds way cooler , and i wont be the number 1 miner if im not cool.",
       "trader": "fred",
       "minLevel": 12,
       "requires": [
@@ -1023,7 +1038,10 @@
           "amount": 10
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "fred/fred6"
+      }
     },
     {
       "id": "7bd795a9-70c7-5653-b7b5-c4365225c905",
@@ -1069,7 +1087,7 @@
     {
       "id": "8938949e-cbdd-56db-971a-062ff2fb3c5b",
       "name": "Tired of Stairs",
-      "description": "Im tired of walking up and down stairs while mining that time loss is costing me hundred of milions, do happen to have teleporters?",
+      "description": "Im tired of walking up and down stairs while mining that time loss is costing me hundred of milions, do happen to have teleportation devices?",
       "trader": "fred",
       "minLevel": 14,
       "requires": [
@@ -1084,7 +1102,10 @@
           "amount": 64
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "fred/fred7"
+      }
     },
     {
       "id": "be13b5e3-fd85-5947-ab3a-92a8229d12d1",
@@ -1129,7 +1150,7 @@
     {
       "id": "94cbbdab-86be-53b9-9064-d538e177a8ff",
       "name": "More Nutrients",
-      "description": "d-dirt b-b-ut moist? but- dry? who ever tought of this was a genius i need A LOT OF IT",
+      "description": "d-dirt b-b-ut moist? but- dry? who ever tought of this was a genius Gug needs LOTS OF IT!",
       "trader": "gug",
       "minLevel": 15,
       "requires": [
@@ -1145,7 +1166,10 @@
         }
       ],
       "rewards": [],
-      "hideBody": true
+      "hideBody": true,
+      "voice": {
+        "line": "gug/gug5"
+      }
     },
     {
       "id": "1cc2b9a5-26c6-55f1-9346-bd2594c25215",
@@ -1890,7 +1914,7 @@
     {
       "id": "7124d116-4f8d-5caa-819b-e457fe03c24c",
       "name": "Best Miner Around",
-      "description": "Trying to be the best miner i can here but my tools keep breaking send me one fit for the job.",
+      "description": "Trying to be the best miner i can here, but my tools keep breaking send me one fit for the job.",
       "trader": "fred",
       "minLevel": 2,
       "requires": [
@@ -1910,7 +1934,10 @@
           "item": "minecraft:lapis_lazuli",
           "amount": 16
         }
-      ]
+      ],
+      "voice": {
+        "line": "fred/fred4"
+      }
     },
     {
       "id": "66931fc2-77b3-57a3-b237-1bb2edafeeab",
@@ -1955,7 +1982,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "fred/fred8"
+      }
     },
     {
       "id": "32c05606-adfb-5c1d-bc1b-86f99f73a0c9",
@@ -2004,7 +2034,7 @@
     {
       "id": "80e25f45-3a5a-4bc9-838c-337976a72816",
       "name": "Mud",
-      "description": "Mud, yummy delicious the only food i will ever need.",
+      "description": "Mud, yummy, delicious, moist, the only food Gug will ever need.",
       "trader": "gug",
       "minLevel": 24,
       "requires": [
@@ -2019,7 +2049,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "gug/gug6"
+      }
     },
     {
       "id": "9e7ca1f6-9288-591f-860e-9386574f3a9e",
@@ -2068,7 +2101,10 @@
           "item": "minecraft:diamond",
           "amount": 16
         }
-      ]
+      ],
+      "voice": {
+        "line": "fred/fred5"
+      }
     },
     {
       "id": "9d026210-ffa2-41be-81fa-aa5c633ec53e",
@@ -2096,7 +2132,7 @@
     {
       "id": "e402a018-e3dd-4807-993e-82d5c2fed6fe",
       "name": "New quest",
-      "description": "Theres been to much moisture in my life recently.",
+      "description": "Theres been to much moisture in Gug's life recently.",
       "trader": "gug",
       "minLevel": 10,
       "requires": [
@@ -2112,12 +2148,15 @@
         }
       ],
       "rewards": [],
-      "hideBody": true
+      "hideBody": true,
+      "voice": {
+        "line": "gug/gug3"
+      }
     },
     {
       "id": "20cae7bc-a50e-4cae-953e-9422b738a412",
       "name": "New quest",
-      "description": "Im mixing concrete inside my mouth and i need more gravel.",
+      "description": "Gug's mixing concrete inside mouth, need more gravel.",
       "trader": "gug",
       "minLevel": 13,
       "requires": [
@@ -2133,7 +2172,10 @@
         }
       ],
       "rewards": [],
-      "hideBody": true
+      "hideBody": true,
+      "voice": {
+        "line": "gug/gug4"
+      }
     }
   ]
 }

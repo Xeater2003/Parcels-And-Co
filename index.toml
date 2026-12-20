@@ -86,7 +86,7 @@ hash = "8faa4a65b671250c713e47f7ce56d0ce269d3c50cc8b2502cdd42ab8f0a6f690"
 
 [[files]]
 file = "config/parcels_questing/quests.json"
-hash = "7c817dd94c4d7acded59d795dac530bd4095d35c2cdcfe17c76a76dddbc3c003"
+hash = "cc680126ad80467c02d6d7fe10ef76854bfa9a8185787a6593d1e3b5c5deb478"
 
 [[files]]
 file = "config/parcels_questing/skins/astro_girl.png"
@@ -197,6 +197,38 @@ file = "config/parcels_questing/voices/fool/thefool_end.ogg"
 hash = "e9c80e1bb0a0c4442cc008efc276146f56140844c75d271063039d2bdbc9201a"
 
 [[files]]
+file = "config/parcels_questing/voices/fred/fred1.ogg"
+hash = "6da6cd95bf9e39a75ad1593deaaa4e6ff3e0d62d11571684824ce56bc2f3e23d"
+
+[[files]]
+file = "config/parcels_questing/voices/fred/fred2.ogg"
+hash = "8e31c5837b65a3e7ed1c2f94426ccc19ce7078e290241792be81a04160274b70"
+
+[[files]]
+file = "config/parcels_questing/voices/fred/fred3.ogg"
+hash = "2e9cb63087aebe896cb22ea4766ae6a00b52c803933441a48d8fa663ce175809"
+
+[[files]]
+file = "config/parcels_questing/voices/fred/fred4.ogg"
+hash = "c21d76d47d0ed8f8b5d99f0e4a81ad90eb5ed8ba10b76c39880f55c07bc00e8f"
+
+[[files]]
+file = "config/parcels_questing/voices/fred/fred5.ogg"
+hash = "cf83fb0dbcebc963179394687c38b150d9ac5ea0496a27311b53cb0e81f5e60f"
+
+[[files]]
+file = "config/parcels_questing/voices/fred/fred6.ogg"
+hash = "d2b1fc4666d08a050df1d85a21f2037500495948dbcc8f3e6f0bf75575a3d661"
+
+[[files]]
+file = "config/parcels_questing/voices/fred/fred7.ogg"
+hash = "e5d52cc0b5f533dbc45676eb9fe2007de66d88097be449a22cc007c21c9e5079"
+
+[[files]]
+file = "config/parcels_questing/voices/fred/fred8.ogg"
+hash = "cd62da7f0d39f81d3d13789f8cb82afa952fa0f1b3c7dfa3eca3a8c2d9778974"
+
+[[files]]
 file = "config/parcels_questing/voices/goop_goblin/goblin1.ogg"
 hash = "d4e41de33c4d1becfddd834a8a41e1399c7144b11009c196f5508814a46fc874"
 
@@ -237,6 +269,30 @@ file = "config/parcels_questing/voices/great_bebus_the_wisest/bebus_7.ogg"
 hash = "dfbd437f0836ee7ef22f457b772d27f1dc7d2f28ef88ad16cb64ce5b28dd36a6"
 
 [[files]]
+file = "config/parcels_questing/voices/gug/gug1.ogg"
+hash = "f11c2be0c30292da69bc2e92c99e5d7b10daeec4008d88a1357170e773a0ec5e"
+
+[[files]]
+file = "config/parcels_questing/voices/gug/gug2.ogg"
+hash = "eee5c4ac1ca07826a6f682fc6018be12b2e89fabe151151d09870afbde316b01"
+
+[[files]]
+file = "config/parcels_questing/voices/gug/gug3.ogg"
+hash = "433b132b07ea452c079ab8a184959aa070c1959a8fda2b0fb4b1124c5bb91c9f"
+
+[[files]]
+file = "config/parcels_questing/voices/gug/gug4.ogg"
+hash = "5fb14c219756d9a0461ff549649f426efd2c14940d5edc0f95efeff34ef93f4b"
+
+[[files]]
+file = "config/parcels_questing/voices/gug/gug5.ogg"
+hash = "538d8b14692740e5b2e8b6e6269668cb758d4696a5b45727bc7d15b8fe407320"
+
+[[files]]
+file = "config/parcels_questing/voices/gug/gug6.ogg"
+hash = "32e6d23f63e563ead04027a968decd6cd471e5f3df56ec8b7ae635358461baa2"
+
+[[files]]
 file = "config/parcels_questing/voices/john_beekeeping/bee1.ogg"
 hash = "394c9280d6cf0bae6daf16c43a314d6a206067b56ab33c742f221bfce45e9b52"
 
@@ -275,6 +331,18 @@ hash = "1260a89e62b3effa4be8d006539c3b38ac4d2de21d791b014e2b58309ecdedfe"
 [[files]]
 file = "config/parcels_questing/voices/sardine/sardine_4.ogg"
 hash = "b8d26bd576d7ca386ac674603157a454ba7e023f9c5faa9bb97406998bb707c5"
+
+[[files]]
+file = "config/parcels_questing/voices/sir_coinsalot_the_2nd/firstquestcoins.ogg"
+hash = "e0a775b1951a5c54be2826188c0dcddb96ed7dd69824e36d6b965977da010ab1"
+
+[[files]]
+file = "config/parcels_questing/voices/sir_coinsalot_the_2nd/secondquestcoins.ogg"
+hash = "efee394c0767220f4daf2f8d02f7bfca5d8a234eba0889c3838ce79b8afc8f4a"
+
+[[files]]
+file = "config/parcels_questing/voices/sir_coinsalot_the_2nd/thirdquest.ogg"
+hash = "f9e71beb4667f4322ff5e97286b283dd17ce786a62ac06ad3294cdc990176277"
 
 [[files]]
 file = "kubejs/client_scripts/README.txt"
