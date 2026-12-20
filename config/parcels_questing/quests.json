@@ -68,7 +68,7 @@
     {
       "id": "de739d09-f442-5b9a-95e7-5e8c6dae048a",
       "name": "A Temporary Crown",
-      "description": "Hello i require your services you see my beloved crown has unfortunatly been broken so i require a temporary replacement send my a crown befiting my stature will you.",
+      "description": "Hello i require your services you see my beloved crown has unfortunatly been broken so i require a temporary replacement send me a crown befiting my stature will you?",
       "trader": "sir_coinsalot_the_2nd",
       "minLevel": 1,
       "requires": [],
@@ -81,7 +81,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "sir_coinsalot_the_2nd/firstquestcoins"
+      }
     },
     {
       "id": "8ff8e9ca-7d5a-5556-8660-e4314872f2ba",
@@ -840,7 +843,7 @@
     {
       "id": "0843a720-6bf3-57f8-a538-535b772267b3",
       "name": "A House of Gold",
-      "description": "Hello once more i really enjoyed the quality of the services provided last time so i came to employ you once more i wish to make my house solid gold but alas sourcing that gold is becoming a problem, i will pay handsomly so solve that problem for me.",
+      "description": "Hello once more i really enjoyed the quality of the services you provided last time so i came to employ you once more i wish to make my house solid gold but alas sourcing that gold is becoming a bit of a problem, i will pay handsomly so please solve that problem for me.",
       "trader": "sir_coinsalot_the_2nd",
       "minLevel": 10,
       "requires": [
@@ -855,7 +858,10 @@
           "amount": 256
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "sir_coinsalot_the_2nd/secondquestcoins"
+      }
     },
     {
       "id": "a2c9e50c-1b8e-55b5-be16-cd461b53627d",
@@ -1445,7 +1451,7 @@
     {
       "id": "305a75ee-6cea-5e1b-b076-931a7a0d8974",
       "name": "A Castle of Gold",
-      "description": "My next door neighboor has built a beautifull glass house, an atempt to one up me no doubt i must leave no doubt i am the best i shall make a castle of gold, once more you will source the materials i will provide the funds",
+      "description": "The count next door built a beautifull glass house, an atempt to one up me I'm sure, i must leave no doubt i am the best i shall make a castle of gold, once more you will source the materials and i will provide the funds.",
       "trader": "sir_coinsalot_the_2nd",
       "minLevel": 20,
       "requires": [
@@ -1460,7 +1466,10 @@
           "amount": 12000
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "sir_coinsalot_the_2nd/thirdquest"
+      }
     },
     {
       "id": "59c5b082-1004-59dd-af8e-9be07b36d31e",
