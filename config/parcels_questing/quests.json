@@ -316,7 +316,7 @@
     {
       "id": "079f6e73-1d2d-585a-a9ef-96772b6c5eda",
       "name": "Hives for the Bees",
-      "description": "Hello some of my hives burned down in a recent forest fire my bees have nowhere to go send me some hives they dont have to be the best, il pay you with some old equipment i have laying arround.",
+      "description": "Hello some of my hives burned down in a recent forest fire, my bees have nowhere to go, send me some hives, they dont have to be the best, il pay you with some old equipment i have laying arround.",
       "trader": "john_beekeeping",
       "minLevel": 3,
       "requires": [],
@@ -334,7 +334,10 @@
           "item": "resourcefulbees:t1_apiary",
           "amount": 1
         }
-      ]
+      ],
+      "voice": {
+        "line": "john_beekeeping/bee1"
+      }
     },
     {
       "id": "70dabb8a-e211-55c0-9eeb-be62a828d274",
@@ -411,7 +414,10 @@
           "item": "mekanism:crusher",
           "amount": 1
         }
-      ]
+      ],
+      "voice": {
+        "line": "mark_rover/astro1"
+      }
     },
     {
       "id": "4f3adc57-f410-5a69-86a7-9d908422ba57",
@@ -612,7 +618,7 @@
     {
       "id": "6dd7bbfb-c22d-5ab4-87bc-19eaca219960",
       "name": "Sweet Blocks",
-      "description": "My production fell short and i need more honey to meet my deadlines, i need 16 honey blocks il send some more old equipment your way hope you use it well.",
+      "description": "My production fell short and i need more honey to meet my deadlines, 16 honey blocks will do, il send some more old equipment your way hope you use it well.",
       "trader": "john_beekeeping",
       "minLevel": 6,
       "requires": [
@@ -636,7 +642,10 @@
           "item": "resourcefulbees:apiary_breeder",
           "amount": 1
         }
-      ]
+      ],
+      "voice": {
+        "line": "john_beekeeping/bee2"
+      }
     },
     {
       "id": "2068846c-8ae6-5bea-a025-a653cc8d78b5",
@@ -752,7 +761,7 @@
     {
       "id": "79693c17-dca3-5e19-8b6a-3cbd4a0014d2",
       "name": "A Picture of the Cube",
-      "description": "I have so many pictures of the cube i sent to space prety cool right? i think so too but my computer is running out of space to hold them can you send me some new drives.",
+      "description": "I have so many pictures of my cube i sent to space prety cool right? i think so too but my computer is running out of space to hold them can you send me some new drives.",
       "trader": "mark_rover",
       "minLevel": 9,
       "requires": [
@@ -771,7 +780,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "mark_rover/astro2"
+      }
     },
     {
       "id": "c88077f7-972e-5279-8240-f0109af6786a",
@@ -1320,7 +1332,7 @@
     {
       "id": "047ee2c3-9a58-5a3d-9aae-71744d3bce50",
       "name": "A Bad Honey Year",
-      "description": "I wish to make the biggest apieary this world has ever seen and i need so much honey to do it send the most you can my way please.",
+      "description": "I wish to make the worlds biggest apieary and i need so much honey to do it send the most you can my way please.",
       "trader": "john_beekeeping",
       "minLevel": 18,
       "requires": [
@@ -1335,7 +1347,10 @@
           "amount": 512000
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "john_beekeeping/bee3"
+      }
     },
     {
       "id": "32a3c42f-22dc-5e75-9157-147f752c8fa5",
@@ -1959,20 +1974,23 @@
       "minLevel": 22,
       "requires": [],
       "challenge": false,
-      "xp": 20,
-      "money": 0,
+      "xp": 120,
+      "money": 200,
       "wants": [
         {
           "item": "sophisticatedstorage:stack_upgrade_tier_5",
-          "amount": 1
+          "amount": 128
         }
       ],
       "rewards": [
         {
           "item": "minecraft:slime_ball",
-          "amount": 16
+          "amount": 64
         }
-      ]
+      ],
+      "voice": {
+        "line": "goop_goblin/goblin1"
+      }
     },
     {
       "id": "80e25f45-3a5a-4bc9-838c-337976a72816",
@@ -2046,7 +2064,7 @@
     {
       "id": "9d026210-ffa2-41be-81fa-aa5c633ec53e",
       "name": "Lots of Cookies",
-      "description": "Request came in from a famous bakery but i simple canot meet this demand passing the contract along to you",
+      "description": "Request came in from a famous bakery but i simple canot meet their demand, passing along the contract  to you",
       "trader": "john_beekeeping",
       "minLevel": 20,
       "requires": [
@@ -2061,7 +2079,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "john_beekeeping/bee4"
+      }
     },
     {
       "id": "e402a018-e3dd-4807-993e-82d5c2fed6fe",

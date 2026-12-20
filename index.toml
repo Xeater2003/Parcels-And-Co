@@ -86,7 +86,7 @@ hash = "8faa4a65b671250c713e47f7ce56d0ce269d3c50cc8b2502cdd42ab8f0a6f690"
 
 [[files]]
 file = "config/parcels_questing/quests.json"
-hash = "2759ed02df4e9ad2ead1845bb3f97d68c0d19d1cf073deee59bd4780b377e87e"
+hash = "7c817dd94c4d7acded59d795dac530bd4095d35c2cdcfe17c76a76dddbc3c003"
 
 [[files]]
 file = "config/parcels_questing/skins/astro_girl.png"
@@ -197,6 +197,10 @@ file = "config/parcels_questing/voices/fool/thefool_end.ogg"
 hash = "e9c80e1bb0a0c4442cc008efc276146f56140844c75d271063039d2bdbc9201a"
 
 [[files]]
+file = "config/parcels_questing/voices/goop_goblin/goblin1.ogg"
+hash = "d4e41de33c4d1becfddd834a8a41e1399c7144b11009c196f5508814a46fc874"
+
+[[files]]
 file = "config/parcels_questing/voices/grand_archmage_great_bebus_the_wise/bebol_end.ogg"
 hash = "af2f0ef770b3d10aa9cd18cbc3ac9fde0fa52af18309cfd61e9136754ff0af67"
 
@@ -231,6 +235,30 @@ hash = "4a580aec68c8f091ec20f93bd11545103f8dc534cf0bfc9bbfe8fe5558a2f3bb"
 [[files]]
 file = "config/parcels_questing/voices/great_bebus_the_wisest/bebus_7.ogg"
 hash = "dfbd437f0836ee7ef22f457b772d27f1dc7d2f28ef88ad16cb64ce5b28dd36a6"
+
+[[files]]
+file = "config/parcels_questing/voices/john_beekeeping/bee1.ogg"
+hash = "394c9280d6cf0bae6daf16c43a314d6a206067b56ab33c742f221bfce45e9b52"
+
+[[files]]
+file = "config/parcels_questing/voices/john_beekeeping/bee2.ogg"
+hash = "6fbc03d608ea08780e70cc4f4a60a18cc44fbb40da03189c5d8d6d9ac43313de"
+
+[[files]]
+file = "config/parcels_questing/voices/john_beekeeping/bee3.ogg"
+hash = "ee2041d362d7abc78ebbdda92f5135753228387b5a45ddd0c578781a8a19ee6f"
+
+[[files]]
+file = "config/parcels_questing/voices/john_beekeeping/bee4.ogg"
+hash = "1d98cde3d2ad0b152db90678511f599b0e972ca5c88109aad4ed42466da40ad2"
+
+[[files]]
+file = "config/parcels_questing/voices/mark_rover/astro1.ogg"
+hash = "60540d4ce52e523dec67eac0c254cdf2c6d8f34b0dfd781eafadf0386932d5f2"
+
+[[files]]
+file = "config/parcels_questing/voices/mark_rover/astro2.ogg"
+hash = "e6a4cc7b42a6571256a7afc931c1cf5f757d889dc8dc9299c176abe8a7dcbff4"
 
 [[files]]
 file = "config/parcels_questing/voices/sardine/sardine_1.ogg"
