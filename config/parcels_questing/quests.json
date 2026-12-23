@@ -48,7 +48,10 @@
           "item": "minecraft:bread",
           "amount": 32
         }
-      ]
+      ],
+      "voice": {
+        "line": "little_timy/timy1"
+      }
     },
     {
       "id": "c766c140-29bb-5696-9660-f05bce52eef2",
@@ -198,7 +201,7 @@
     {
       "id": "2e15e690-d126-506b-9be0-75994c865625",
       "name": "Scary Creeper",
-      "description": "My friend told me he saw a scary green mob but surely he's lying right? I would need a photo to believe such things.",
+      "description": "My friend told me he saw a scary green mob but surely he's lying right? I would need a photo to believe in such things.",
       "trader": "little_timy",
       "minLevel": 2,
       "requires": [
@@ -219,7 +222,10 @@
           "item": "sophisticatedbackpacks:backpack",
           "amount": 1
         }
-      ]
+      ],
+      "voice": {
+        "line": "little_timy/timy2"
+      }
     },
     {
       "id": "9ce933a2-5cf7-58ec-9dbd-b89dc60e3e55",
@@ -377,7 +383,10 @@
           "item": "minecraft:diamond",
           "amount": 6
         }
-      ]
+      ],
+      "voice": {
+        "line": "little_timy/timy3"
+      }
     },
     {
       "id": "c489d11b-0cdf-5e56-b688-bb432a7ce89c",
@@ -526,7 +535,10 @@
           "item": "justdirethings:gooblock_tier2",
           "amount": 1
         }
-      ]
+      ],
+      "voice": {
+        "line": "little_timy/timy4"
+      }
     },
     {
       "id": "ec42b55d-8bb7-57eb-9e7a-b1f2fa893b37",
@@ -988,7 +1000,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "little_timy/timy5"
+      }
     },
     {
       "id": "4f53f55a-32a9-5d5b-8115-a08fcc34463e",
@@ -1190,7 +1205,10 @@
           "components": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:ender_dragon\"]}}}"
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "little_timy/timydragon"
+      }
     },
     {
       "id": "44bad423-ae32-5387-b0e1-5934dd62d7a3",
@@ -1313,7 +1331,7 @@
     {
       "id": "02ada95b-6b42-5b03-ac08-cb215a4cb7e0",
       "name": "Exposure Therapy",
-      "description": "Ok , I can do this show me the WORST creature you know, I need exposure therapy.\n(this is gonna end badly I just know it)",
+      "description": "Ok, Ok,  I can do this show me the WORST creature you know, I need exposure therapy.\n(this is gonna end badly I just know it)",
       "trader": "little_timy",
       "minLevel": 17,
       "requires": [
@@ -1329,7 +1347,10 @@
           "components": "{\"minecraft:custom_data\":{image:{entities:[\"minecraft:warden\"]}}}"
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "little_timy/timy6"
+      }
     },
     {
       "id": "65a20ee0-890b-52d6-ad43-50010d48f898",
@@ -1637,12 +1658,15 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "little_timy/timy7"
+      }
     },
     {
       "id": "23a15bae-3b22-55d4-963f-3c0c8bba28d3",
       "name": "Structurally Sound",
-      "description": "Okay, turns out it needs to be \"structurly sound\" and glass is a \"dangerous material\" all lies im sure, but they are making me rebuild it so im using stone bricks.",
+      "description": "Okay, turns out it needs to be \"structurly sound\" and glass is a \"dangerous material\" all lies im sure, but they are making me rebuild it so im using stone bricks. ",
       "trader": "fool",
       "minLevel": 24,
       "requires": [
@@ -1736,7 +1760,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "little_timy/timy8"
+      }
     },
     {
       "id": "86b4d5f6-af34-5e73-a880-a9e938faf684",
@@ -1832,7 +1859,7 @@
     {
       "id": "0cfe4698-5c63-5475-9248-3a29e27aa40b",
       "name": "Patching the Hole",
-      "description": "Need to patch up the hole I made, I did good though. By blowing it up, i think, anyways you helped me a lot over my little journey so I put together a bit of every delivery I made from you, you know as a reminder that you helped me.\nps:there was a lot so I made 2",
+      "description": "Need to patch up the hole I made, I did good though. By blowing it up, i think, anyways you helped me a lot over my journey so I put together a bit of every delivery I made from you, you know as a reminder that you helped me.\nps:there was a lot so I made 2",
       "trader": "little_timy",
       "minLevel": 27,
       "requires": [
@@ -1847,7 +1874,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "little_timy/timy9"
+      }
     },
     {
       "id": "d2a74774-5433-53ee-b6c6-1ae4fc547621",

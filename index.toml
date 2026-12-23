@@ -86,7 +86,7 @@ hash = "8faa4a65b671250c713e47f7ce56d0ce269d3c50cc8b2502cdd42ab8f0a6f690"
 
 [[files]]
 file = "config/parcels_questing/quests.json"
-hash = "cc680126ad80467c02d6d7fe10ef76854bfa9a8185787a6593d1e3b5c5deb478"
+hash = "99a194bf0ff3fc0e35247f774072cc98af61131e5f3a05a2b0f5d4a709e86abc"
 
 [[files]]
 file = "config/parcels_questing/skins/astro_girl.png"
@@ -307,6 +307,46 @@ hash = "ee2041d362d7abc78ebbdda92f5135753228387b5a45ddd0c578781a8a19ee6f"
 [[files]]
 file = "config/parcels_questing/voices/john_beekeeping/bee4.ogg"
 hash = "1d98cde3d2ad0b152db90678511f599b0e972ca5c88109aad4ed42466da40ad2"
+
+[[files]]
+file = "config/parcels_questing/voices/little_timy/timy1.ogg"
+hash = "559f3226e131bca9426e26e237f62735b1fd289888c4ff04e160ca0b4026dcce"
+
+[[files]]
+file = "config/parcels_questing/voices/little_timy/timy2.ogg"
+hash = "e51df961e22452a5d23fcbdb33c01a1a16548e5e642f6ab4f06cd032bf0b8cf1"
+
+[[files]]
+file = "config/parcels_questing/voices/little_timy/timy3.ogg"
+hash = "050f1bdbc72824a565c1efb35b0e253c7a2d141f605f6de0ca10141cdfd4d6ca"
+
+[[files]]
+file = "config/parcels_questing/voices/little_timy/timy4.ogg"
+hash = "d4eaab41060840c2290e554abf663c924d4d36ce8ad088897828f30a71d99ea4"
+
+[[files]]
+file = "config/parcels_questing/voices/little_timy/timy5.ogg"
+hash = "47cebb3b6e8e9c39a445b1f097b300711ec3105943260de8fbf33ee9948abcbb"
+
+[[files]]
+file = "config/parcels_questing/voices/little_timy/timy6.ogg"
+hash = "adf4a43441770316f9ee82475f230a1e3e8164bf656ff6fb79946aa52c88dfe5"
+
+[[files]]
+file = "config/parcels_questing/voices/little_timy/timy7.ogg"
+hash = "7ad8281d2c2b10c9ec8d70237bccf7967a3c5db1791475f9cab5ebfc60de4365"
+
+[[files]]
+file = "config/parcels_questing/voices/little_timy/timy8.ogg"
+hash = "eb776e6e08570d26c91c8ecfb2469cffee9097149b98acec8d53e0797e163acd"
+
+[[files]]
+file = "config/parcels_questing/voices/little_timy/timy9.ogg"
+hash = "8a5fc425292f73b3e38a9d6a1f978ca828d9469a822dcc2c4cefe840e5980d3c"
+
+[[files]]
+file = "config/parcels_questing/voices/little_timy/timydragon.ogg"
+hash = "5d0ab1152c1fe69c6edd5d926aaf99f400a800c7a6c551710ae7c4e07c4b2d3e"
 
 [[files]]
 file = "config/parcels_questing/voices/mark_rover/astro1.ogg"
