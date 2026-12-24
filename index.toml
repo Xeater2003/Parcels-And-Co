@@ -86,7 +86,7 @@ hash = "8faa4a65b671250c713e47f7ce56d0ce269d3c50cc8b2502cdd42ab8f0a6f690"
 
 [[files]]
 file = "config/parcels_questing/quests.json"
-hash = "99a194bf0ff3fc0e35247f774072cc98af61131e5f3a05a2b0f5d4a709e86abc"
+hash = "e7b1e4a6696216a4c5d46e6b2e6d2b81ec62456309a373d8c570cfb45daf69d9"
 
 [[files]]
 file = "config/parcels_questing/skins/astro_girl.png"
@@ -269,6 +269,58 @@ file = "config/parcels_questing/voices/great_bebus_the_wisest/bebus_7.ogg"
 hash = "dfbd437f0836ee7ef22f457b772d27f1dc7d2f28ef88ad16cb64ce5b28dd36a6"
 
 [[files]]
+file = "config/parcels_questing/voices/gregorious_technologies/greg1.ogg"
+hash = "bdc3ea0c001300a41a14f1255cf3cded93ba39354f0333443fee658d3cdb4da3"
+
+[[files]]
+file = "config/parcels_questing/voices/gregorious_technologies/greg2.ogg"
+hash = "62e25aebdb27a11e77b5bdf4249a9259e1025855a76d105b490dcd42e666112b"
+
+[[files]]
+file = "config/parcels_questing/voices/gregorious_technologies/greg3.ogg"
+hash = "89346b7ceddf7bdb10dce52ad5b7e883cd27f91c92efb3f3c39a9a62fd045290"
+
+[[files]]
+file = "config/parcels_questing/voices/gregorious_technologies/greg4.ogg"
+hash = "829394c7034b1d6ac3c5d01c1434cb504c6d46544a3cbe30001272e03e23cd20"
+
+[[files]]
+file = "config/parcels_questing/voices/gregorious_technologies/greg5.ogg"
+hash = "fe7c96bbcd3bfd11c5720ee2a9f130b310e71e2a2af9257f6961756dd2fe9a36"
+
+[[files]]
+file = "config/parcels_questing/voices/gregorious_technologies/greg6.ogg"
+hash = "7c003a7a84712ec46b5a2970759681f16f0a552e3a965b0ff2364f8fad008f6d"
+
+[[files]]
+file = "config/parcels_questing/voices/gregorious_technologies/greganty.ogg"
+hash = "2ef2084884553bb5377b3c32e120b4307bfb9d31b4348584854e1e933854cc69"
+
+[[files]]
+file = "config/parcels_questing/voices/gregorious_technologies/gregdiesel.ogg"
+hash = "d261eecc41d0fd712be03b06120cd42265f053f0eba5e3ee90c288c12cb11dd2"
+
+[[files]]
+file = "config/parcels_questing/voices/gregorious_technologies/gregenergy.ogg"
+hash = "1fb3d8ac6a9ae532b24caa76c96efcc6753fee79950245e19d2aa6f3850d49e4"
+
+[[files]]
+file = "config/parcels_questing/voices/gregorious_technologies/gregoil.ogg"
+hash = "38ee31a6a3ea0636b1b40b7cf53427cb78ddc7241758423084a442f262a5a05d"
+
+[[files]]
+file = "config/parcels_questing/voices/gregorious_technologies/gregops.ogg"
+hash = "704d7e85ebd964d56a72c10fa84c82f113716841d7b185d8a7548d005a6e3f95"
+
+[[files]]
+file = "config/parcels_questing/voices/gregorious_technologies/gregpenult.ogg"
+hash = "d9af8ada85adfe22d9587451cc702d41b3a5ceb9a8d343f3adc2c2280c3025a0"
+
+[[files]]
+file = "config/parcels_questing/voices/gregorious_technologies/theheartofdiluverygtnh2confimredleeetsgooo.ogg"
+hash = "4950b651a2a62ee5e18b583ffbf3cede730e5f46a6e4e5efd7dc27f6f2b7609c"
+
+[[files]]
 file = "config/parcels_questing/voices/gug/gug1.ogg"
 hash = "f11c2be0c30292da69bc2e92c99e5d7b10daeec4008d88a1357170e773a0ec5e"
 
@@ -383,6 +435,46 @@ hash = "efee394c0767220f4daf2f8d02f7bfca5d8a234eba0889c3838ce79b8afc8f4a"
 [[files]]
 file = "config/parcels_questing/voices/sir_coinsalot_the_2nd/thirdquest.ogg"
 hash = "f9e71beb4667f4322ff5e97286b283dd17ce786a62ac06ad3294cdc990176277"
+
+[[files]]
+file = "config/parcels_questing/voices/timys_dad/dad1.ogg"
+hash = "15de364916b97745d35b2ccbefedf10c92c73592c7f14dff2ce404afdc46226a"
+
+[[files]]
+file = "config/parcels_questing/voices/timys_dad/dad2.ogg"
+hash = "afd899136b07e2c164676b9c8e2ff65f9aaed409f49d3c9e6a94c4efd6d605b3"
+
+[[files]]
+file = "config/parcels_questing/voices/timys_dad/dad3.ogg"
+hash = "d69bba737fd732ab36db830fe7faa5a58bb033e70e21cc999cd383b4f5e79ea6"
+
+[[files]]
+file = "config/parcels_questing/voices/timys_dad/dad4.ogg"
+hash = "d026671d81e730f19356170d69ed0a5dc323de5acd0f5fbdc59c8004f7162623"
+
+[[files]]
+file = "config/parcels_questing/voices/timys_dad/dad5.ogg"
+hash = "3dfa47dcc12f3ee9f6c8675157528d8337f82af2a3824b9cd23ff2e114e3aef0"
+
+[[files]]
+file = "config/parcels_questing/voices/timys_dad/dad6.ogg"
+hash = "af457b9ff5b5f82cb983d3d06210105e0ada95c4fc829213ed767c9a9d0f9640"
+
+[[files]]
+file = "config/parcels_questing/voices/timys_dad/dad7.ogg"
+hash = "f0e348a675beba977862eb3a617d891d44257f37c0d9c043ee5219ee8f2fe719"
+
+[[files]]
+file = "config/parcels_questing/voices/timys_dad/dad8.ogg"
+hash = "dc9d58916ec3e24fde2ed53015bac66e45d68d443507fcf2986ac04a76e842d3"
+
+[[files]]
+file = "config/parcels_questing/voices/timys_dad/dadend.ogg"
+hash = "f03cbf8f1ce05fc1440db78ad3e6e847ec921917fa7efa4f8eaf35052067eef3"
+
+[[files]]
+file = "config/parcels_questing/voices/timys_dad/dadhell.ogg"
+hash = "95bb240d468e1e6305d8ef90b55132524e603f9cbad441bc53d5cf7cc4c43ac1"
 
 [[files]]
 file = "kubejs/client_scripts/README.txt"

@@ -278,7 +278,10 @@
           "item": "botanypots:terracotta_botany_pot",
           "amount": 8
         }
-      ]
+      ],
+      "voice": {
+        "line": "timys_dad/dad1"
+      }
     },
     {
       "id": "f39f2c43-7418-57bf-ad0a-a02fdddb3fde",
@@ -411,7 +414,10 @@
           "item": "botanypots:terracotta_hopper_botany_pot",
           "amount": 16
         }
-      ]
+      ],
+      "voice": {
+        "line": "timys_dad/dad2"
+      }
     },
     {
       "id": "7fa52523-10f4-5384-a247-318b081d3b26",
@@ -487,7 +493,10 @@
           "item": "solarflux:sp_3",
           "amount": 1
         }
-      ]
+      ],
+      "voice": {
+        "line": "timys_dad/dadhell"
+      }
     },
     {
       "id": "622e1162-e502-584b-8414-be2d3f7c955a",
@@ -561,7 +570,10 @@
           "item": "justdirethings:clickert2",
           "amount": 2
         }
-      ]
+      ],
+      "voice": {
+        "line": "gregorious_technologies/greg1"
+      }
     },
     {
       "id": "5323177a-b044-50b6-aae0-2111b11c837c",
@@ -700,7 +712,10 @@
           "item": "mekanism:ingot_steel",
           "amount": 16
         }
-      ]
+      ],
+      "voice": {
+        "line": "gregorious_technologies/greg2"
+      }
     },
     {
       "id": "d6791194-0bc6-5dda-a330-0f5ecff47107",
@@ -751,7 +766,9 @@
       "description": "Need you to send me proof that you are up for big orders.",
       "trader": "timys_dad",
       "minLevel": 8,
-      "requires": [],
+      "requires": [
+        "c489d11b-0cdf-5e56-b688-bb432a7ce89c"
+      ],
       "challenge": false,
       "xp": 20,
       "money": 100,
@@ -766,7 +783,10 @@
           "item": "parcels_questing:drone_pad",
           "amount": 1
         }
-      ]
+      ],
+      "voice": {
+        "line": "timys_dad/dad3"
+      }
     },
     {
       "id": "27470c65-4d62-524a-9c79-9446c60532b1",
@@ -957,7 +977,10 @@
           "amount": 8
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "timys_dad/dad4"
+      }
     },
     {
       "id": "5fc4f51b-5879-531f-ac0a-525a876bf312",
@@ -1008,11 +1031,12 @@
     {
       "id": "4f53f55a-32a9-5d5b-8115-a08fcc34463e",
       "name": "Plant Powered",
-      "description": "I have found a technique that allows for power generation, it's purely from plant based renewably sourced materials. I, however, lack the materials to make the generator... Thats where YOU come in.",
+      "description": "I have found a technique that allows for power generation purely from plant based, renewably sourced materials. I, however, lack the materials to make the generator... Thats where YOU come in.",
       "trader": "timys_dad",
       "minLevel": 12,
       "requires": [
-        "e1810ce9-4659-5982-b63d-c4d935cf9e0d"
+        "e1810ce9-4659-5982-b63d-c4d935cf9e0d",
+        "e495bd62-5117-5378-bfd1-6d498884437f"
       ],
       "challenge": false,
       "xp": 70,
@@ -1029,7 +1053,10 @@
           "amount": 1,
           "components": "{\"mekanism:chemicals\":{chemical_tanks:[{id:\"mekanism:ethene\",amount:64000L}]}}"
         }
-      ]
+      ],
+      "voice": {
+        "line": "timys_dad/dad5"
+      }
     },
     {
       "id": "c0f66c4c-2b54-5bb7-b2ee-1a2cc456e411",
@@ -1082,7 +1109,7 @@
     {
       "id": "65680051-1bcc-5499-9206-4d4a628ef0c5",
       "name": "Green the World III",
-      "description": "Wonderful service as always, but we can always do better. ",
+      "description": "Wonderful service as always, but, we can always do better. ",
       "trader": "timys_dad",
       "minLevel": 13,
       "requires": [
@@ -1097,7 +1124,10 @@
           "amount": 8
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "timys_dad/dad6"
+      }
     },
     {
       "id": "8938949e-cbdd-56db-971a-062ff2fb3c5b",
@@ -1140,7 +1170,10 @@
           "amount": 256
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "gregorious_technologies/greg4"
+      }
     },
     {
       "id": "caa1cd87-3de6-5ff9-aa26-97a365655920",
@@ -1193,7 +1226,8 @@
       "trader": "little_timy",
       "minLevel": 15,
       "requires": [
-        "7bd795a9-70c7-5653-b7b5-c4365225c905"
+        "7bd795a9-70c7-5653-b7b5-c4365225c905",
+        "c513c363-3670-56d1-86f0-3adc0b6f81fa"
       ],
       "challenge": false,
       "xp": 80,
@@ -1311,7 +1345,7 @@
     {
       "id": "e5fa4a55-0aed-5666-9fd7-9c3bf29cdf41",
       "name": "Green the World V",
-      "description": "30% of the worlds energy is green thanks to you!",
+      "description": "30% of the worlds energy is green, all thanks to you!",
       "trader": "timys_dad",
       "minLevel": 17,
       "requires": [
@@ -1326,7 +1360,10 @@
           "amount": 8
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "timys_dad/dad8"
+      }
     },
     {
       "id": "02ada95b-6b42-5b03-ac08-cb215a4cb7e0",
@@ -1406,7 +1443,7 @@
     {
       "id": "32a3c42f-22dc-5e75-9157-147f752c8fa5",
       "name": "Industrial Needs",
-      "description": "I was informed you can now finaly meet my industrial needs. ONWARDS TO PROGRESS, ONWARDS TO FREEDOM!!!",
+      "description": "I see, you can now finaly meet my industrial needs. ONWARDS TO PROGRESS, ONWARDS TO FREEDOM!!!",
       "trader": "gregorious_technologies",
       "minLevel": 19,
       "requires": [
@@ -1422,7 +1459,10 @@
           "amount": 64
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "gregorious_technologies/greg5"
+      }
     },
     {
       "id": "f0558664-e3a2-59ed-be37-018878520d1c",
@@ -1471,7 +1511,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "gregorious_technologies/greg6"
+      }
     },
     {
       "id": "910b9b36-ec0b-5c85-8a64-0140afc8b8db",
@@ -1491,7 +1534,10 @@
           "amount": 64000
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "gregorious_technologies/gregoil"
+      }
     },
     {
       "id": "305a75ee-6cea-5e1b-b076-931a7a0d8974",
@@ -1565,7 +1611,7 @@
     {
       "id": "c67ee3d8-c7ef-50ed-b807-2f2502f14ea4",
       "name": "Green the World VI",
-      "description": "I heard you are working with Gregorious, I advise against it, that man wants nothing more than the endless expansion of his factories, no matter the cost",
+      "description": "I was informed you are working with Gregorious yes? I advise against it, that man wants nothing more than the endless expansion of his factories, no matter the cost.",
       "trader": "timys_dad",
       "minLevel": 22,
       "requires": [
@@ -1581,12 +1627,15 @@
           "amount": 2
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "timys_dad/dadend"
+      }
     },
     {
       "id": "e189cad0-028c-5047-8c41-31f0ffabb8ad",
       "name": "A Small Accident",
-      "description": "Oh hello, I require some of the outputs from your reactor mine had a uhh... little accident...",
+      "description": "Oh hello, I require some of the outputs from your reactor mine had a uhh... happy little accident...",
       "trader": "gregorious_technologies",
       "minLevel": 23,
       "requires": [
@@ -1605,7 +1654,10 @@
           "amount": 16
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "gregorious_technologies/gregops"
+      }
     },
     {
       "id": "3724eecf-1e4b-5232-b414-1f92db61f529",
@@ -1705,7 +1757,10 @@
           "amount": 512000
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "gregorious_technologies/gregdiesel"
+      }
     },
     {
       "id": "e628bae1-418a-555f-9b65-422eebd15bae",
@@ -1772,7 +1827,8 @@
       "trader": "gregorious_technologies",
       "minLevel": 26,
       "requires": [
-        "e25fee4f-6a1f-5c93-aa0b-d6b48d673c58"
+        "e25fee4f-6a1f-5c93-aa0b-d6b48d673c58",
+        "c67ee3d8-c7ef-50ed-b807-2f2502f14ea4"
       ],
       "challenge": false,
       "xp": 150,
@@ -1787,7 +1843,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "gregorious_technologies/gregenergy"
+      }
     },
     {
       "id": "16e3d93b-c236-5093-ac81-b1fd9c3b1a72",
@@ -1898,7 +1957,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "gregorious_technologies/gregpenult"
+      }
     },
     {
       "id": "c72ca685-7111-56b2-b41d-baefb1d9cf6d",
@@ -1918,7 +1980,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "gregorious_technologies/greganty"
+      }
     },
     {
       "id": "8178b1bc-5a93-5c6e-9035-a428eafd883a",
@@ -1939,7 +2004,10 @@
           "amount": 1
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "gregorious_technologies/theheartofdiluverygtnh2confimredleeetsgooo"
+      }
     },
     {
       "id": "7124d116-4f8d-5caa-819b-e457fe03c24c",
@@ -1992,7 +2060,10 @@
           "item": "mekanism:ingot_steel",
           "amount": 64
         }
-      ]
+      ],
+      "voice": {
+        "line": "gregorious_technologies/greg3"
+      }
     },
     {
       "id": "7afa4dff-3c9b-495f-9d43-d276649fdd8b",
@@ -2102,7 +2173,10 @@
           "amount": 8
         }
       ],
-      "rewards": []
+      "rewards": [],
+      "voice": {
+        "line": "timys_dad/dad7"
+      }
     },
     {
       "id": "6a6046a3-d241-5585-8883-54b12b29cafd",
